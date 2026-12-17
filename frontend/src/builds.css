@@ -1,0 +1,83 @@
+.views { display:flex; align-items:center; gap:4px; padding:4px; border:1px solid #2a2d37; background:#12131a; border-radius:12px; }
+.views button { display:flex; justify-content:center; align-items:center; gap:8px; font-size:14px; font-weight:650; color:#b6baca; padding:11px 18px; border-radius:8px; }
+.views button:hover { color:white; background:#222530 }
+.views button[aria-pressed=true] { color:#fff; background:#392028; box-shadow:inset 0 0 0 1px #79313e }
+.views button[aria-pressed=true] svg {color:#ff6174}
+.views button:last-child:not([aria-pressed=true]) svg {color:#ffce82}
+.build-page,.build-card,.stack-guide,.build-caption,.slots-overview,.build-grid { min-width:0; }
+.build-page { display:grid; gap:14px; }
+.build-card,.stack-guide,.build-caption,.slots-overview { padding:21px; background:var(--surface); border:1px solid var(--line); border-radius:15px; }
+.build-grid { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:start; gap:14px; }
+.build-caption,.slots-overview { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+.build-caption { background:linear-gradient(110deg,#311820 0,#18171f 65%); border-color:#492733; }
+.build-caption h2,.draft .build-caption h2 {font:700 clamp(25px,3vw,32px)/1.1 var(--heading); text-transform:uppercase; margin:6px 0 7px;}
+.build-caption .micro { color:#ff7d90; }
+.build-caption .spell-pair { flex-shrink:0; }
+.build-caption p,.stack-guide p,.build-page p,.build-credit,.report .build-credit { line-height:1.6; color:#bcc1cf; font-size:13.5px; max-width:80ch; }
+.build-credit,.report .build-credit { color:#a3a9b9; font-size:12px; max-width:none; }
+.lane-plan>.build-credit {margin-top:16px}
+.build-card h3,.stack-guide h3 { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; letter-spacing:-.35px;}
+.build-card h3 svg,.stack-guide h3 svg {color:var(--red);}
+.build-card h4.micro {font-size:11px; letter-spacing:1.25px; margin-bottom:12px; color:#ff8994}
+.rune-path,.purchases {border-top:1px solid #2c2e38; padding-top:17px; margin-top:17px;}
+.rune-path h4.micro {color:#ecc078}
+.rune-path:nth-of-type(2) h4.micro {color:#8dc8fe}
+.rune-path ul,.purchases ol {display:grid;gap:11px}
+.rune-path li,.shards div {display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.rune-path li img,.rune-path .missing-icon {width:32px;height:32px;border-radius:100%;background:#0b0c12;box-shadow:0 0 0 1px #414553}
+.rune-path:first-of-type li:first-child img {box-shadow:0 0 0 1px #ae874e}
+.rune-path p {margin-top:12px}
+.shards div {font-size:13px; font-weight:500; margin-top:10px;}
+.shards svg { color:#c6b4fe }
+p.swap { padding:12px; background:#1e202a; border-radius:10px; font-size:13px; margin-top:18px; }
+.swap b { display:block; color:white; margin-bottom:3px; }
+.purchases li {display:grid;grid-template-columns:42px 1fr;align-items:start;gap:14px}
+.purchases strong,.slots-overview b {font-size:14px;line-height:1.4;}
+.purchases small {font-size:11px;margin-left:8px;color:#e4bd80;white-space:nowrap}
+.purchases p {margin-top:3px;font-size:13px;}
+.purchases:last-child h4.micro { color:#a1cafa }
+.missing-icon { display:grid; place-items:center; color:#acb3c3 }
+.shop-icon {position:relative; margin-top:3px;}
+.shop-icon img,.slots-overview img,.shop-icon .missing-icon,.slots-overview .missing-icon { width:42px; height:42px; background:#22242f; border-radius:9px; border:1px solid #484757; }
+.shop-icon b {position:absolute; left:-5px; bottom:-4px; background:#13151b; border:1px solid #676976; width:17px; line-height:15px; border-radius:5px; text-align:center;font-size:10px}
+.slots-overview ol {display:flex;gap:7px}
+.slots-overview li:nth-child(3) {margin-right:7px}
+.stack-guide { margin-top:14px; }
+.build-page .stack-guide { margin:0; }
+.stack-guide p { margin-top:9px; max-width:100ch }
+.combo,.combo span { display:flex;align-items:center;gap:7px; flex-wrap:wrap; }
+.combo { margin:15px 0; font-size:13px; font-weight:650; }
+.combo span,.combo strong { background:#232631; border-radius:7px; padding:6px 10px; }
+.combo b { color:#ff8190; font-size:11px; }
+.combo strong {background:#a82339; padding-inline:13px;}
+@media(max-width:1040px) {
+  .build-grid {grid-template-columns:1fr 1.2fr}
+  .build-card,.stack-guide,.build-caption,.slots-overview {padding:16px}
+  .views button {font-size:13px; padding:9px 12px;}
+  .build-caption,.slots-overview {align-items:flex-start; flex-direction:column; gap:13px;}
+}
+@media(min-width:801px) and (max-width:985px),(max-width:720px) {
+  .build-grid {grid-template-columns:minmax(0,1fr)}
+  .build-page,.build-grid {gap:11px}
+  .rune-path ul {grid-template-columns:1fr 1fr}
+  .rune-path li {font-size:13px;gap:8px;}
+  .rune-path li img,.rune-path .missing-icon {flex-shrink:0}
+  .lane-plan .section-head,.draft-head {flex-wrap:wrap;gap:10px;}
+  .build-page p,.stack-guide p {font-size:13px}
+}
+@media(max-width:540px) {
+  .views {width:100%;order:2}
+  .views button {flex:1; gap:6px; padding:10px 3px; white-space:nowrap;}
+  .lane-plan .section-head,.draft-head {justify-content:flex-end}
+  .lane-plan .section-head .primary {order:3; background:transparent;color:#ff7888;border:none;padding:3px 1px;box-shadow:none}
+  .draft-head .counter-pill {margin-left:auto;}
+  .rune-path ul {grid-template-columns:1fr}
+  .combo {gap:5px;font-size:12px}
+  .combo span,.combo strong {padding:5px 7px;gap:4px;}
+  .slots-overview ol {width:100%;justify-content:space-between;gap:3px;}
+  .slots-overview img,.slots-overview .missing-icon {width:min(10vw,42px);height:min(10vw,42px);}
+  .purchases li {gap:12px}
+  .build-card h3,.stack-guide h3 {font-size:16px}
+  .build-card h3 svg {flex-shrink:0}
+}
+@media(max-width:355px){.views button svg{display:none}}

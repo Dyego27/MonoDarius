@@ -52,8 +52,8 @@ def add_series(catalog, names):
     missing = sorted(set(names) - covered - {"Darius"}, key=lambda k: names[k].casefold())
     summary = ["# Cobertura do Mono Darius", "",
         f"Os {len(episodes)} episódios de [Darius Matchups](https://www.youtube.com/playlist?list={playlist['id']}) cobrem {len(covered)} adversários distintos.",
-        f"Os outros {len(missing)} adversários do catálogo podem entrar no draft e ainda estão sem guia individual.", "",
-        "## Campeões sem guia", ""]
+        f"Os outros {len(missing)} adversários do catálogo têm guias complementares de habilidades, trocas, runas e compras. A série não atribui dificuldade a esses duelos.", "",
+        "## Confrontos fora da série", ""]
     for letter in sorted({names[k][0] for k in missing}):
         summary.append("- **" + letter + "** · " + ", ".join(names[k] for k in missing if names[k].startswith(letter)))
     (ROOT / "COBERTURA.md").write_text("\n".join(summary) + "\n", encoding="utf-8")

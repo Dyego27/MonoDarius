@@ -13,8 +13,11 @@ import {
   ScanSearch,
   ArrowLeftRight,
   BookOpen,
+  Crosshair,
 } from 'lucide-react'
-import { type Champion, type Matchup, levels, searchChampions, cdn } from './domain'
+import { BuildPage, StackPlan, Views } from './BuildPage'
+import { analyze, lanes, spellText } from './planner'
+import { initDraft, type Champion, type Matchup, levels, searchChampions, cdn } from './domain'
 import { Portrait, Tactic, SpellPair, useCodex } from './shared'
 
 export function Sidebar({
@@ -58,7 +61,7 @@ export function Sidebar({
       (!filter ||
         (filter === 'reviewed'
           ? !!matchups[c.id]
-          : filter === 'missing'
+          : filter === 'editorial'
             ? !matchups[c.id]
             : matchups[c.id]?.difficulty === filter)),
   )
@@ -82,7 +85,7 @@ export function Sidebar({
             <Portrait id={c.id} />
             <span className="grow text-left">{c.name}</span>
             {favorites.includes(c.id) && <Star size={13} fill="currentColor" className="saved" />}
-             {!!q && !matchups[c.id] && <small className="unguided">Sem guia</small>}
+
             {current === c.id ? <ChevronRight size={17} /> : null}
           </button>
         ))}
@@ -136,13 +139,13 @@ export function Sidebar({
             onChange={(e) => setFilter(e.target.value)}
           >
             <option value="">Todos os adversários</option>
-            <option value="reviewed">Com guia</option>
+            <option value="reviewed">Guias da série</option>
             {Object.entries(levels).map(([k, v]) => (
               <option key={k} value={k}>
                 {v}
               </option>
             ))}
-            <option value="missing">Sem guia</option>
+            <option value="editorial">Guias complementares</option>
           </select>
           <ChevronDown size={16} />
         </div>
@@ -154,8 +157,8 @@ export function Sidebar({
       </div>
       <div className="champions" key={q + filter + onlyFav + current}>
         {q ? list('Resultados', visible) : <>
-          {list('Com guia', featured)}
-          {list('Sem guia', rest)}
+          {list('Guias da série', featured)}
+          {list('Guias complementares', rest)}
         </>}
         {visible.length === 0 && (
           <div className="no-results">
@@ -250,71 +253,80 @@ function Hero({
       </div>
       <div className={'verdict ' + (level || '')}>
         <Swords size={18} />
-        <b>{level ? levels[level] : 'Sem guia'}</b>
-        <span className="verdict-line">{guide?.verdict || 'Disponível na análise de composição'}</span>
+        <b>{level ? levels[level] : 'Análise de habilidades'}</b>
+        <span className="verdict-line">{guide?.verdict || lanes[champ.id].title}</span>
       </div>
     </section>
   )
 }
 
 export function Guide({
-  champ, saved, save, draft, choose, openSearch,
+  champ, saved, save, draft, openSearch,
 }: {
   champ: Champion
   saved: boolean
   save: () => void
   draft: () => void
-  choose: (id: string) => void
   openSearch: () => void
 }) {
-  const { matchups, notes, champions } = useCodex()
+  const [build,setBuild] = useState(false)
+  const data = useCodex()
+  const { matchups, notes } = data
+  const context = analyze(initDraft(champ.id),data)
+  const {lane} = context
+  const poke = ['shot','mage','poke'].includes(lane.style)
+  const wave = poke ? 'Use a moita para cortar a visão e deixe a primeira wave vir. Ceda o último golpe que custaria muita vida, mas mantenha a experiência. Se a wave bater na sua torre, junte duas ondas antes de devolver.' :
+    lane.style==='tank' ? 'Ocupe o espaço entre o adversário e a tropa. Dê os últimos golpes sem acertar a wave inteira com Q. Se tiver que empurrar, leve a onda até a torre para ela voltar.' :
+    'Se tiver mais tropas, ameace um ataque e reinicie com W. Se perder a corrida pelo nível 2, recue. Segure a wave perto da sua torre para poder perseguir sem entrar na torre inimiga.'
+
   const guide = matchups[champ.id]
   const entries = guide?.notes.filter(id => id.startsWith('series_')) ?? []
-  const extras = guide?.notes.filter(id => ['gpFight','gpRengar','gpAP','gpB','mInv','mRunes','vSide'].includes(id)) ?? []
+  const extras = guide?.notes.filter(id => ['gpFight','gpRengar','vSide','vCamps'].includes(id)) ?? []
   return (
     <main className="guide min-w-0">
       <button className="mobile-choose" onClick={openSearch}>
         <Search size={17} /> Trocar adversário <ChevronDown size={16} />
       </button>
       <Hero champ={champ} guide={guide} saved={saved} save={save} />
-      {!guide ? (
-        <section className="empty section-box">
-          <BookOpen size={28} />
-          <h2>{champ.name} ainda não tem guia de rota</h2>
-          <p>Este confronto não aparece na série. O draft já considera {champ.name} ao avaliar as equipes e recomendar feitiços e um plano para as lutas.</p>
-          <button className="primary" onClick={draft}>Analisar draft <ArrowRight size={17} /></button>
-          <div className="flex flex-wrap items-center justify-center gap-2">
-            {['Aatrox','Fiora','Jax','Vayne'].map(k => (
-              <button key={k} className="mini" onClick={() => choose(k)}>
-                <Portrait id={k} />{champions.find(c => c.id === k)?.name}
-              </button>
-            ))}
-          </div>
-        </section>
-      ) : (
-        <section className="lane-plan">
-          <div className="section-head">
-            <h2><Swords size={21} />Plano de rota</h2>
-            <button className="primary" onClick={draft}>Analisar draft <ArrowRight size={16} /></button>
-          </div>
+      <section className="lane-plan">
+        <div className="section-head">
+          <Views open={build} change={setBuild}/>
+          <button className="primary" onClick={draft}>Analisar draft <ArrowRight size={16} /></button>
+        </div>
+        {build ? <BuildPage context={context}/> : <>
           <div className="lane-grid">
-            {entries[0] && <Tactic id={entries[0]} />}
+            <article className="tactic LANE">
+              <span className="tactic-icon"><Swords size={20}/></span>
+              <div><span className="micro">Janela de troca</span><h3>{guide?lane.title:'Quando avançar'}</h3><p>{lane.trade}</p></div>
+            </article>
             <article className="tactic SPELLS">
               <span className="tactic-icon"><Zap size={20}/></span>
-              <div>
-                <span className="micro">Feitiços para a rota</span>
-                <h3><SpellPair spell={guide.spell}/></h3>
-                <p>{guide.spellReason}</p>
+              <div><span className="micro">Feitiços para a rota</span>
+                <h3><SpellPair spell={context.plan.laneSpell}/></h3><p>{spellText(champ.id,data)}</p>
               </div>
             </article>
-            {entries.slice(1).map(id => <Tactic key={id} id={id}/>)}
+            <article className="tactic WAVE">
+              <span className="tactic-icon"><Layers size={20}/></span>
+              <div><span className="micro">Primeiras waves</span><h3>{poke?'Preserve vida e experiência':'Controle o tamanho da wave'}</h3><p>{wave}</p></div>
+            </article>
+            <article className="tactic SKILLS">
+              <span className="tactic-icon"><Crosshair size={20}/></span>
+              <div><span className="micro">Do nível 6 em diante</span><h3>Como fechar o duelo</h3><p>{lane.ult}</p></div>
+            </article>
+            {entries.map(id => <Tactic key={id} id={id}/>)}
+            <article className="tactic SKILLS">
+              <span className="tactic-icon"><BookOpen size={20}/></span>
+              <div><span className="micro">Habilidades</span><h3>Priorize Q → E → W</h3><p>{poke?'Comece de Q para farmar da borda. Se precisar punir uma aproximação no nível 2, aprenda E.':'Comece de W se puder vencer a troca corpo a corpo. Se precisar espaçar, escolha Q e garanta as três habilidades até o nível 3.'} Coloque pontos no R sempre que possível.</p></div>
+            </article>
           </div>
+          <StackPlan/>
+          {!guide && <p className="build-credit">Guia complementar baseado nas habilidades. Em rotas raras, use como hipótese de jogo. Não há classificação de dificuldade da série para este confronto.</p>}
           {extras.length > 0 && <details className="extras">
             <summary><BookOpen size={16}/>Outras situações de jogo <ChevronDown size={16}/></summary>
             <div className="lane-grid">{extras.map(id => notes[id] && <Tactic key={id} id={id}/>)}</div>
           </details>}
-        </section>
-      )}
+        </>}
+      </section>
     </main>
   )
 }

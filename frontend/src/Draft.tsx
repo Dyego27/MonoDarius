@@ -10,17 +10,17 @@ import {
   Shield,
   Swords,
   X,
-  Route,
   Crosshair,
   ShieldAlert,
   Flag,
   Zap,
   ArrowRight,
   PlayCircle,
-  ShoppingBag,
 } from 'lucide-react'
-import { type Draft, type Analysis, searchChampions, request, initDraft } from './domain'
-import { Equipment, Portrait, SpellPair, useCodex } from './shared'
+import { type Draft, searchChampions, initDraft } from './domain'
+import { BuildPage, StackPlan, Views } from './BuildPage'
+import { analyze } from './planner'
+import { Portrait, SpellPair, useCodex } from './shared'
 
 type Slot = { side: keyof Draft; index: number }
 const roles = ['Topo', 'Selva', 'Meio', 'Atirador', 'Suporte']
@@ -103,27 +103,6 @@ function Picker({
   )
 }
 
-function useAnalysis(value: Draft, retry: number, core: string | null) {
-  const [analysis, setAnalysis] = useState<Analysis>()
-  const lastValue = useRef(value)
-  const [error, setError] = useState(false)
-  useEffect(() => {
-    const controller = new AbortController()
-    setError(false)
-    if (value !== lastValue.current) setAnalysis(undefined)
-    lastValue.current = value
-    request<Analysis>('draft', controller.signal, { ...value, core })
-      .then((r) => {
-        if (!controller.signal.aborted) setAnalysis(r)
-      })
-      .catch(() => {
-        if (!controller.signal.aborted) setError(true)
-      })
-    return () => controller.abort()
-  }, [value, retry, core])
-  return { analysis, error }
-}
-
 export function DraftPage({
   value,
   setValue,
@@ -137,15 +116,14 @@ export function DraftPage({
   setBeforeDemo: (v?: Draft) => void
   back: () => void
 }) {
-  const { champions, matchups, items } = useCodex()
+  const data = useCodex()
+  const { champions } = data
   const [slot, setSlot] = useState<Slot>()
-  const [retry, setRetry] = useState(0)
-  const [core, setCore] = useState<string | null>(null)
-  const { analysis, error } = useAnalysis(value, retry, core)
+  const [build,setBuild] = useState(false)
+  const analysis = analyze(value,data)
   const name = (id: string) => champions.find((c) => c.id === id)?.name
   function select(id: string) {
     if (!slot) return
-    setCore(null)
     const next = [...value[slot.side]]
     next[slot.index] = id
     setValue({ ...value, [slot.side]: next })
@@ -190,18 +168,18 @@ export function DraftPage({
       </div>
     )
   }
-  const plan = analysis?.plan
+  const {plan} = analysis
   const top = value.enemies[0]
   const demo: Draft = {
     enemies: ['Mordekaiser','Kindred','Ahri','Caitlyn','Janna'],
     allies: ['Vi','Viktor','Jinx','Nautilus'],
   }
-  const steps = plan ? [
+  const steps = [
     ['Como entrar', Crosshair, plan.opening],
     ['Alvo e reset', Swords, plan.fight],
     ['Mapa e objetivos', Flag, plan.objective],
-  ] as const : []
-  const changed = plan && plan.spell !== plan.laneSpell
+  ] as const
+  const changed = plan.spell !== plan.laneSpell
   return (
     <main className="page draft">
       <div className="draft-title">
@@ -213,13 +191,11 @@ export function DraftPage({
           <button className="mini demo" onClick={() => {
             setBeforeDemo(beforeDemo ? undefined : value)
             setValue(beforeDemo ?? demo)
-            setCore(null)
           }}>
             {beforeDemo ? <RotateCcw size={15}/> : <PlayCircle size={16}/>}
             {beforeDemo ? 'Voltar ao meu draft' : 'Exemplo com 4 ranged'}
           </button>
           <button className="mini" onClick={() => {
-            setCore(null)
             setBeforeDemo(undefined)
             setValue(initDraft(top))
           }}>
@@ -232,19 +208,14 @@ export function DraftPage({
         {team('enemies')}
       </section>
       {slot && <Picker slot={slot} value={value} select={select} close={() => setSlot(undefined)} />}
-      {error ? (
-        <div className="blank" role="alert">
-          Não foi possível analisar o draft.{' '}
-          <button className="accent" onClick={() => setRetry(retry + 1)}>Tentar novamente</button>
-        </div>
-      ) : analysis && plan ? (
         <section aria-live="polite" className="report">
           <div className="section-head draft-head">
-            <h2><Route size={22}/>Como ganhar</h2>
+            <Views global open={build} change={setBuild}/>
             <span className={'counter-pill ' + (analysis.complete ? 'complete' : '')}>
               {analysis.complete ? <><Check size={14}/> Draft completo</> : 'Parcial · '+analysis.picked+'/10'}
             </span>
           </div>
+          {build ? <BuildPage context={analysis} global/> : <>
           <div className="decision">
             <div>
               <span className="micro">Condição de vitória</span>
@@ -269,38 +240,19 @@ export function DraftPage({
             </article>)}
           </div>
           <div className="danger"><ShieldAlert size={18}/><p>{plan.danger}</p></div>
+          <StackPlan context={analysis}/>
           <details className="extras">
-            <summary><Swords size={17}/>{matchups[top] ? 'Rota contra '+name(top) : 'Plano básico de rota'}<ChevronDown size={16}/></summary>
+            <summary><Swords size={17}/>Rota contra {name(top)}<ChevronDown size={16}/></summary>
             <div className="detail-content">
               <p>{plan.lane}</p>
-              {analysis.macro.includes('vSide') && <p>Se os dois aceitarem a troca, deixe Viktor lidar com Vayne na lateral e marque Ahri. Faça a troca depois de limpar a wave.</p>}
-              {analysis.macro.includes('gpFront') && <p>Se Rengar estiver procurando um flanco, cubra Senna até ele entrar. Evite avançar sozinho para além dos barris.</p>}
+              {top==='Vayne' && value.allies.includes('Viktor') && value.enemies.includes('Ahri') && <p>Se os dois aceitarem a troca, deixe Viktor lidar com Vayne na lateral e marque Ahri. Faça a troca depois de limpar a wave.</p>}
+              {top==='Gangplank' && value.enemies.includes('Rengar') && value.allies.includes('Senna') && <p>Se Rengar estiver procurando um flanco, cubra Senna até ele entrar. Evite avançar sozinho para além dos barris.</p>}
               <button className="mini" onClick={back}>Ver confronto <ArrowRight size={14}/></button>
             </div>
           </details>
-          {!!(analysis.equipment.length + analysis.runes.length) && (
-            <details className="extras">
-              <summary><ShoppingBag size={16}/>Opções de itens e runas <ChevronDown size={16}/></summary>
-              <div className="detail-content">
-                {analysis.availableCores.length > 1 && (
-                  <div className="pills flex items-center gap-2" role="group" aria-label="Primeiro item">
-                    <span className="micro">Primeiro item</span>
-                    {analysis.availableCores.map(id => (
-                      <button key={id} className={(core ?? analysis.availableCores[0]) === id ? 'active' : ''}
-                        aria-pressed={(core ?? analysis.availableCores[0]) === id} onClick={() => setCore(id)}>
-                        {items[id].name}
-                      </button>
-                    ))}
-                  </div>
-                )}
-                <p>{top === 'DrMundo' ? 'Exemplo de partida contra Dr. Mundo. A ordem de compra pode variar.' : 'Opções para o confronto. Ajuste a defesa às ameaças da partida.'}</p>
-                <Equipment items={analysis.equipment} runes={analysis.runes} />
-              </div>
-            </details>
-          )}
           <p className="footnote">Leitura tática dos picks selecionados. Campeões que alternam formas contam pelo alcance que podem usar no 5v5.</p>
+          </>}
         </section>
-      ) : <div className="blank">Analisando seleção…</div>}
     </main>
   )
 }

@@ -1,9 +1,9 @@
 # Cobertura do Mono Darius
 
 Os 21 episódios de [Darius Matchups](https://www.youtube.com/playlist?list=PLC2w3MdktflnihkDY_YDCBfje634VVHB5) cobrem 36 adversários distintos.
-Os outros 136 adversários do catálogo podem entrar no draft e ainda estão sem guia individual.
+Os outros 136 adversários do catálogo têm guias complementares de habilidades, trocas, runas e compras. A série não atribui dificuldade a esses duelos.
 
-## Campeões sem guia
+## Confrontos fora da série
 
 - **A** · Ahri, Akali, Akshan, Alistar, Amumu, Anivia, Annie, Aphelios, Ashe, Aurelion Sol, Aurora, Azir
 - **B** · Bardo, Bel'Veth, Blitzcrank, Brand, Braum, Briar

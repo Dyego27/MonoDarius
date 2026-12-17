@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Star, Swords, Users } from 'lucide-react'
-import { type Catalog, type Draft, initDraft, request, withOpponent } from './domain'
+import { type Catalog, type Draft, initDraft, withOpponent } from './domain'
 import { CatalogContext } from './shared'
 import { Guide, Sidebar } from './Guide'
 import { DraftPage } from './Draft'
+import catalogData from '../../backend/src/main/resources/codex.json'
 import './style.css'
+import './builds.css'
 
 const tabs = [
   ['matchups', 'Matchups', Swords],
@@ -142,12 +144,10 @@ function App({ data }: { data: Catalog }) {
             choose={choose}
           />
           <Guide
-            key={id}
             champ={champ}
             saved={saved}
             save={toggleFavorite}
             draft={() => navigate('draft')}
-            choose={choose}
             openSearch={() => setExpanded(true)}
           />
         </div>
@@ -159,32 +159,4 @@ function App({ data }: { data: Catalog }) {
   )
 }
 
-function Root() {
-  const [catalog, setCatalog] = useState<Catalog>()
-  const [failed, setFailed] = useState(false)
-  useEffect(() => {
-    const controller = new AbortController()
-    request<Catalog>('catalog', controller.signal)
-      .then(setCatalog)
-      .catch(() => setFailed(true))
-    return () => controller.abort()
-  }, [])
-  return catalog ? (
-    <App data={catalog} />
-  ) : (
-    <div className="boot">
-      <img src="/crest.svg" alt="" />
-      {failed ? (
-        <>
-          <h2>Não foi possível carregar os guias.</h2>
-          <button className="primary" onClick={() => location.reload()}>
-            Tentar novamente
-          </button>
-        </>
-      ) : (
-        'Carregando confrontos…'
-      )}
-    </div>
-  )
-}
-createRoot(document.getElementById('root')!).render(<Root />)
+createRoot(document.getElementById('root')!).render(<App data={catalogData.catalog as unknown as Catalog} />)

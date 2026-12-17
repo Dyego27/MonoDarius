@@ -56,17 +56,6 @@ export type Plan = {
   objective: string
   danger: string
 }
-export type Analysis = {
-  plan: Plan
-  complete: boolean
-  picked: number
-  lane: string[]
-  adaptations: string[]
-  macro: string[]
-  equipment: string[]
-  runes: string[]
-  availableCores: string[]
-}
 export const initDraft = (lane = 'Vayne'): Draft => ({
   allies: Array(4).fill(''),
   enemies: [lane, '', '', '', ''],
@@ -97,13 +86,3 @@ export function searchChampions(champions: Champion[], q: string) {
     .sort((a, b) => a.rank - b.rank).map(r => r.c)
 }
 export const cdn = 'https://ddragon.leagueoflegends.com/cdn/'
-export async function request<T>(path: string, signal: AbortSignal, body?: object): Promise<T> {
-  const response = await fetch('/api/' + path, {
-    signal,
-    ...(body
-      ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }
-      : {}),
-  })
-  if (!response.ok) throw Error('API ' + response.status)
-  return response.json()
-}
