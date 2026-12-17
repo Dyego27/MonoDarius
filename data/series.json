@@ -1,0 +1,1046 @@
+{
+  "Renekton": {
+    "difficulty": "DIFICIL",
+    "verdict": "Estenda a troca depois do segundo avanço",
+    "notes": [
+      {
+        "episode": 1,
+        "seconds": 16,
+        "topic": "LANE",
+        "title": "Quebre a troca curta",
+        "body": "Se ele entrar de E, atordoar e sair, você só recebe dano. Fique na lateral da wave e guarde o puxão para o avanço de volta. Com W fortalecido, o atordoamento pode durar além da sua janela de resposta."
+      },
+      {
+        "episode": 1,
+        "seconds": 41,
+        "topic": "WAVE",
+        "title": "Chegue saudável ao nível 6",
+        "body": "Se ele tiver Ignite e a barra de fúria cheia, entregue um minion para conservar vida. A rota longa só ajuda se você sobreviver à primeira sequência."
+      },
+      {
+        "episode": 1,
+        "seconds": 51,
+        "topic": "ITEMS",
+        "title": "Botas contra os ataques",
+        "body": "Botas Galvanizadas ajudam a aguentar as entradas. Confira o restante do draft antes de fechar as botas pelo duelo."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Persiga depois que ele gastar o segundo avanço. Sem espaço para correr, recue do combo fortalecido."
+  },
+  "Riven": {
+    "difficulty": "DIFICIL",
+    "verdict": "Conte os Qs antes de perseguir",
+    "notes": [
+      {
+        "episode": 1,
+        "seconds": 332,
+        "topic": "LANE",
+        "title": "Leia a passiva na primeira wave",
+        "body": "Riven pode chegar com ataques fortalecidos e o próximo Q quase pronto. Recue entre os ataques e deixe as cargas acabarem antes de disputar o espaço dos minions."
+      },
+      {
+        "episode": 1,
+        "seconds": 401,
+        "topic": "SKILLS",
+        "title": "Responda ao terceiro Q",
+        "body": "Se ela saltar na sua direção, intercepte com E. Se já estiver colada, inicie o ataque com W antes do impacto para aplicar a lentidão mesmo com o controle."
+      },
+      {
+        "episode": 1,
+        "seconds": 412,
+        "topic": "ITEMS",
+        "title": "Guarde uma forma de perseguir",
+        "body": "Depois de Quebrapassos, use a lentidão para acompanhar Riven andando. Puxe quando ela tentar sair com o último avanço."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Espere os saltos e use a velocidade para prolongar a troca depois do atordoamento."
+  },
+  "Mordekaiser": {
+    "difficulty": "SKILL",
+    "verdict": "Force o duelo entre os níveis 3 e 5",
+    "notes": [
+      {
+        "episode": 11,
+        "seconds": 144,
+        "topic": "LANE",
+        "title": "Aproveite a janela antes do Reino",
+        "body": "Dispute a wave sem apostar tudo nos dois primeiros níveis. Do 3 ao 5, estenda a troca se ele errar o Q. Depois do 6, entre com vida e espaço para desviar dentro da ult."
+      },
+      {
+        "episode": 11,
+        "seconds": 177,
+        "topic": "SKILLS",
+        "title": "Cuidado com o puxão dele",
+        "body": "Mordekaiser pode trazer você para dentro do Q e negar a cura da lâmina. Espere o E dele ou reposicione durante o giro. Se o seu R já finaliza, E seguido de R reduz o tempo para ele se proteger."
+      },
+      {
+        "episode": 1,
+        "seconds": 998,
+        "topic": "ITEMS",
+        "title": "Mude o plano quando sair Rylai",
+        "body": "Priorize movimento para desviar de Q e E. Quando ele fechar Rylai, fica mais difícil sair da passiva. Evite começar longe demais da sua torre sem rota de fuga."
+      }
+    ],
+    "spell": "Ignite",
+    "reason": "O dano extra e o corte de cura ajudam a finalizar antes do próximo escudo. Sem Ghost, desvie do Q com passos laterais."
+  },
+  "Olaf": {
+    "difficulty": "DIFICIL",
+    "verdict": "Faça o Ragnarok acabar antes de voltar",
+    "notes": [
+      {
+        "episode": 2,
+        "seconds": 23,
+        "topic": "LANE",
+        "title": "Desvie do primeiro machado",
+        "body": "Após o nível 6, uma machadada pode iniciar a perseguição. Enquanto o R durar, o E e a lentidão do W não vão pará-lo. Ganhe distância antes que ele consiga renovar a ult com ataques."
+      },
+      {
+        "episode": 2,
+        "seconds": 97,
+        "topic": "ITEMS",
+        "title": "Troque em uma passagem",
+        "body": "W e Q na saída dão dano sem exigir que você fique parado. Considere Chamado do Carrasco se a cura dele nos minions estiver apagando suas trocas."
+      },
+      {
+        "episode": 2,
+        "seconds": 173,
+        "topic": "MACRO",
+        "title": "Receba o Olaf na entrada",
+        "body": "Sair empatado já permite jogar a luta. Quando ele correr para o seu atirador, bata nele de lado e prepare o reset. Guarde o puxão para o fim do Ragnarok."
+      }
+    ],
+    "spell": "Ignite",
+    "reason": "O corte de cura pesa quando Olaf fica com pouca vida. Só compre a briga se já tiver uma saída para o Ragnarok."
+  },
+  "Fiora": {
+    "difficulty": "SKILL",
+    "verdict": "Esconda o vital e tire a Ripostar",
+    "notes": [
+      {
+        "episode": 2,
+        "seconds": 538,
+        "topic": "LANE",
+        "title": "O avanço dela é a sua entrada",
+        "body": "Dê um passo para tirar o vital do alcance. Se Fiora gastar Q para encostar, use W e abra distância para a lâmina do Q. Se ela aparar o giro, você ainda tem E."
+      },
+      {
+        "episode": 15,
+        "seconds": 975,
+        "topic": "SKILLS",
+        "title": "Varie o momento do puxão",
+        "body": "Fiora pode aparar o E e atordoar você ou bloquear o R. Mude o ritmo entre ataques e puxão. Se o E acertar e já houver dano para executar, emende o R."
+      },
+      {
+        "episode": 4,
+        "seconds": 506,
+        "topic": "MACRO",
+        "title": "Empurre antes de agrupar",
+        "body": "Limpe a lateral antes de caminhar para o objetivo. Se a wave já estiver na sua torre, Fiora pode derrubá-la enquanto seu time ainda procura uma luta."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Use a velocidade para afastar o vital e continuar perto quando ela gastar Q."
+  },
+  "Jax": {
+    "difficulty": "DIFICIL",
+    "verdict": "Faça o segundo Q acertar",
+    "notes": [
+      {
+        "episode": 11,
+        "seconds": 800,
+        "topic": "LANE",
+        "title": "Espere o salto",
+        "body": "Jax pode pular para dentro do seu primeiro Q. Se ele já gastou o salto, dê um passo para fora e acerte a lâmina. Reserve mana para o E na troca decisiva."
+      },
+      {
+        "episode": 11,
+        "seconds": 820,
+        "topic": "SKILLS",
+        "title": "Acerte o W na saída do giro",
+        "body": "Espere a esquiva do Contra-Ataque terminar para o golpe do W conectar. Se ele saltar com o giro ativo, use E para afastá-lo e saia da área do atordoamento."
+      },
+      {
+        "episode": 20,
+        "seconds": 472,
+        "topic": "ITEMS",
+        "title": "Crie uma segunda janela",
+        "body": "Lança de Shojin e Transcendência ajudam seu Q a voltar antes do próximo salto. Confira se o E dele acabou antes de insistir nos ataques básicos."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Abra espaço durante a esquiva. Depois do salto, volte para acertar a borda do Q."
+  },
+  "Gnar": {
+    "difficulty": "DIFICIL",
+    "verdict": "Ataque o Mini Gnar com pouca fúria",
+    "notes": [
+      {
+        "episode": 3,
+        "seconds": 101,
+        "topic": "LANE",
+        "title": "Explore o alcance inicial",
+        "body": "Mini Gnar tem menos alcance nos primeiros níveis. Aproxime-se quando ele for farmar e evite puxar se ainda houver um minion para ele usar de trampolim."
+      },
+      {
+        "episode": 3,
+        "seconds": 77,
+        "topic": "SKILLS",
+        "title": "Pare antes da transformação",
+        "body": "Confira a fúria antes de ligar o Ghost. Se ele virar Mega no meio da troca e você já tomou poke, afaste-se da parede e espere a transformação terminar."
+      },
+      {
+        "episode": 3,
+        "seconds": 126,
+        "topic": "ITEMS",
+        "title": "Resolva a distância primeiro",
+        "body": "Botas da Rapidez ajudam na perseguição. Se houver vários atacantes físicos, considere Galvanizadas. Quebrapassos ajuda a manter contato depois do salto."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Persiga depois do salto com a barra de fúria baixa. Perto da transformação, guarde para sair."
+  },
+  "Zac": {
+    "difficulty": "SKILL",
+    "verdict": "Pise nos pedaços antes que ele cure",
+    "notes": [
+      {
+        "episode": 3,
+        "seconds": 914,
+        "topic": "LANE",
+        "title": "Dispute cada pedaço",
+        "body": "Caminhe sobre a gosma entre ataques. Cada pedaço que Zac recupera devolve vida e ajuda o W dele a voltar. Priorize os que estão na direção da fuga."
+      },
+      {
+        "episode": 3,
+        "seconds": 962,
+        "topic": "SKILLS",
+        "title": "Vigie o salto fora da visão",
+        "body": "Ao empurrar, mantenha distância da torre dele e olhe a lateral. Se enxergar a aterrissagem a tempo, intercepte com E antes que a ult jogue você para baixo da torre."
+      },
+      {
+        "episode": 3,
+        "seconds": 937,
+        "topic": "ITEMS",
+        "title": "Corte a cura que escapar",
+        "body": "Chamado do Carrasco ajuda quando não dá para negar todos os pedaços. Tenacidade não encurta os arremessos ao ar do E e do R dele."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Acompanhe o salto e alcance os pedaços antes que ele se cure."
+  },
+  "Urgot": {
+    "difficulty": "DIFICIL",
+    "verdict": "Desvie do E antes de entrar",
+    "notes": [
+      {
+        "episode": 16,
+        "seconds": 50,
+        "topic": "LANE",
+        "title": "Saia da linha do arremesso",
+        "body": "O Q facilita o E dele de perto. Se for atingido pela lentidão, recue de lado e evite apostar no cancelamento com o puxão. Quando Urgot errar o E, avance."
+      },
+      {
+        "episode": 6,
+        "seconds": 78,
+        "topic": "SKILLS",
+        "title": "Não dê a volta inteira",
+        "body": "Observe quais pernas acabaram de atirar e fique daquele lado do corpo. Circular em volta do Urgot permite que ele dispare várias pernas na mesma troca."
+      },
+      {
+        "episode": 4,
+        "seconds": 113,
+        "topic": "ITEMS",
+        "title": "Prepare-se para o nível 9",
+        "body": "Galvanizadas ajudam a sair da linha do E. Se o W estiver dominando as trocas, considere armadura cedo e reavalie o duelo quando ele chegar ao nível 9."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Ande para o lado na animação do E e persiga só se o arremesso errar."
+  },
+  "Camille": {
+    "difficulty": "TRANQUILA",
+    "verdict": "Corte a fuga pelo gancho",
+    "notes": [
+      {
+        "episode": 4,
+        "seconds": 874,
+        "topic": "LANE",
+        "title": "Feche o caminho para a parede",
+        "body": "Evite trocar só durante o escudo dela. Ande junto e guarde o E para puxar durante o deslocamento do gancho. Puxar cedo demais ainda permite que ela alcance a parede."
+      },
+      {
+        "episode": 4,
+        "seconds": 894,
+        "topic": "WAVE",
+        "title": "Olhe a selva antes de congelar",
+        "body": "Com o R disponível, Camille pode fugir do seu Q ou prender você para o gank. Se ela sumir enquanto a wave fica travada, avise o meio imediatamente."
+      },
+      {
+        "episode": 4,
+        "seconds": 914,
+        "topic": "MACRO",
+        "title": "Puna a entrada no seu carry",
+        "body": "Se ela prender um aliado, puxe-a para longe dele. Use a lentidão do Quebrapassos para guardar o W para a fuga e acumular a passiva nessa primeira luta."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Depois do gancho, acompanhe a fuga sem precisar abrir com o puxão."
+  },
+  "Ambessa": {
+    "difficulty": "SKILL",
+    "verdict": "Conte duas habilidades antes de puxar",
+    "notes": [
+      {
+        "episode": 5,
+        "seconds": 862,
+        "topic": "LANE",
+        "title": "Espere os avanços",
+        "body": "Com duas habilidades disponíveis, Ambessa ainda consegue sair. Deixe que ela gaste recursos na wave e puxe no recuo do Q. Trocas curtas favorecem o escudo dela."
+      },
+      {
+        "episode": 9,
+        "seconds": 108,
+        "topic": "SKILLS",
+        "title": "Leia a chegada do R",
+        "body": "Se ela usar a ult durante seu E, o puxão pode falhar. Se a marca já acertou, comece o Q pouco antes da chegada para tentar pegar a lâmina quando ela reaparecer."
+      },
+      {
+        "episode": 19,
+        "seconds": 85,
+        "topic": "ITEMS",
+        "title": "Crie espaço para perseguir",
+        "body": "Segure a wave no seu lado. Espere a lentidão do E dela, use Ghost na rota longa e acione Quebrapassos quando alcançar para impedir outra saída fácil."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Comece a perseguição na sua metade da rota, depois que ela gastar dois avanços."
+  },
+  "Volibear": {
+    "difficulty": "DIFICIL",
+    "verdict": "Saia do raio e negue a segunda mordida",
+    "notes": [
+      {
+        "episode": 6,
+        "seconds": 792,
+        "topic": "LANE",
+        "title": "Respeite o nível 2",
+        "body": "O atordoamento do Q prende você dentro do raio e o escudo absorve sua resposta. Recue antes do contato e entre só quando a área do E desaparecer."
+      },
+      {
+        "episode": 6,
+        "seconds": 862,
+        "topic": "SKILLS",
+        "title": "Use uma troca com saída",
+        "body": "E, W e Q andando para trás permitem trocar antes da resposta. Não repita a sequência a cada wave ou faltará mana para sair da próxima entrada."
+      },
+      {
+        "episode": 6,
+        "seconds": 906,
+        "topic": "ITEMS",
+        "title": "Reduza a cura se ele insistir",
+        "body": "Se Volibear conseguir repetir o W na mesma troca, considere Chamado do Carrasco. Use a velocidade do Ghost para se afastar entre os seus ataques."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Saia do raio e dê espaço entre ataques para evitar uma segunda mordida."
+  },
+  "Vayne": {
+    "difficulty": "MUITO_DIFICIL",
+    "verdict": "Use a moita para garantir experiência",
+    "notes": [
+      {
+        "episode": 7,
+        "seconds": 96,
+        "topic": "LANE",
+        "title": "Entre na moita com a Lente",
+        "body": "Se Vayne avançar além da wave, use a Lente do Oráculo para limpar a sentinela. Fique no alcance de experiência e deixe passar o minion que custaria vários ataques."
+      },
+      {
+        "episode": 7,
+        "seconds": 70,
+        "topic": "SKILLS",
+        "title": "Troque com uma saída livre",
+        "body": "Se ela entrar no alcance do E, encaixe E, W e Q já se afastando. Saia pela moita, longe da parede. Guarde o Ghost para a perseguição depois que ela gastar o Condenar."
+      },
+      {
+        "episode": 7,
+        "seconds": 119,
+        "topic": "RUNES",
+        "title": "Crie uma janela de feitiços",
+        "body": "Perspicácia Cósmica ajuda seu Flash e Ghost a voltarem antes dos dela quando vocês gastam juntos. Marque a troca e chame a selva nessa diferença de tempo."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Espere o Condenar ou uma ajuda da selva. Se ligar cedo, ela afasta você e ganha a corrida."
+  },
+  "Gragas": {
+    "difficulty": "DIFICIL",
+    "verdict": "Guarde o puxão para depois da barrigada",
+    "notes": [
+      {
+        "episode": 7,
+        "seconds": 892,
+        "topic": "LANE",
+        "title": "Prepare o W antes do impacto",
+        "body": "Quando a barrigada for inevitável, inicie o ataque fortalecido antes do contato. Se Gragas ainda tiver velocidade para sair, limite a troca e evite tomar o barril na volta."
+      },
+      {
+        "episode": 21,
+        "seconds": 447,
+        "topic": "ITEMS",
+        "title": "Avalie a tenacidade pelo time",
+        "body": "Passos de Mercúrio encurtam o atordoamento da barrigada, sem remover o deslocamento. Valem mais quando o resto da equipe também tem controles que duram menos com tenacidade."
+      },
+      {
+        "episode": 16,
+        "seconds": 530,
+        "topic": "SKILLS",
+        "title": "Puxe quando ele virar as costas",
+        "body": "Se recuperar o controle ainda no alcance do E, puxe Gragas na saída para alongar a troca. Perto da torre dele, saia do ângulo do R antes de seguir."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Depois da barrigada, acompanhe a saída dele e mantenha distância da torre."
+  },
+  "Malphite": {
+    "difficulty": "TRANQUILA",
+    "verdict": "Empurre e saia do alcance do Q",
+    "notes": [
+      {
+        "episode": 8,
+        "seconds": 88,
+        "topic": "LANE",
+        "title": "Identifique onde está o dano",
+        "body": "Se ele repetir Q com Cometa, limpe a wave e saia da visão até a próxima. Ficar parado entre waves dá a ele várias oportunidades de acertar você de graça."
+      },
+      {
+        "episode": 8,
+        "seconds": 139,
+        "topic": "WAVE",
+        "title": "Bata na torre com wave suficiente",
+        "body": "Com Demolir, acompanhe o acúmulo de minions até a torre. Depois do nível 6, recue cedo se ele conseguir limpar a wave com o combo e prender você lá."
+      },
+      {
+        "episode": 8,
+        "seconds": 119,
+        "topic": "MACRO",
+        "title": "Force uma resposta na lateral",
+        "body": "Puxe a rota antes do objetivo e obrigue Malphite a escolher entre a torre e a iniciação. Se ele sair antes, avise e evite que seu time fique agrupado para o R."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Espere a velocidade roubada pelo Q acabar. Persiga na volta da wave se ele já não tiver R."
+  },
+  "Heimerdinger": {
+    "difficulty": "MUITO_DIFICIL",
+    "verdict": "Desmonte as torres antes do all-in",
+    "notes": [
+      {
+        "episode": 8,
+        "seconds": 500,
+        "topic": "LANE",
+        "title": "Reduza a pressão antes da wave",
+        "body": "Se chegar cedo e tiver uma volta segura à base, destrua as torres já colocadas e recupere a vida. Se já houver minions, priorize experiência fora do fogo cruzado."
+      },
+      {
+        "episode": 8,
+        "seconds": 527,
+        "topic": "SKILLS",
+        "title": "Provoque a granada",
+        "body": "Correr em linha reta permite que ele acerte o atordoamento e os foguetes fortalecidos. Finja a entrada, mude de direção e só estenda se a granada errar."
+      },
+      {
+        "episode": 8,
+        "seconds": 508,
+        "topic": "RUNES",
+        "title": "Recupere vida entre as waves",
+        "body": "Escudo de Doran, Ventos Revigorantes e Agilidade nos Pés ajudam a atravessar o poke. Use a velocidade de um ataque no minion para sair do alcance das torres."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Depois de desviar da granada, contorne as torres e encurte o caminho até ele."
+  },
+  "Aatrox": {
+    "difficulty": "SKILL",
+    "verdict": "Puxe no segundo Q, saia do terceiro",
+    "notes": [
+      {
+        "episode": 8,
+        "seconds": 993,
+        "topic": "LANE",
+        "title": "Observe o avanço junto do Q",
+        "body": "O primeiro Q com avanço costuma ficar fora do alcance do E. Desvie para o lado e veja se ele ainda pode recuar durante o segundo golpe antes de puxar."
+      },
+      {
+        "episode": 8,
+        "seconds": 1010,
+        "topic": "SKILLS",
+        "title": "Não alinhe o centro do Q3",
+        "body": "Aproxime Aatrox no segundo Q para escapar da ponta. No terceiro, puxá-lo coloca o centro do golpe em cima de você. Use Ghost para sair da área e volte em seguida."
+      },
+      {
+        "episode": 8,
+        "seconds": 975,
+        "topic": "ITEMS",
+        "title": "Reduza a cura na luta longa",
+        "body": "Considere corta-cura antes que ele combine a ult com a cura da passiva. Se já consegue manter o efeito aplicado, Quebrapassos ajuda a acompanhar os deslocamentos."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Use os passos laterais para desviar dos pontos de impacto e voltar após o Q3."
+  },
+  "Gwen": {
+    "difficulty": "SKILL",
+    "verdict": "Espere o avanço e respeite a névoa",
+    "notes": [
+      {
+        "episode": 10,
+        "seconds": 94,
+        "topic": "LANE",
+        "title": "Não desperdice o E de fora",
+        "body": "Se Gwen usar Q e avançar para a borda da névoa, você pode ficar fora da área e errar o puxão. Espere a névoa acabar ou entre nela por um ângulo seguro."
+      },
+      {
+        "episode": 10,
+        "seconds": 108,
+        "topic": "WAVE",
+        "title": "Faça Gwen atravessar a rota",
+        "body": "Pressione cedo e segure a volta da wave no seu lado. Quando ela gastar o avanço, persiga com Ghost. Se ela trouxer Ignite, preserve vida antes de tentar essa troca."
+      },
+      {
+        "episode": 10,
+        "seconds": 119,
+        "topic": "ITEMS",
+        "title": "Proteja-se do dano mágico",
+        "body": "Se o burst decidir o duelo, considere Hexdrinker antes do primeiro item completo. Com vantagem, Quebrapassos ajuda a continuar perto depois do avanço."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Acompanhe o avanço e saia do centro do Q quando ela empilhar as cargas."
+  },
+  "DrMundo": {
+    "difficulty": "SKILL",
+    "verdict": "Derrube a passiva e negue o cilindro",
+    "notes": [
+      {
+        "episode": 19,
+        "seconds": 1005,
+        "topic": "LANE",
+        "title": "Use o primeiro E para abrir a janela",
+        "body": "O primeiro puxão remove a proteção. Pise no cilindro antes do Mundo e dispute o espaço enquanto a passiva está fora. Faça isso cedo, quando a recarga pesa mais."
+      },
+      {
+        "episode": 10,
+        "seconds": 547,
+        "topic": "WAVE",
+        "title": "Faça a wave voltar",
+        "body": "Empurre a terceira ou quarta wave até a torre e segure a volta. Se Mundo só farmar com cutelos, aceite a vantagem de tropas. Considere corta-cura para o R."
+      },
+      {
+        "episode": 19,
+        "seconds": 1028,
+        "topic": "MACRO",
+        "title": "Use a prioridade fora do topo",
+        "body": "Se ele recuar demais para você matar, empurre e mova primeiro. Com visão e sua selva por perto, dispute os campos de cima ou apareça no meio antes da próxima wave."
+      }
+    ],
+    "spell": "Ignite",
+    "reason": "Aplique quando ele ativar o R para reduzir a cura na tentativa de execução. Primeiro, retire a passiva."
+  },
+  "Garen": {
+    "difficulty": "SKILL",
+    "verdict": "Não troque vida igual contra a passiva",
+    "notes": [
+      {
+        "episode": 10,
+        "seconds": 998,
+        "topic": "LANE",
+        "title": "Respeite o giro na primeira wave",
+        "body": "Ficar parado no E para negar experiência custa vida demais. Se os dois saírem com a mesma vida, Garen pode regenerar enquanto você continua exposto ao próximo combo."
+      },
+      {
+        "episode": 13,
+        "seconds": 108,
+        "topic": "WAVE",
+        "title": "Congele e faça Garen avançar",
+        "body": "Segure a wave perto da sua torre com vida para lutar. Se ele gastar a velocidade do Q para chegar ao farm, acompanhe na saída com Ghost e alongue a troca."
+      },
+      {
+        "episode": 13,
+        "seconds": 129,
+        "topic": "SKILLS",
+        "title": "Recalcule ao chegar no 6",
+        "body": "Com Ignite e R disponíveis, ele consegue finalizar antes de você empilhar a passiva. Afaste-se se já tomou uma troca ruim e evite esperar o silêncio para tentar curar com Q."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Deixe que ele use a velocidade do Q e persiga quando o giro estiver acabando."
+  },
+  "Irelia": {
+    "difficulty": "DIFICIL",
+    "verdict": "Negue os primeiros acúmulos na wave",
+    "notes": [
+      {
+        "episode": 12,
+        "seconds": 66,
+        "topic": "LANE",
+        "title": "Dispute os minions baixos",
+        "body": "No nível 1, ocupe espaço antes que os minions fiquem baixos juntos. Se Irelia conseguir saltar entre eles e completar a passiva, saia do alcance em vez de entrar no duelo."
+      },
+      {
+        "episode": 12,
+        "seconds": 123,
+        "topic": "WAVE",
+        "title": "Deixe a wave voltar",
+        "body": "Contra a passiva cheia, preserve experiência mesmo que perca ouro. Espere as tropas chegarem à torre e procure a resposta no nível 3, com menos alvos para os saltos."
+      },
+      {
+        "episode": 20,
+        "seconds": 107,
+        "topic": "SKILLS",
+        "title": "Observe a marca e o caminho do Q",
+        "body": "Ela pode saltar para dentro do seu Q e negar a cura, sobretudo se você estiver marcado. Espere o avanço e saia da linha do E antes de estender a troca."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Desvie das lâminas do E e acompanhe o último salto quando faltarem minions baixos."
+  },
+  "Singed": {
+    "difficulty": "SKILL",
+    "verdict": "Ganhe a wave sem correr atrás do veneno",
+    "notes": [
+      {
+        "episode": 12,
+        "seconds": 638,
+        "topic": "LANE",
+        "title": "Dispute o acesso ao proxy",
+        "body": "Limpe as tropas antes que ele consiga passar atrás da sua torre. Se ele já estiver cortando a wave, garanta o farm primeiro. Persegui-lo pelo veneno entrega tempo e experiência."
+      },
+      {
+        "episode": 12,
+        "seconds": 661,
+        "topic": "WAVE",
+        "title": "Volte junto dos minions",
+        "body": "Depois de limpar a wave, volte à base se houver tempo e acompanhe a próxima leva. Assim você consegue contestar a passagem dele antes que alcance os minions sozinho."
+      },
+      {
+        "episode": 12,
+        "seconds": 650,
+        "topic": "MACRO",
+        "title": "Avise o meio assim que ele sumir",
+        "body": "Ao limpar a wave atrás da torre, Singed ganha tempo para ir ao meio. Sinalize o caminho e só faça o mesmo na torre inimiga se souber onde estão o meio e a selva."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Guarde a velocidade para acompanhar uma rotação ao rio. Evite correr em linha reta pelo veneno."
+  },
+  "KSante": {
+    "difficulty": "SKILL",
+    "verdict": "Espere a carga do W terminar",
+    "notes": [
+      {
+        "episode": 13,
+        "seconds": 449,
+        "topic": "LANE",
+        "title": "Mude o lado a cada ataque",
+        "body": "Ande em arco e alterne a direção entre ataques para tirar os Qs da linha. Se ele ficar recuado, dispute o farm sem oferecer uma entrada perto da parede."
+      },
+      {
+        "episode": 12,
+        "seconds": 1242,
+        "topic": "SKILLS",
+        "title": "Não puxe durante a resistência",
+        "body": "O W carregado pode anular seu E. Guarde o puxão para o deslocamento ou para a saída com E. Na forma ofensiva dele, espere outro avanço antes de mirar seu Q."
+      },
+      {
+        "episode": 12,
+        "seconds": 1226,
+        "topic": "ITEMS",
+        "title": "Busque uma segunda rotação",
+        "body": "Lança de Shojin e Transcendência encurtam o intervalo entre Qs e Ws. Aproveite quando ele gastar o avanço para escapar do primeiro giro."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Mude o ângulo contra os Qs e recupere a distância depois do deslocamento."
+  },
+  "Sion": {
+    "difficulty": "TRANQUILA",
+    "verdict": "Negue o farm cedo e use Sion para empilhar",
+    "notes": [
+      {
+        "episode": 13,
+        "seconds": 859,
+        "topic": "LANE",
+        "title": "Ocupe o espaço dos minions",
+        "body": "Quando ele vier farmar, aproxime-se andando. Saia da linha do E e da área carregada do Q para chegar com vida à troca longa."
+      },
+      {
+        "episode": 13,
+        "seconds": 879,
+        "topic": "SKILLS",
+        "title": "Espere a aceleração passar",
+        "body": "Se ele tiver uma forma de acelerar depois do combo, segure o puxão até o fim do efeito. Abrir de E pode obrigar você a gastar Ghost só para recuperar a distância."
+      },
+      {
+        "episode": 13,
+        "seconds": 902,
+        "topic": "MACRO",
+        "title": "Troque o alvo depois da passiva",
+        "body": "Quando o escudo e a vida dele já segurarem o duelo por muito tempo, acumule cinco marcas em Sion na luta. Use o Flash para levar a passiva ao atirador assim que ele ficar exposto."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Contorne o Q carregado e persiga quando a aceleração dele terminar."
+  },
+  "Tryndamere": {
+    "difficulty": "DIFICIL",
+    "verdict": "Faça o R dele acabar longe de você",
+    "notes": [
+      {
+        "episode": 14,
+        "seconds": 83,
+        "topic": "LANE",
+        "title": "Interrompa a sequência de ataques",
+        "body": "Quando ele girar para cima de você, aplique W e ande para trás. Se a barra de fúria estiver alta, evite ficar parado trocando ataques e use o Q na saída."
+      },
+      {
+        "episode": 14,
+        "seconds": 201,
+        "topic": "SKILLS",
+        "title": "Force a ult antes do mergulho",
+        "body": "Se o seu R já obrigar Tryndamere a usar a ult, dá para trocar os dois recursos. Afaste-se durante a imortalidade e volte quando acabar. Não conte com um reset nesse intervalo."
+      },
+      {
+        "episode": 14,
+        "seconds": 232,
+        "topic": "MACRO",
+        "title": "Limpe a lateral primeiro",
+        "body": "Antes de agrupar, empurre a wave para longe da sua torre. Se Tryndamere tiver passagem livre até a base, combine quem vai responder antes de começar o objetivo."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Responda à aceleração dele e abra espaço durante a ult. Volte depois da imortalidade."
+  },
+  "Kennen": {
+    "difficulty": "DIFICIL",
+    "verdict": "Force a fuga antes de gastar Ghost",
+    "notes": [
+      {
+        "episode": 14,
+        "seconds": 485,
+        "topic": "RUNES",
+        "title": "Use um minion para acelerar",
+        "body": "Com Agilidade nos Pés pronta, ataque um minion e avance durante a aceleração. Se Kennen gastar o E só para recuar, guarde seu puxão para a próxima aproximação."
+      },
+      {
+        "episode": 17,
+        "seconds": 806,
+        "topic": "LANE",
+        "title": "Não corra para o atordoamento",
+        "body": "Se você já tem marcas, espere que caiam. Puxar Kennen com o E disponível facilita a resposta dele. Aplique o W assim que houver contato e pare se ele já tiver criado distância."
+      },
+      {
+        "episode": 17,
+        "seconds": 847,
+        "topic": "MACRO",
+        "title": "Evite dar uma ult em área",
+        "body": "Contra Ignite, respeite o burst no nível 6. Mais tarde, chegue pela lateral com visão e avise se ele sumir. Mantenha distância do seu atirador até ver onde Kennen vai entrar."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Espere o E e as marcas caírem antes de perseguir. Com a ult dele ativa, use para sair."
+  },
+  "Kayle": {
+    "difficulty": "DIFICIL",
+    "verdict": "Negue experiência antes do nível 6",
+    "notes": [
+      {
+        "episode": 14,
+        "seconds": 1011,
+        "topic": "LANE",
+        "title": "Pressione enquanto ela tem pouco alcance",
+        "body": "Ocupe o espaço entre Kayle e os minions quando for seguro. Se ela chegar ao nível 6 com botas e a wave protegida, vai ser difícil encostar sem gastar os dois feitiços."
+      },
+      {
+        "episode": 20,
+        "seconds": 855,
+        "topic": "SKILLS",
+        "title": "Reserve o E para o R",
+        "body": "Aproxime-se com Ghost e W se houver espaço. Se Kayle ainda tiver a ult e seu dano já finalizar, faça E seguido de R para reduzir a janela de invulnerabilidade."
+      },
+      {
+        "episode": 14,
+        "seconds": 1097,
+        "topic": "RUNES",
+        "title": "Anote quando ela gastar os feitiços",
+        "body": "Com Perspicácia Cósmica, uma troca simultânea de Flash ou Ghost pode abrir uma janela a seu favor. Segure a wave e force a próxima troca antes de o feitiço dela voltar."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Corra depois da lentidão do Q e poupe o puxão para impedir uma ult defensiva."
+  },
+  "Shen": {
+    "difficulty": "TRANQUILA",
+    "verdict": "Jogue do lado oposto à espada",
+    "notes": [
+      {
+        "episode": 16,
+        "seconds": 803,
+        "topic": "LANE",
+        "title": "Olhe a lâmina antes do primeiro minion",
+        "body": "Saia da linha entre Shen e a espada para negar os ataques fortalecidos. Se ele criar a zona de proteção, espere acabar antes de usar o W."
+      },
+      {
+        "episode": 16,
+        "seconds": 837,
+        "topic": "SKILLS",
+        "title": "Feche a rota de fuga",
+        "body": "Segure a wave no seu lado. Caminhe à frente de Shen enquanto bate para que ele continue no alcance do puxão quando acabar a provocação."
+      },
+      {
+        "episode": 15,
+        "seconds": 84,
+        "topic": "MACRO",
+        "title": "Cobre a saída com R",
+        "body": "Avise o destino da ult. Se puder alcançar a torre, empurre e pegue barricadas. Se já tiver um congelamento grande e pouco tempo para bater na torre, mantenha a negação de farm."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Atravesse a zona do W sem gastar o ataque fortalecido e recupere terreno após a provocação."
+  },
+  "Zaahen": {
+    "difficulty": "TRANQUILA",
+    "verdict": "Encerre a troca antes da ressurreição",
+    "notes": [
+      {
+        "episode": 15,
+        "seconds": 531,
+        "topic": "LANE",
+        "title": "Observe a passiva dele",
+        "body": "Se a barra estiver quase cheia e você ainda não tiver dano para finalizar, recue. A ressurreição pode durar o suficiente para você perder os acúmulos que construiu."
+      },
+      {
+        "episode": 15,
+        "seconds": 567,
+        "topic": "WAVE",
+        "title": "Congele depois de abrir vantagem",
+        "body": "Mantenha a wave perto da sua torre. Desvie do W, espere o E que ele usa para escapar do giro e puxe quando ele avançar para pegar um minion."
+      },
+      {
+        "episode": 15,
+        "seconds": 593,
+        "topic": "ITEMS",
+        "title": "Priorize velocidade e armadura",
+        "body": "Galvanizadas ajudam a espaçar os ataques e reduzem parte do dano dos golpes. Se a cura do Q e do R prolongar demais as trocas, considere corta-cura."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Dê espaço entre ataques e saia se a passiva dele estiver perto de completar."
+  },
+  "Nasus": {
+    "difficulty": "FACIL",
+    "verdict": "Faça cada acúmulo de Q custar vida",
+    "notes": [
+      {
+        "episode": 17,
+        "seconds": 45,
+        "topic": "LANE",
+        "title": "Espere a animação do Q",
+        "body": "Fique perto do minion que ele quer finalizar. Quando Nasus gastar Q na tropa, ataque, aplique W e acompanhe andando. Use o puxão quando ele tentar sair."
+      },
+      {
+        "episode": 17,
+        "seconds": 78,
+        "topic": "WAVE",
+        "title": "Aceite a pressão do E",
+        "body": "Se ele farmar de longe com E, saia da área de dano e deixe os minions voltarem. Reduza o excesso de tropas e trave a wave para continuar negando acúmulos de Q."
+      },
+      {
+        "episode": 17,
+        "seconds": 105,
+        "topic": "ITEMS",
+        "title": "Encurte o Murchar",
+        "body": "Passos de Mercúrio reduzem a duração do W. Se o problema é ficar tempo demais sem conseguir atacar ou acompanhar Nasus, avalie tenacidade antes de comprar só resistência à lentidão."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Espere o Murchar perder força e persiga quando ele avançar para farmar."
+  },
+  "Pantheon": {
+    "difficulty": "DIFICIL",
+    "verdict": "Guarde a execução para depois do escudo",
+    "notes": [
+      {
+        "episode": 17,
+        "seconds": 426,
+        "topic": "RUNES",
+        "title": "Recupere o poke da lança",
+        "body": "Escudo de Doran e Ventos Revigorantes permitem ceder menos espaço. Não conte com a mana dele acabando rápido. Comece a luta longa com vida para absorver a primeira rotação."
+      },
+      {
+        "episode": 17,
+        "seconds": 476,
+        "topic": "LANE",
+        "title": "Espere o salto antes do Q",
+        "body": "Se ele ainda tem W, pode saltar para dentro da lâmina. Quando gastar o salto, abra o espaço do giro e caminhe de lado para desviar das próximas lanças."
+      },
+      {
+        "episode": 17,
+        "seconds": 615,
+        "topic": "SKILLS",
+        "title": "Mude o ângulo do R",
+        "body": "O E de Pantheon protege a frente. Guarde a execução até o escudo cair ou passe para trás dele. Use Flash para isso só quando tiver certeza do dano e da saída."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Contorne o escudo para finalizar ou estenda a troca assim que a proteção cair."
+  },
+  "TahmKench": {
+    "difficulty": "SKILL",
+    "verdict": "Saia da troca antes da terceira marca",
+    "notes": [
+      {
+        "episode": 18,
+        "seconds": 50,
+        "topic": "LANE",
+        "title": "Conte as marcas em você",
+        "body": "Com três marcas, o Q pode atordoar. Depois do 6, ele ainda pode engolir você e levar para a torre. Jogue do seu lado e saia cedo quando ele se aproximar desse limite."
+      },
+      {
+        "episode": 18,
+        "seconds": 85,
+        "topic": "WAVE",
+        "title": "Faça Tahm gastar mana na wave",
+        "body": "Congele perto da sua torre e obrigue-o a usar Q no farm. Desvie da língua para negar a cura e reserve o puxão para quando ele tentar mergulhar com W."
+      },
+      {
+        "episode": 18,
+        "seconds": 146,
+        "topic": "MACRO",
+        "title": "Confira quem ele pode salvar",
+        "body": "Tahm pode engolir um aliado que está perto de morrer. Espere o resgate antes de comprometer o R ou escolha um alvo fora do alcance dele para o primeiro reset."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Desvie da língua e ganhe espaço para as marcas caírem antes de reentrar."
+  },
+  "Sett": {
+    "difficulty": "DIFICIL",
+    "verdict": "Force o E de longe e desvie do centro do W",
+    "notes": [
+      {
+        "episode": 21,
+        "seconds": 883,
+        "topic": "LANE",
+        "title": "Não aceite a sequência de socos",
+        "body": "Fique na borda do alcance para forçar Sett a abrir de E. Se ele já gastou o puxão, intercale movimento entre seus ataques e saia de lado quando a barra do W encher."
+      },
+      {
+        "episode": 18,
+        "seconds": 527,
+        "topic": "RUNES",
+        "title": "Proteja a primeira troca",
+        "body": "Osso Revestido reduz a sequência de golpes quando Sett entra com E. Se a runa já caiu, espere voltar para disputar uma wave em que ele pode atordoar você."
+      },
+      {
+        "episode": 21,
+        "seconds": 835,
+        "topic": "MACRO",
+        "title": "Não vire o projétil do Sett",
+        "body": "Mantenha o corpo fora da linha entre Sett e seus carries. Se ele usar o R em você, o impacto pode atingir o time inteiro. Entre por um ângulo lateral."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Use a velocidade para escapar da faixa central do W sem gastar Flash."
+  },
+  "Gangplank": {
+    "difficulty": "SKILL",
+    "verdict": "Ganhe o barril antes de perseguir",
+    "notes": [
+      {
+        "episode": 18,
+        "seconds": 960,
+        "topic": "LANE",
+        "title": "Use ataque e W no barril",
+        "body": "Quando o barril ainda precisar de dois golpes, use ataque básico e reinicie com W. Se ele já estiver a um golpe, bata direto. Negar a explosão impede a renovação da passiva dele."
+      },
+      {
+        "episode": 18,
+        "seconds": 924,
+        "topic": "RUNES",
+        "title": "Preserve vida para a entrada",
+        "body": "Escudo de Doran e Ventos Revigorantes ajudam contra o Q repetido. Ceda algum ouro quando precisar escolher entre um minion e ficar saudável para o próximo all-in."
+      },
+      {
+        "episode": 18,
+        "seconds": 998,
+        "topic": "SKILLS",
+        "title": "Avance durante o disparo",
+        "body": "Quando ele parar para atirar ou bater no barril, encurte a distância. Antes de executar, considere a cura da laranja. Se ele já a usou, a próxima troca fica mais previsível."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Ganhe a corrida até o próximo barril e persiga quando ele gastar a laranja."
+  },
+  "Ornn": {
+    "difficulty": "SKILL",
+    "verdict": "Interrompa a sequência de Fragilidade",
+    "notes": [
+      {
+        "episode": 19,
+        "seconds": 460,
+        "topic": "LANE",
+        "title": "Respeite o ataque depois do sopro",
+        "body": "Ornn pode acelerar depois de acertar o W e o ataque seguinte. Afaste-se do sopro e espere ele gastar a velocidade para perseguir em uma rota longa."
+      },
+      {
+        "episode": 19,
+        "seconds": 499,
+        "topic": "SKILLS",
+        "title": "Guarde o E para quebrar o combo",
+        "body": "Saia da linha do Q e das paredes. Espere a parte imparável do W terminar e procure interromper o próximo avanço antes que Ornn encadeie as marcas de Fragilidade."
+      },
+      {
+        "episode": 19,
+        "seconds": 570,
+        "topic": "MACRO",
+        "title": "Use Ornn como primeiro alvo",
+        "body": "Se ele ficar na frente, empilhe a passiva nele. Com cinco marcas, procure um Q com Flash na retaguarda quando ela se aproximar. Antes disso, mantenha a pressão na lateral."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Contorne o sopro e a linha da ult. Depois da investida, fique entre ele e a torre."
+  },
+  "Yone": {
+    "difficulty": "SKILL",
+    "verdict": "Desvie do Q3 e alongue a resposta",
+    "notes": [
+      {
+        "episode": 21,
+        "seconds": 119,
+        "topic": "LANE",
+        "title": "Negue o alcance máximo",
+        "body": "Yone quer acertar W e Q e sair antes da resposta. Ande de lado quando o vento do terceiro Q aparecer. Se ele errar o avanço, caminhe para cortar a retirada."
+      },
+      {
+        "episode": 21,
+        "seconds": 142,
+        "topic": "SKILLS",
+        "title": "Espere o deslocamento do E",
+        "body": "Se você iniciar com o puxão, Yone ainda pode usar E para escapar da lâmina. Ganhe distância com Ghost, aplique a lentidão do Quebrapassos e mantenha o puxão para depois."
+      },
+      {
+        "episode": 21,
+        "seconds": 62,
+        "topic": "ITEMS",
+        "title": "Acompanhe a compra de botas",
+        "body": "Se Yone fechar botas cedo, Galvanizadas ajudam a acompanhar o ritmo e segurar os ataques. Quando ele for a única fonte física relevante, avalie as outras ameaças antes de fechar esse par."
+      }
+    ],
+    "spell": "Ghost",
+    "reason": "Desvie dos Qs e persiga perto do ponto de retorno do E."
+  }
+}

@@ -1,2 +1,57 @@
-# MonoDarius
-Guia de matchups do Darius em português com análise das duas composições e plano de jogo para o draft 5v5.
+# Mono Darius
+
+Guia de Darius top em português com 36 confrontos, busca de campeões, favoritos, duas skins e análise do draft 5v5. O app roda localmente em Java 21.
+
+## Como usar
+
+1. Em **Matchups**, pressione `/` para buscar no computador ou toque em **Trocar adversário** no celular. A tecla Enter abre o primeiro resultado. É possível procurar por GP, Morde ou outro apelido cadastrado.
+2. Veja os três pontos da rota e o par de feitiços sugerido para o duelo. Clique em **Analisar draft** para manter o topo escolhido.
+3. Preencha as posições em **Seu time** e **Adversários**. A seção **Como ganhar** se atualiza a cada escolha. Leia a condição de vitória, os feitiços para a partida, a entrada, o alvo, a jogada de mapa e a habilidade que pode impedir a execução.
+4. Use **Exemplo com 4 ranged** para testar. Contra Mordekaiser, a sugestão de duelo é Flash + Ignite. Com Kindred, Ahri, Caitlyn e Janna do outro lado, a sugestão muda para Flash + Ghost. A equipe pode entrar depois da Vi, manter o controle com Nautilus e buscar um pickoff antes do objetivo. **Voltar ao meu draft** recupera os picks anteriores.
+
+O navegador guarda os favoritos e a skin localmente. Os picks permanecem durante a sessão da aba. O servidor não precisa de conta nem de uma chave de API. Algumas artes, ícones e fontes dependem da internet.
+
+## Executar
+
+No pacote compilado, extraia a pasta e abra `Iniciar.cmd` no Windows com Java 21 instalado. Acesse [127.0.0.1:8097](http://127.0.0.1:8097/). Para encerrar, use Ctrl+C na janela do servidor. Em outro sistema, execute `java -jar MonoDarius.jar`. A variável de ambiente `PORT` permite mudar a porta.
+
+Para compilar a partir deste repositório, use JDK 21, Node.js 22.12 ou superior compatível com Vite 7 e npm. Na raiz, execute no PowerShell:
+
+```powershell
+Set-Location frontend
+npm.cmd install
+npm.cmd run build
+Set-Location ../backend
+.\gradlew.bat test bootJar
+java -jar build/libs/MonoDarius.jar
+```
+
+Em Linux ou macOS, use `npm` e `./gradlew`. Compile o frontend antes do JAR. O Gradle inclui o conteúdo de `frontend/dist` no executável. Para desenvolvimento, inicie `bootRun` no backend e `npm run dev` no frontend.
+
+## Conteúdo e limites
+
+Os 21 episódios da [série Darius Matchups de Federals1](https://www.youtube.com/playlist?list=PLC2w3MdktflnihkDY_YDCBfje634VVHB5) serviram de base para 108 dicas em português. Cada dica em `data/series.json` tem episódio e tempo de referência. O projeto também preserva 19 observações anteriores de outros criadores. Os vídeos e as transcrições integrais ficam fora do repositório.
+
+As classificações de dificuldade, as escolhas de feitiços e os planos de composição são sugestões editoriais. Os episódios abrangem patches diferentes. Os padrões de troca foram adaptados e os efeitos de itens e runas podem mudar. O draft só considera os picks informados. Ouro, nível, visão, recargas reais e desempenho dos jogadores ficam por conta de quem está na partida.
+
+O catálogo contém 173 campeões, com Darius fixo. Os [136 adversários sem guia individual](COBERTURA.md) aparecem no filtro **Sem guia** e podem ser selecionados no draft.
+
+## Projeto
+
+- React, TypeScript, Tailwind e Vite em `frontend`.
+- Spring Boot e Java em `backend`. `GamePlanner` calcula a condição de vitória, o papel do Darius e a troca de feitiços. Os perfis incluem alcance no 5v5, iniciação, ameaça de mergulho, proteção, pressão de lateral e poke.
+- `GET /api/catalog` entrega campeões e confrontos. `POST /api/draft` recebe os cinco adversários e quatro aliados. A ordem é topo, selva, meio, atirador e suporte, com o topo aliado omitido. Cada vaga livre recebe uma string vazia. O campo opcional `core` seleciona uma das aberturas disponíveis. A resposta contém `plan` e as alternativas documentadas de itens, quando houver.
+- O catálogo compilado já faz parte do projeto. Para regenerá-lo, execute `python scripts/sync_codex.py` com Python 3.11 ou posterior. O script valida o vínculo entre os confrontos e os episódios, atualiza a lista de cobertura e usa o índice revisado de quatro fontes quando não existe uma coleta local.
+- Os testes auxiliares rodam com `python -m unittest discover -s tests -v`. A integração de legendas requer yt-dlp e FFmpeg. A [coleta original](FASE0.md) é opcional e separada da edição dos guias da série.
+
+Exemplo de corpo para a análise do draft
+
+```json
+{
+  "enemies": ["Mordekaiser", "Kindred", "Ahri", "Caitlyn", "Janna"],
+  "allies": ["Vi", "Viktor", "Jinx", "Nautilus"]
+}
+```
+
+Projeto independente da comunidade, sem vínculo com a Riot Games. League of Legends, os campeões e as artes pertencem à Riot Games. Artes de jogo via [Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+

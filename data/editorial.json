@@ -1,0 +1,619 @@
+{
+  "traits": {
+    "AUTO_AD": [
+      "Vayne",
+      "Jax",
+      "Ashe",
+      "Varus",
+      "Draven",
+      "Caitlyn",
+      "Jinx",
+      "KogMaw",
+      "MasterYi",
+      "Tryndamere",
+      "Tristana",
+      "Twitch",
+      "Aphelios",
+      "Kalista",
+      "Sivir",
+      "Samira",
+      "Kindred",
+      "Xayah",
+      "Yunara",
+      "Zeri"
+    ],
+    "REDUCIBLE_CC": [
+      "Ahri",
+      "Morgana",
+      "Leona",
+      "Lux",
+      "TwistedFate",
+      "Ashe",
+      "Nautilus",
+      "Amumu",
+      "Lissandra",
+      "Renekton",
+      "Pantheon",
+      "Annie",
+      "Veigar",
+      "Neeko"
+    ],
+    "MAGIC": [
+      "Ahri",
+      "Akali",
+      "Amumu",
+      "Anivia",
+      "Annie",
+      "AurelionSol",
+      "Aurora",
+      "Azir",
+      "Brand",
+      "Cassiopeia",
+      "Diana",
+      "Ekko",
+      "Elise",
+      "Evelynn",
+      "Fiddlesticks",
+      "Galio",
+      "Gragas",
+      "Gwen",
+      "Heimerdinger",
+      "Hwei",
+      "Karthus",
+      "Kassadin",
+      "Katarina",
+      "Kennen",
+      "Leblanc",
+      "Lillia",
+      "Lissandra",
+      "Lux",
+      "Malzahar",
+      "Mel",
+      "Mordekaiser",
+      "Morgana",
+      "Neeko",
+      "Orianna",
+      "Rumble",
+      "Ryze",
+      "Swain",
+      "Sylas",
+      "Syndra",
+      "Taliyah",
+      "Teemo",
+      "Veigar",
+      "Velkoz",
+      "Vex",
+      "Viktor",
+      "Vladimir",
+      "Xerath",
+      "Ziggs",
+      "Zoe",
+      "Zyra"
+    ]
+  },
+  "catalog": {
+    "matchups": {
+      "Vayne": {
+        "champion": "Vayne",
+        "difficulty": null,
+        "verdict": "Counter de rota",
+        "verdictNote": "vLane",
+        "notes": [
+          "vLane",
+          "vFlash",
+          "vSide",
+          "vItem",
+          "vCamps"
+        ],
+        "skillOrder": []
+      },
+      "Gangplank": {
+        "champion": "Gangplank",
+        "difficulty": null,
+        "verdict": "Disputa de barris",
+        "verdictNote": "gpBarrel",
+        "notes": [
+          "gpBarrel",
+          "gpTrade",
+          "gpFlash",
+          "gpRengar",
+          "gpFight",
+          "gpFront",
+          "gpA",
+          "gpAP",
+          "gpB"
+        ],
+        "skillOrder": []
+      },
+      "DrMundo": {
+        "champion": "DrMundo",
+        "difficulty": null,
+        "verdict": "Replay de Grão-Mestre",
+        "verdictNote": "mFlash",
+        "notes": [
+          "mFlash",
+          "mInv",
+          "mRunes"
+        ],
+        "skillOrder": []
+      },
+      "Olaf": {
+        "champion": "Olaf",
+        "difficulty": null,
+        "verdict": "Duelo com vantagem",
+        "verdictNote": "oRune",
+        "notes": [
+          "oRune",
+          "oCC"
+        ],
+        "skillOrder": []
+      }
+    },
+    "items": {
+      "youmuu": {
+        "id": "youmuu",
+        "name": "Lâmina Fantasma de Youmuu",
+        "group": "CORE",
+        "icon": 3142
+      },
+      "stride": {
+        "id": "stride",
+        "name": "Quebrapassos",
+        "group": "CORE",
+        "icon": 6631
+      },
+      "swift": {
+        "id": "swift",
+        "name": "Botas da Rapidez",
+        "group": "BOOTS",
+        "icon": 3009
+      },
+      "force": {
+        "id": "force",
+        "name": "Força da Natureza",
+        "group": "DEFENSE",
+        "icon": 4401
+      },
+      "deadmans": {
+        "id": "deadmans",
+        "name": "Couraça do Defunto",
+        "group": "DEFENSE",
+        "icon": 3742
+      },
+      "dd": {
+        "id": "dd",
+        "name": "Dança da Morte",
+        "group": "DEFENSE",
+        "icon": 6333
+      },
+      "executioner": {
+        "id": "executioner",
+        "name": "Chamado do Carrasco",
+        "group": "COMPONENT",
+        "icon": 3123
+      },
+      "cloak": {
+        "id": "cloak",
+        "name": "Capa de resistência mágica",
+        "group": "COMPONENT",
+        "icon": null
+      }
+    },
+    "runes": {
+      "surge": {
+        "id": "surge",
+        "name": "Avanço da Tempestade",
+        "tree": "Feitiçaria"
+      },
+      "nimbus": {
+        "id": "nimbus",
+        "name": "Manto de Nimbus",
+        "tree": "Feitiçaria"
+      },
+      "celerity": {
+        "id": "celerity",
+        "name": "Celeridade",
+        "tree": "Feitiçaria"
+      },
+      "storm": {
+        "id": "storm",
+        "name": "Tempestade Crescente",
+        "tree": "Feitiçaria"
+      },
+      "alacrity": {
+        "id": "alacrity",
+        "name": "Lenda: Espontaneidade",
+        "tree": "Precisão"
+      },
+      "triumph": {
+        "id": "triumph",
+        "name": "Triunfo",
+        "tree": "Precisão"
+      },
+      "speed": {
+        "id": "speed",
+        "name": "Velocidade de ataque",
+        "tree": "Fragmentos"
+      },
+      "adaptive": {
+        "id": "adaptive",
+        "name": "Força adaptativa",
+        "tree": "Fragmentos"
+      },
+      "tenacity": {
+        "id": "tenacity",
+        "name": "Tenacidade e resistência a lentidão",
+        "tree": "Fragmentos"
+      }
+    },
+    "notes": {
+      "vLane": {
+        "topic": "LANE",
+        "title": "A vantagem é da Vayne",
+        "body": "Berg considera Vayne um counter. Na avaliação dele, a adversária teria vencido a rota se tivesse executado bem o confronto.",
+        "ref": {
+          "source": "P0mEmW1X8As",
+          "seconds": 331
+        },
+        "items": [],
+        "runes": []
+      },
+      "vFlash": {
+        "topic": "SPELLS",
+        "title": "O fator surpresa do Flash",
+        "body": "Depois da primeira entrada com Flash, o mesmo adversário passa a guardar distância. Berg diz que repetir a jogada contra ele perde eficácia.",
+        "ref": {
+          "source": "P0mEmW1X8As",
+          "seconds": 614
+        },
+        "items": [],
+        "runes": []
+      },
+      "vSide": {
+        "topic": "MACRO",
+        "title": "Troca de rota com Viktor",
+        "body": "Na lateral, Berg prefere enfrentar a Ahri e deixar a Vayne para o Viktor aliado. Essa divisão vale para o draft daquela partida.",
+        "ref": {
+          "source": "P0mEmW1X8As",
+          "seconds": 681
+        },
+        "items": [],
+        "runes": []
+      },
+      "vItem": {
+        "topic": "ITEMS",
+        "title": "Ressalva sobre o Quebrapassos",
+        "body": "Berg critica o custo do item e, logo depois, comenta a dificuldade de alcançar alvos móveis. Ele não fecha uma build para o confronto nesse trecho.",
+        "ref": {
+          "source": "P0mEmW1X8As",
+          "seconds": 17
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpBarrel": {
+        "topic": "LANE",
+        "title": "A disputa do barril",
+        "body": "Chaverin identifica o barril que errou como o motivo de ter perdido a chance de matar Gangplank.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 152
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpFlash": {
+        "topic": "SPELLS",
+        "title": "Janela entre os dois Flashes",
+        "body": "O Flash de Chaverin voltaria primeiro. Aos 5min13s, ele identifica a chance de iniciar antes de Gangplank recuperar o próprio Flash.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 299
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpFight": {
+        "topic": "MACRO",
+        "title": "Uma entrada antes do dragão",
+        "body": "Chaverin queria que um aliado iniciasse e atraísse habilidades inimigas. Isso daria espaço para ele entrar na luta pelo dragão.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 1152
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpFront": {
+        "topic": "MACRO",
+        "title": "Quem começa a luta?",
+        "body": "Com Senna de suporte e sem a entrada que esperava do Rengar, Chaverin relata que precisou assumir a linha de frente.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 1469
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpA": {
+        "topic": "ITEMS",
+        "title": "Caminho de Youmuu",
+        "body": "Chaverin cita Couraça do Defunto como segundo item na linha de Youmuu. A conversa é sobre opções gerais de build.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 259
+        },
+        "items": [
+          "youmuu",
+          "deadmans"
+        ],
+        "runes": []
+      },
+      "gpAP": {
+        "topic": "ITEMS",
+        "title": "Ajuste contra dano mágico",
+        "body": "Na linha de Youmuu e Couraça, Chaverin cita uma capa de resistência mágica contra AP antes de seguir para Dança da Morte.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 268
+        },
+        "items": [
+          "youmuu",
+          "deadmans",
+          "cloak",
+          "dd"
+        ],
+        "runes": []
+      },
+      "gpB": {
+        "topic": "ITEMS",
+        "title": "Alternativa de Quebrapassos",
+        "body": "Ao abrir de Quebrapassos, Chaverin diz preferir Dança da Morte em segundo. É uma alternativa à linha de Youmuu.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 278
+        },
+        "items": [
+          "stride",
+          "dd"
+        ],
+        "runes": []
+      },
+      "oRune": {
+        "topic": "RUNES",
+        "title": "Conquistador em um duelo com vantagem",
+        "body": "Com a vantagem que abriu, o jogador diz que já poderia encarar Olaf de frente se tivesse escolhido Conquistador. A fala é hipotética.",
+        "ref": {
+          "source": "5K3ioGfhmLg",
+          "seconds": 337
+        },
+        "items": [],
+        "runes": []
+      },
+      "oCC": {
+        "topic": "ITEMS",
+        "title": "O controle veio do Nautilus",
+        "body": "O jogador explica por que o QSS falhou. Ele estava no ar e, aos 10min36s, identifica o Q do Nautilus como a origem do controle.",
+        "ref": {
+          "source": "5K3ioGfhmLg",
+          "seconds": 622
+        },
+        "items": [],
+        "runes": []
+      },
+      "mFlash": {
+        "topic": "SPELLS",
+        "title": "Ignite e Flash no topo",
+        "body": "A descrição do replay registra Ignite e Flash contra Dr. Mundo. O uso de Fantasma não aparece nessa partida.",
+        "ref": {
+          "source": "MMTA9Q7um7Y",
+          "seconds": null
+        },
+        "items": [],
+        "runes": []
+      },
+      "mInv": {
+        "topic": "ITEMS",
+        "title": "Inventário do replay",
+        "body": "O replay registra os seis itens abaixo. A descrição não informa a ordem em que foram comprados.",
+        "ref": {
+          "source": "MMTA9Q7um7Y",
+          "seconds": null
+        },
+        "items": [
+          "youmuu",
+          "swift",
+          "force",
+          "deadmans",
+          "dd",
+          "executioner"
+        ],
+        "runes": []
+      },
+      "mRunes": {
+        "topic": "RUNES",
+        "title": "Página registrada no replay",
+        "body": "Feitiçaria com Precisão secundária. A descrição inclui os três fragmentos usados nessa partida.",
+        "ref": {
+          "source": "MMTA9Q7um7Y",
+          "seconds": null
+        },
+        "items": [],
+        "runes": [
+          "surge",
+          "nimbus",
+          "celerity",
+          "storm",
+          "alacrity",
+          "triumph",
+          "speed",
+          "adaptive",
+          "tenacity"
+        ]
+      },
+      "gpTrade": {
+        "topic": "LANE",
+        "title": "O tempo da passiva do GP",
+        "body": "A passiva de Gangplank voltou antes do que Chaverin esperava. Ele reconhece o erro de cálculo na troca logo no começo da partida.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 36
+        },
+        "items": [],
+        "runes": []
+      },
+      "gpRengar": {
+        "topic": "LANE",
+        "title": "A pressão depois do gank",
+        "body": "Chaverin avalia que, mesmo sem a ajuda do Rengar, poderia usar a ult para deixar Gangplank com pouca vida e sem Flash. A próxima troca seria a chance de finalizar.",
+        "ref": {
+          "source": "DuX26acjaPM",
+          "seconds": 326
+        },
+        "items": [],
+        "runes": []
+      },
+      "vCamps": {
+        "topic": "MACRO",
+        "title": "Pressão na selva do topo",
+        "body": "Aos 7min09s, Berg aponta a oportunidade de roubar os campos do lado de cima. Ele comenta a jogada daquele momento, sem definir uma sequência fixa de wave.",
+        "ref": {
+          "source": "P0mEmW1X8As",
+          "seconds": 429
+        },
+        "items": [],
+        "runes": []
+      }
+    }
+  },
+  "draftRules": [
+    {
+      "when": {
+        "lane": "Gangplank",
+        "enemies": [],
+        "allies": [],
+        "threats": [
+          "MAGIC"
+        ]
+      },
+      "note": "gpAP",
+      "priority": 10,
+      "group": "core"
+    },
+    {
+      "when": {
+        "lane": "Gangplank",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "gpA",
+      "priority": 4,
+      "group": "core"
+    },
+    {
+      "when": {
+        "lane": "Gangplank",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "gpB",
+      "priority": 1,
+      "group": "core"
+    },
+    {
+      "when": {
+        "lane": null,
+        "enemies": [
+          "Nautilus"
+        ],
+        "allies": [],
+        "threats": []
+      },
+      "note": "oCC",
+      "priority": 8,
+      "group": null
+    },
+    {
+      "when": {
+        "lane": "Olaf",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "oRune",
+      "priority": 3,
+      "group": null
+    },
+    {
+      "when": {
+        "lane": "DrMundo",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "mInv",
+      "priority": 5,
+      "group": null
+    },
+    {
+      "when": {
+        "lane": "DrMundo",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "mRunes",
+      "priority": 4,
+      "group": null
+    },
+    {
+      "when": {
+        "lane": "Vayne",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "vItem",
+      "priority": 3,
+      "group": null
+    }
+  ],
+  "macroRules": [
+    {
+      "when": {
+        "lane": "Vayne",
+        "enemies": [
+          "Ahri"
+        ],
+        "allies": [
+          "Viktor"
+        ],
+        "threats": []
+      },
+      "note": "vSide"
+    },
+    {
+      "when": {
+        "lane": "Gangplank",
+        "enemies": [],
+        "allies": [],
+        "threats": []
+      },
+      "note": "gpFight"
+    },
+    {
+      "when": {
+        "lane": "Gangplank",
+        "enemies": [],
+        "allies": [
+          "Rengar",
+          "Senna"
+        ],
+        "threats": []
+      },
+      "note": "gpFront"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Material local, dados de reprodução e transcrições
+data/raw_youtube/
+data/knowledge_by_matchup.json
+data/review_queue.json
+data/coverage.json
+work/
+outputs/
+.venv/
+__pycache__/
+*.py[cod]
+*.part
+*.tmp
+*.srt
+*.vtt
+*.mp4
+*.webm
+*.info.json
+.env
+
+# Java e Vite
+backend/.gradle/
+backend/build/
+frontend/node_modules/
+frontend/dist/
+/MonoDarius.jar
+*.log
+*.class
+javac.*.args
+.idea/
+*.iml
+.DS_Store
