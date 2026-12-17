@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Aperture, ArrowRight, Crosshair, Gem, ShoppingBag, Swords, Route } from 'lucide-react'
+import { Aperture, Gem, ShoppingBag, Swords, Route } from 'lucide-react'
 import { cdn } from './domain'
 import { SpellPair } from './shared'
 import { items, laneBuild, teamBuild, type Buy, type setupRunes } from './builds'
@@ -14,7 +14,9 @@ export function Views({global=false,open,change}:{global?:boolean;open:boolean;c
 }
 const runeUrls:Record<string,string> = {
   'Conquistador':'Precision/Conqueror/Conqueror',
-  'Agilidade nos Pés':'Precision/FleetFootwork/FleetFootwork',
+  'Avanço da Tempestade':'Sorcery/PhaseRush/PhaseRush',
+  'Ímpeto Gradual':'Sorcery/PhaseRush/PhaseRush',
+  'Tempestade Crescente':'Sorcery/GatheringStorm/GatheringStorm',
   'Triunfo':'Precision/Triumph',
   'Lenda: Espontaneidade':'Precision/LegendAlacrity/LegendAlacrity',
   'Até a Morte':'Sorcery/LastStand/LastStand',
@@ -32,10 +34,20 @@ function Icon({id,rune}:{id?:number;rune?:string}) {
 }
 type Runes = ReturnType<typeof setupRunes>
 function RunePage({r}:{r:Runes}) {
+  const [classic,setClassic] = useState(false)
+  const historical = classic && !!r.classic
+  const primary = historical ? ['Ímpeto Gradual', ...r.primary.slice(1)] : r.primary
   return <article className="build-card rune-page">
     <h3><Aperture size={20}/>Página de runas</h3>
-    {[{title:'Precisão',rows:r.primary,why:r.reason},{title:r.secondary,rows:r.minors,why:r.why}].map(t=>
-      <section key={t.title} className="rune-path">
+    {r.classic && <>
+      <div className="rune-mode" role="group" aria-label="Versão da runa de mobilidade">
+        <button aria-pressed={!historical} onClick={()=>setClassic(false)}>Atual · 26.24</button>
+        <button aria-pressed={historical} onClick={()=>setClassic(true)}>Ímpeto Gradual · até 26.8</button>
+      </div>
+      <p className="rune-info">{historical ? 'Página histórica. Para jogar na 26.24, selecione Avanço da Tempestade.' : 'Avanço da Tempestade substituiu Ímpeto Gradual na 26.9. A ativação mudou.'}</p>
+    </>}
+    {[{title:r.tree,rows:primary,why:historical?r.classic:r.reason},{title:r.secondary,rows:r.minors,why:r.why}].map(t=>
+      <section key={t.title} className="rune-path" data-tree={t.title}>
         <h4 className="micro">{t.title}</h4>
         <ul>{t.rows.map(n=><li key={n}><Icon rune={n}/>{n}</li>)}</ul>
         <p>{t.why}</p>
@@ -56,16 +68,6 @@ function Purchases({title,list,offset,labels}:{title:string;list:Buy[];offset?:n
     </li>)}</ol>
   </section>
 }
-export function StackPlan({context:c}:{context?:Context}) {
-  return <article className="stack-guide">
-    <h3><Crosshair size={19}/>{c ? 'Cinco marcas e reset':'Como completar as cinco marcas'}</h3>
-    <div className="combo" aria-label="Sequência de cinco marcas">{['AA','W','Q externo','AA','AA'].map((s,i)=>
-      <span key={i}><b>{i+1}</b>{s}</span>)}<ArrowRight size={15}/><strong>R</strong>
-    </div>
-    <p>{c?'Comece em '+c.anchor+' se estiver ao seu alcance. ':''}AA é o ataque básico. Use W logo após o primeiro ataque, dê um passo para acertar a lâmina e ande entre os próximos ataques. O cabo do Q e o puxão do E não aplicam marcas.</p>
-    <p>Com cinco marcas ou um abate de R, acerte outro campeão com um ataque ou a lâmina do Q para aplicar as cinco de uma vez. Se o R já mata, execute mesmo antes da quinta e use a nova ativação no próximo alvo.</p>
-  </article>
-}
 export function BuildPage({context:c,global=false}:{context:Context;global?:boolean}) {
   const lane = laneBuild(c)
   const team = global ? teamBuild(c) : null
@@ -84,7 +86,7 @@ export function BuildPage({context:c,global=false}:{context:Context;global?:bool
       <ol>{[...team.core,...team.later].map((b,i)=><li key={b.id} title={items[b.id]} aria-label={i+1+' · '+items[b.id]}><Icon id={b.id}/></li>)}</ol>
     </section>}
     <div className="build-grid">
-      <RunePage r={build.runes}/>
+      <RunePage key={c.top} r={build.runes}/>
       <article className="build-card shopping">
         <h3><ShoppingBag size={20}/>{global?'Compras para o 5v5':'Compras para ganhar a rota'}</h3>
         {!team && <Purchases title="Começo de rota" list={lane.early} labels={['Saída','1ª volta']}/>}
@@ -93,8 +95,6 @@ export function BuildPage({context:c,global=false}:{context:Context;global?:bool
         <Purchases title={global?'Opcionais para substituir':'Opcionais contra '+rival} list={build.optional}/>
       </article>
     </div>
-    <StackPlan context={global?c:undefined}/>
     <p className="build-credit">Referência 26.24 · Os obrigatórios formam o núcleo sugerido. Antecipe defesa se estiver atrás. {global?'Perfis supõem builds comuns. Confira o dano e os itens reais no placar.':'Compare com a composição completa no Draft 5v5 antes de fechar as botas.'}</p>
   </div>
 }
-

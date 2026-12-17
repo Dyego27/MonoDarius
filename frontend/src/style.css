@@ -1314,9 +1314,21 @@ body:has(dialog[open]) {
 }
 .verdict.MUITO_DIFICIL { background: linear-gradient(100deg,#481723,#20151e); border-color: #702634; }
 .verdict.DIFICIL { color: #ff6878; }
-.verdict.SKILL { color: #ffc36a; }
-.verdict.TRANQUILA { color: #6de1c0; }
+.verdict.SKILL { color: #ff993c; }
+.verdict.TRANQUILA { color: #fadc56; }
 .verdict b { flex-shrink: 0; }
+.editorial-mark { color: #dfc4cd; font-size: 11px; margin-left: auto; }
+.rune-link,.plan-jump button {display:inline-flex; align-items:center; gap:5px; font-weight:650; font-size:13px; color:#9dccff; margin-top:10px;}
+.rune-link:hover,.plan-jump button:hover {color:#fff}
+.report {scroll-margin-top:100px;outline:none}
+.draft-edit {margin-top:20px}
+.plan-jump {display:none}
+@media(max-width:800px) {
+  .editorial-mark {display:none}
+  .report {scroll-margin-top:123px}
+  .plan-jump {display:flex; justify-content:space-between; align-items:center; color:#c3c7d2; font-size:12px; margin-top:14px}
+  .plan-jump button {margin:0; color:#ff8793; padding-block:7px}
+}
 .lane-plan { margin-top: 24px; }
 .lane-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
 .lane-plan .primary { padding: 10px 16px; font-size: 13px; }
@@ -1359,6 +1371,8 @@ body:has(dialog[open]) {
 .slots button b { margin-top: 0; }
 .slots .portrait, .plus { width: 36px; height: 36px; }
 .draft-head { margin: 24px 0 14px; }
+.counter-pill.difficult {color:#ff94a0; border-color:#823345; background:#32171f}
+.counter-pill.balanced {color:#ffd694; border-color:#715633}
 .counter-pill { gap: 5px; padding: 5px 9px; }
 .decision {
   display: grid;

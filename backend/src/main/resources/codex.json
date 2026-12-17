@@ -10,6 +10,7 @@
           "series_Vayne_0",
           "series_Vayne_1",
           "series_Vayne_2",
+          "series_Vayne_3",
           "vLane",
           "vFlash",
           "vSide",
@@ -29,6 +30,7 @@
           "series_Gangplank_0",
           "series_Gangplank_1",
           "series_Gangplank_2",
+          "series_Gangplank_3",
           "gpBarrel",
           "gpTrade",
           "gpFlash",
@@ -52,6 +54,7 @@
           "series_DrMundo_0",
           "series_DrMundo_1",
           "series_DrMundo_2",
+          "series_DrMundo_3",
           "mFlash",
           "mInv",
           "mRunes"
@@ -69,6 +72,7 @@
           "series_Olaf_0",
           "series_Olaf_1",
           "series_Olaf_2",
+          "series_Olaf_3",
           "oRune",
           "oCC"
         ],
@@ -84,7 +88,8 @@
         "notes": [
           "series_Aatrox_0",
           "series_Aatrox_1",
-          "series_Aatrox_2"
+          "series_Aatrox_2",
+          "series_Aatrox_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -98,7 +103,8 @@
         "notes": [
           "series_Ambessa_0",
           "series_Ambessa_1",
-          "series_Ambessa_2"
+          "series_Ambessa_2",
+          "series_Ambessa_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -112,7 +118,8 @@
         "notes": [
           "series_Camille_0",
           "series_Camille_1",
-          "series_Camille_2"
+          "series_Camille_2",
+          "series_Camille_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -126,7 +133,8 @@
         "notes": [
           "series_Fiora_0",
           "series_Fiora_1",
-          "series_Fiora_2"
+          "series_Fiora_2",
+          "series_Fiora_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -140,7 +148,8 @@
         "notes": [
           "series_Garen_0",
           "series_Garen_1",
-          "series_Garen_2"
+          "series_Garen_2",
+          "series_Garen_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -154,7 +163,8 @@
         "notes": [
           "series_Gnar_0",
           "series_Gnar_1",
-          "series_Gnar_2"
+          "series_Gnar_2",
+          "series_Gnar_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -168,7 +178,8 @@
         "notes": [
           "series_Gragas_0",
           "series_Gragas_1",
-          "series_Gragas_2"
+          "series_Gragas_2",
+          "series_Gragas_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -182,7 +193,8 @@
         "notes": [
           "series_Gwen_0",
           "series_Gwen_1",
-          "series_Gwen_2"
+          "series_Gwen_2",
+          "series_Gwen_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -196,7 +208,8 @@
         "notes": [
           "series_Heimerdinger_0",
           "series_Heimerdinger_1",
-          "series_Heimerdinger_2"
+          "series_Heimerdinger_2",
+          "series_Heimerdinger_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -210,7 +223,8 @@
         "notes": [
           "series_Irelia_0",
           "series_Irelia_1",
-          "series_Irelia_2"
+          "series_Irelia_2",
+          "series_Irelia_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -224,7 +238,8 @@
         "notes": [
           "series_Jax_0",
           "series_Jax_1",
-          "series_Jax_2"
+          "series_Jax_2",
+          "series_Jax_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -238,7 +253,8 @@
         "notes": [
           "series_KSante_0",
           "series_KSante_1",
-          "series_KSante_2"
+          "series_KSante_2",
+          "series_KSante_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -252,7 +268,8 @@
         "notes": [
           "series_Kayle_0",
           "series_Kayle_1",
-          "series_Kayle_2"
+          "series_Kayle_2",
+          "series_Kayle_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -266,7 +283,8 @@
         "notes": [
           "series_Kennen_0",
           "series_Kennen_1",
-          "series_Kennen_2"
+          "series_Kennen_2",
+          "series_Kennen_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -280,7 +298,8 @@
         "notes": [
           "series_Malphite_0",
           "series_Malphite_1",
-          "series_Malphite_2"
+          "series_Malphite_2",
+          "series_Malphite_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -294,7 +313,8 @@
         "notes": [
           "series_Mordekaiser_0",
           "series_Mordekaiser_1",
-          "series_Mordekaiser_2"
+          "series_Mordekaiser_2",
+          "series_Mordekaiser_3"
         ],
         "skillOrder": [],
         "spell": "Ignite",
@@ -308,7 +328,8 @@
         "notes": [
           "series_Nasus_0",
           "series_Nasus_1",
-          "series_Nasus_2"
+          "series_Nasus_2",
+          "series_Nasus_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -322,7 +343,8 @@
         "notes": [
           "series_Ornn_0",
           "series_Ornn_1",
-          "series_Ornn_2"
+          "series_Ornn_2",
+          "series_Ornn_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -336,7 +358,8 @@
         "notes": [
           "series_Pantheon_0",
           "series_Pantheon_1",
-          "series_Pantheon_2"
+          "series_Pantheon_2",
+          "series_Pantheon_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -350,7 +373,8 @@
         "notes": [
           "series_Renekton_0",
           "series_Renekton_1",
-          "series_Renekton_2"
+          "series_Renekton_2",
+          "series_Renekton_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -364,7 +388,8 @@
         "notes": [
           "series_Riven_0",
           "series_Riven_1",
-          "series_Riven_2"
+          "series_Riven_2",
+          "series_Riven_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -378,7 +403,8 @@
         "notes": [
           "series_Sett_0",
           "series_Sett_1",
-          "series_Sett_2"
+          "series_Sett_2",
+          "series_Sett_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -392,7 +418,8 @@
         "notes": [
           "series_Shen_0",
           "series_Shen_1",
-          "series_Shen_2"
+          "series_Shen_2",
+          "series_Shen_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -406,7 +433,8 @@
         "notes": [
           "series_Singed_0",
           "series_Singed_1",
-          "series_Singed_2"
+          "series_Singed_2",
+          "series_Singed_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -420,7 +448,8 @@
         "notes": [
           "series_Sion_0",
           "series_Sion_1",
-          "series_Sion_2"
+          "series_Sion_2",
+          "series_Sion_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -434,7 +463,8 @@
         "notes": [
           "series_TahmKench_0",
           "series_TahmKench_1",
-          "series_TahmKench_2"
+          "series_TahmKench_2",
+          "series_TahmKench_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -448,7 +478,8 @@
         "notes": [
           "series_Tryndamere_0",
           "series_Tryndamere_1",
-          "series_Tryndamere_2"
+          "series_Tryndamere_2",
+          "series_Tryndamere_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -462,7 +493,8 @@
         "notes": [
           "series_Urgot_0",
           "series_Urgot_1",
-          "series_Urgot_2"
+          "series_Urgot_2",
+          "series_Urgot_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -476,7 +508,8 @@
         "notes": [
           "series_Volibear_0",
           "series_Volibear_1",
-          "series_Volibear_2"
+          "series_Volibear_2",
+          "series_Volibear_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -490,7 +523,8 @@
         "notes": [
           "series_Yone_0",
           "series_Yone_1",
-          "series_Yone_2"
+          "series_Yone_2",
+          "series_Yone_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -504,7 +538,8 @@
         "notes": [
           "series_Zaahen_0",
           "series_Zaahen_1",
-          "series_Zaahen_2"
+          "series_Zaahen_2",
+          "series_Zaahen_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -518,7 +553,8 @@
         "notes": [
           "series_Zac_0",
           "series_Zac_1",
-          "series_Zac_2"
+          "series_Zac_2",
+          "series_Zac_3"
         ],
         "skillOrder": [],
         "spell": "Ghost",
@@ -573,6 +609,18 @@
         "name": "Capa de resistência mágica",
         "group": "COMPONENT",
         "icon": null
+      },
+      "steelcaps": {
+        "id": "steelcaps",
+        "name": "Botas Galvanizadas de Aço",
+        "group": "BOOTS",
+        "icon": 3047
+      },
+      "sterak": {
+        "id": "sterak",
+        "name": "Sinal de Sterak",
+        "group": "DEFENSE",
+        "icon": 3053
       }
     },
     "runes": {
@@ -619,6 +667,21 @@
       "tenacity": {
         "id": "tenacity",
         "name": "Tenacidade e resistência a lentidão",
+        "tree": "Fragmentos"
+      },
+      "wind": {
+        "id": "wind",
+        "name": "Ventos Revigorantes",
+        "tree": "Determinação"
+      },
+      "growth": {
+        "id": "growth",
+        "name": "Crescimento Excessivo",
+        "tree": "Determinação"
+      },
+      "life": {
+        "id": "life",
+        "name": "Vida progressiva",
         "tree": "Fragmentos"
       }
     },
@@ -915,6 +978,18 @@
         "items": [],
         "runes": []
       },
+      "series_Aatrox_3": {
+        "id": "series_Aatrox_3",
+        "topic": "SPELLS",
+        "title": "Use Ghost para mudar o ângulo",
+        "body": "Se Aatrox trouxer Ignite, conte com menos cura na entrada. Use a velocidade para sair das pontas dos Qs e só passe a persegui-lo depois de desviar.",
+        "ref": {
+          "source": "l8YKDFNtBtM",
+          "seconds": 969
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Ambessa_0": {
         "id": "series_Ambessa_0",
         "topic": "LANE",
@@ -947,6 +1022,18 @@
         "ref": {
           "source": "j3clt2Yz5KA",
           "seconds": 85
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Ambessa_3": {
+        "id": "series_Ambessa_3",
+        "topic": "ITEMS",
+        "title": "Espere passar o escudo do Eclipse",
+        "body": "Depois do Eclipse, o escudo do item pode se somar ao W. Se ainda houver rota para correr, acompanhe até os escudos caírem. Se a torre já estiver perto, guarde o Ghost para a próxima volta da wave.",
+        "ref": {
+          "source": "VQyeIZnppPA",
+          "seconds": 192
         },
         "items": [],
         "runes": []
@@ -987,6 +1074,18 @@
         "items": [],
         "runes": []
       },
+      "series_Camille_3": {
+        "id": "series_Camille_3",
+        "topic": "LANE",
+        "title": "Confira o início de Q com Ignite",
+        "body": "Camille com Q e Ignite tem dano para virar a luta no nível 1. Ceda a troca curta se ela conseguir bater durante todo o escudo e sair antes da sua resposta.",
+        "ref": {
+          "source": "fmj3YsVvtQo",
+          "seconds": 864
+        },
+        "items": [],
+        "runes": []
+      },
       "series_DrMundo_0": {
         "id": "series_DrMundo_0",
         "topic": "LANE",
@@ -1019,6 +1118,18 @@
         "ref": {
           "source": "j3clt2Yz5KA",
           "seconds": 1028
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_DrMundo_3": {
+        "id": "series_DrMundo_3",
+        "topic": "WAVE",
+        "title": "Bloqueie o cutelo certo",
+        "body": "Com a vida alta, entre na frente do cutelo destinado ao canhão. Repetir isso para cada minion comum custa a vida que você precisa para pressionar depois.",
+        "ref": {
+          "source": "j3clt2Yz5KA",
+          "seconds": 992
         },
         "items": [],
         "runes": []
@@ -1059,6 +1170,18 @@
         "items": [],
         "runes": []
       },
+      "series_Fiora_3": {
+        "id": "series_Fiora_3",
+        "topic": "ITEMS",
+        "title": "Alterne as duas lentidões",
+        "body": "Com Quebrapassos, use a ativa quando Fiora avançar para acertar o vital. Acompanhe andando e deixe o W para quando ela tentar sair. Gastar os dois juntos encurta sua perseguição.",
+        "ref": {
+          "source": "FAysUMYLX0k",
+          "seconds": 574
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Gangplank_0": {
         "id": "series_Gangplank_0",
         "topic": "LANE",
@@ -1091,6 +1214,18 @@
         "ref": {
           "source": "ZSBhwroNMg0",
           "seconds": 998
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Gangplank_3": {
+        "id": "series_Gangplank_3",
+        "topic": "WAVE",
+        "title": "Mantenha o freeze quando ele sair",
+        "body": "Se Gangplank sair da rota porque não consegue se aproximar, sinalize a rotação. Se os aliados puderem recuar, mantenha a wave presa e obrigue a selva inimiga a vir destravar.",
+        "ref": {
+          "source": "ZSBhwroNMg0",
+          "seconds": 1135
         },
         "items": [],
         "runes": []
@@ -1131,6 +1266,18 @@
         "items": [],
         "runes": []
       },
+      "series_Garen_3": {
+        "id": "series_Garen_3",
+        "topic": "SKILLS",
+        "title": "Pressione antes das botas",
+        "body": "Se Garen colocar os primeiros pontos no E, a aceleração do Q acaba rápido. Tente puni-lo nessa janela. Com Botas da Rapidez e Quebrapassos, ele consegue escapar com mais facilidade.",
+        "ref": {
+          "source": "gKgeUjpQIUM",
+          "seconds": 1063
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Gnar_0": {
         "id": "series_Gnar_0",
         "topic": "LANE",
@@ -1163,6 +1310,18 @@
         "ref": {
           "source": "HM8VY-f-qaQ",
           "seconds": 126
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Gnar_3": {
+        "id": "series_Gnar_3",
+        "topic": "LANE",
+        "title": "Entre na transformação com vida",
+        "body": "Se já recebeu vários ataques de Mini Gnar, ceda o próximo farm antes da transformação. Encurtar a distância com pouca vida entrega a luta corpo a corpo que o Mega quer.",
+        "ref": {
+          "source": "HM8VY-f-qaQ",
+          "seconds": 84
         },
         "items": [],
         "runes": []
@@ -1203,6 +1362,18 @@
         "items": [],
         "runes": []
       },
+      "series_Gragas_3": {
+        "id": "series_Gragas_3",
+        "topic": "RUNES",
+        "title": "Preserve tenacidade contra dano físico",
+        "body": "Contra Gragas acompanhado de Graves e Sivir, use o fragmento de tenacidade e resistência a lentidão para poder fechar Galvanizadas. Ele ajuda na parte de atordoamento da barrigada.",
+        "ref": {
+          "source": "4D3_xSz-MjI",
+          "seconds": 502
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Gwen_0": {
         "id": "series_Gwen_0",
         "topic": "LANE",
@@ -1239,6 +1410,18 @@
         "items": [],
         "runes": []
       },
+      "series_Gwen_3": {
+        "id": "series_Gwen_3",
+        "topic": "SKILLS",
+        "title": "Jogue pelo segundo giro",
+        "body": "Gwen pode avançar para dentro do primeiro Q. Com aceleração suficiente, procure um segundo Q antes da volta do E dela. Transcendência e Shojin ampliam essa janela.",
+        "ref": {
+          "source": "gKgeUjpQIUM",
+          "seconds": 78
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Heimerdinger_0": {
         "id": "series_Heimerdinger_0",
         "topic": "LANE",
@@ -1267,10 +1450,22 @@
         "id": "series_Heimerdinger_2",
         "topic": "RUNES",
         "title": "Recupere vida entre as waves",
-        "body": "Escudo de Doran, Ventos Revigorantes e Agilidade nos Pés ajudam a atravessar o poke. Use a velocidade de um ataque no minion para sair do alcance das torres.",
+        "body": "Leve Escudo de Doran e Ventos Revigorantes para absorver o poke. Evite renovar o dano das torretas enquanto recupera vida para a próxima wave.",
         "ref": {
           "source": "l8YKDFNtBtM",
-          "seconds": 508
+          "seconds": 519
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Heimerdinger_3": {
+        "id": "series_Heimerdinger_3",
+        "topic": "MACRO",
+        "title": "Passe por trás das torres com visão",
+        "body": "Na variante de sustentação com Hidra Titânica, corte a próxima wave atrás da torre se houver uma saída segura. Assim você limpa os minions longe das torretas e evita entrar no alcance da granada.",
+        "ref": {
+          "source": "l8YKDFNtBtM",
+          "seconds": 519
         },
         "items": [],
         "runes": []
@@ -1311,6 +1506,18 @@
         "items": [],
         "runes": []
       },
+      "series_Irelia_3": {
+        "id": "series_Irelia_3",
+        "topic": "SPELLS",
+        "title": "Evite a sequência de R e E",
+        "body": "Se a ult dela já acertou, a lentidão dificulta desviar das lâminas. Considere Flash para sair do E decisivo. Ativar Ghost depois de ficar lento pode ser tarde se ela fechar o atordoamento imediatamente.",
+        "ref": {
+          "source": "VJH6E0uYTDw",
+          "seconds": 81
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Jax_0": {
         "id": "series_Jax_0",
         "topic": "LANE",
@@ -1343,6 +1550,18 @@
         "ref": {
           "source": "VJH6E0uYTDw",
           "seconds": 472
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Jax_3": {
+        "id": "series_Jax_3",
+        "topic": "LANE",
+        "title": "Confira os feitiços antes da primeira troca",
+        "body": "Ritmo Fatal com Ignite aumenta muito o risco de insistir nos primeiros níveis. Com Aperto e Teleporte, Jax tende a buscar trocas curtas. Não entregue seu W no giro tentando devolver só um ataque.",
+        "ref": {
+          "source": "HM8VY-f-qaQ",
+          "seconds": 502
         },
         "items": [],
         "runes": []
@@ -1383,6 +1602,18 @@
         "items": [],
         "runes": []
       },
+      "series_KSante_3": {
+        "id": "series_KSante_3",
+        "topic": "LANE",
+        "title": "Saia da linha da torre",
+        "body": "Evite alinhar seu corpo com a torre dele quando K’Sante carregar o W. O controle pode emendar no R e levar a luta para um ponto de onde você não consegue sair.",
+        "ref": {
+          "source": "toByrfofhgo",
+          "seconds": 495
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Kayle_0": {
         "id": "series_Kayle_0",
         "topic": "LANE",
@@ -1419,14 +1650,26 @@
         "items": [],
         "runes": []
       },
+      "series_Kayle_3": {
+        "id": "series_Kayle_3",
+        "topic": "RUNES",
+        "title": "Observe o custo da fuga",
+        "body": "Se Kayle usar W toda vez que você se aproximar, ameace entrar sem gastar Ghost. Quando a mana baixar, force a troca longa. Se os dois só farmarem, Reembolso é uma opção na secundária de Inspiração.",
+        "ref": {
+          "source": "Jpx_uHvCyuE",
+          "seconds": 1141
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Kennen_0": {
         "id": "series_Kennen_0",
         "topic": "RUNES",
-        "title": "Use um minion para acelerar",
-        "body": "Com Agilidade nos Pés pronta, ataque um minion e avance durante a aceleração. Se Kennen gastar o E só para recuar, guarde seu puxão para a próxima aproximação.",
+        "title": "Calcule o dano antes de entrar",
+        "body": "Se Kennen não comprou vida ou armadura, um ataque seguido de W pode bastar para ativar Avanço da Tempestade. Se ele já tem defesa, evite contar com essa velocidade antes do atordoamento.",
         "ref": {
           "source": "Jpx_uHvCyuE",
-          "seconds": 485
+          "seconds": 821
         },
         "items": [],
         "runes": []
@@ -1451,6 +1694,18 @@
         "ref": {
           "source": "_7_h_Oe80tg",
           "seconds": 847
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Kennen_3": {
+        "id": "series_Kennen_3",
+        "topic": "MACRO",
+        "title": "Prenda Kennen na lateral",
+        "body": "Empurre até a torre antes da disputa pelo objetivo. Se ele responder sozinho e você tiver saída, use E, W e Q recuando para forçar a volta à base antes que ele possa agrupar.",
+        "ref": {
+          "source": "_7_h_Oe80tg",
+          "seconds": 864
         },
         "items": [],
         "runes": []
@@ -1491,6 +1746,18 @@
         "items": [],
         "runes": []
       },
+      "series_Malphite_3": {
+        "id": "series_Malphite_3",
+        "topic": "ITEMS",
+        "title": "Escolha o que vai pressionar",
+        "body": "Se Malphite comprar armadura e continuar defendendo a rota, Cutelo Negro favorece a troca prolongada. Se ele abandonar a lateral repetidamente, use a janela para pressionar a estrutura.",
+        "ref": {
+          "source": "l8YKDFNtBtM",
+          "seconds": 164
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Mordekaiser_0": {
         "id": "series_Mordekaiser_0",
         "topic": "LANE",
@@ -1523,6 +1790,18 @@
         "ref": {
           "source": "2zRpjwiLGQc",
           "seconds": 998
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Mordekaiser_3": {
+        "id": "series_Mordekaiser_3",
+        "topic": "LANE",
+        "title": "Decida se vale negar o primeiro nível",
+        "body": "Contra Escudo de Doran e Teleporte, avance atrás dos minions se ele ceder o arbusto. Contra Anel e Ignite, descubra onde ele está antes de cruzar a moita. Um Q na sua entrada já muda o duelo.",
+        "ref": {
+          "source": "LWIJik9S-24",
+          "seconds": 79
         },
         "items": [],
         "runes": []
@@ -1563,6 +1842,18 @@
         "items": [],
         "runes": []
       },
+      "series_Nasus_3": {
+        "id": "series_Nasus_3",
+        "topic": "LANE",
+        "title": "Identifique os pontos no E",
+        "body": "Anel de Doran e dano alto na área indicam uma rota de E. Saia da zona antes de disputar o minion seguinte. Ele empurra a wave nessa troca e abre mão dos acúmulos de Q.",
+        "ref": {
+          "source": "_7_h_Oe80tg",
+          "seconds": 91
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Olaf_0": {
         "id": "series_Olaf_0",
         "topic": "LANE",
@@ -1595,6 +1886,18 @@
         "ref": {
           "source": "FAysUMYLX0k",
           "seconds": 173
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Olaf_3": {
+        "id": "series_Olaf_3",
+        "topic": "SKILLS",
+        "title": "Reserve a aceleração para o machado",
+        "body": "Com Trindade, use W e Q para uma troca curta. Se gastar sua aceleração para sair, espere a recarga antes de se expor ao machado e à ult.",
+        "ref": {
+          "source": "FAysUMYLX0k",
+          "seconds": 121
         },
         "items": [],
         "runes": []
@@ -1635,6 +1938,18 @@
         "items": [],
         "runes": []
       },
+      "series_Ornn_3": {
+        "id": "series_Ornn_3",
+        "topic": "WAVE",
+        "title": "Faça a próxima wave voltar",
+        "body": "Se tiver visão e puder atrasar os reforços atrás da torre de Ornn, deixe a sua wave inteira entrar. Volte para a rota e receba as duas levas inimigas juntas no seu lado.",
+        "ref": {
+          "source": "j3clt2Yz5KA",
+          "seconds": 611
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Pantheon_0": {
         "id": "series_Pantheon_0",
         "topic": "RUNES",
@@ -1667,6 +1982,18 @@
         "ref": {
           "source": "_7_h_Oe80tg",
           "seconds": 615
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Pantheon_3": {
+        "id": "series_Pantheon_3",
+        "topic": "ITEMS",
+        "title": "Chegue sem iniciar de E",
+        "body": "Se precisar atravessar o alcance das lanças, use a velocidade da Youmuu para desviar e se aproximar. Com Quebrapassos, segure o alvo com a ativa e conserve o E para a execução.",
+        "ref": {
+          "source": "_7_h_Oe80tg",
+          "seconds": 529
         },
         "items": [],
         "runes": []
@@ -1707,6 +2034,18 @@
         "items": [],
         "runes": []
       },
+      "series_Renekton_3": {
+        "id": "series_Renekton_3",
+        "topic": "SKILLS",
+        "title": "Leia o W antes de puxar",
+        "body": "Sem o W fortalecido, tente cortar o segundo E assim que Renekton virar para sair. Com fúria para o atordoamento longo, fique fora do alcance da entrada. O atordoamento pode durar até ele sair do alcance.",
+        "ref": {
+          "source": "2zRpjwiLGQc",
+          "seconds": 30
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Riven_0": {
         "id": "series_Riven_0",
         "topic": "LANE",
@@ -1739,6 +2078,18 @@
         "ref": {
           "source": "2zRpjwiLGQc",
           "seconds": 412
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Riven_3": {
+        "id": "series_Riven_3",
+        "topic": "WAVE",
+        "title": "Confira a próxima wave",
+        "body": "Se Riven saltar a parede e cortar os minions atrás da sua torre, o freeze deixa de negar farm. Olhe a posição dela antes de ficar segurando a tropa.",
+        "ref": {
+          "source": "2zRpjwiLGQc",
+          "seconds": 397
         },
         "items": [],
         "runes": []
@@ -1779,6 +2130,18 @@
         "items": [],
         "runes": []
       },
+      "series_Sett_3": {
+        "id": "series_Sett_3",
+        "topic": "WAVE",
+        "title": "Veja a selva antes de forçar a volta",
+        "body": "Segurar a próxima tropa atrás da torre de Sett pode garantir que a sua entre e a rota volte. Se o meio e a selva sumiram, abandone a manobra. Ficar ali deixa você cercado.",
+        "ref": {
+          "source": "ZSBhwroNMg0",
+          "seconds": 697
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Shen_0": {
         "id": "series_Shen_0",
         "topic": "LANE",
@@ -1811,6 +2174,18 @@
         "ref": {
           "source": "s3zZCS7V5v8",
           "seconds": 84
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Shen_3": {
+        "id": "series_Shen_3",
+        "topic": "LANE",
+        "title": "Não entregue a provocação na torre",
+        "body": "Quando Shen ficar sob a torre com E disponível, recue assim que a wave entrar. Um golpe extra na barricada pode virar uma provocação que força você a atacar Shen e atrai o foco da torre.",
+        "ref": {
+          "source": "s3zZCS7V5v8",
+          "seconds": 145
         },
         "items": [],
         "runes": []
@@ -1851,6 +2226,18 @@
         "items": [],
         "runes": []
       },
+      "series_Singed_3": {
+        "id": "series_Singed_3",
+        "topic": "RUNES",
+        "title": "Adapte as secundárias ao proxy",
+        "body": "Se Singed jogar atrás das torres e evitar duelos, considere Reembolso e Perspicácia Cósmica. A economia nas compras e a volta dos feitiços ajudam nas rotações para o rio.",
+        "ref": {
+          "source": "fKxq3uCPlP0",
+          "seconds": 596
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Sion_0": {
         "id": "series_Sion_0",
         "topic": "LANE",
@@ -1883,6 +2270,18 @@
         "ref": {
           "source": "toByrfofhgo",
           "seconds": 902
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Sion_3": {
+        "id": "series_Sion_3",
+        "topic": "ITEMS",
+        "title": "Troque mobilidade por resistência",
+        "body": "Se os cinco inimigos precisarem vir para perto, você pode adiar Quebrapassos. Uma abertura de Shojin com Sterak dá mais margem para continuar na linha de frente.",
+        "ref": {
+          "source": "toByrfofhgo",
+          "seconds": 932
         },
         "items": [],
         "runes": []
@@ -1923,6 +2322,18 @@
         "items": [],
         "runes": []
       },
+      "series_TahmKench_3": {
+        "id": "series_TahmKench_3",
+        "topic": "SKILLS",
+        "title": "Antecipe o segundo ponto no E",
+        "body": "Se as trocas curtas estiverem consumindo mana demais, antecipe o segundo ponto no E antes do nível 8 e adie um ponto de Q. Essa variação reduz o custo da sequência.",
+        "ref": {
+          "source": "ZSBhwroNMg0",
+          "seconds": 115
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Tryndamere_0": {
         "id": "series_Tryndamere_0",
         "topic": "LANE",
@@ -1955,6 +2366,18 @@
         "ref": {
           "source": "Jpx_uHvCyuE",
           "seconds": 232
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Tryndamere_3": {
+        "id": "series_Tryndamere_3",
+        "topic": "ITEMS",
+        "title": "Guarde a ativa para o giro dele",
+        "body": "Se Tryndamere usar o giro para escapar do seu Q depois de ataque e W, acione Quebrapassos enquanto ele ainda estiver perto. Avance só se puder sair durante a ult.",
+        "ref": {
+          "source": "Jpx_uHvCyuE",
+          "seconds": 178
         },
         "items": [],
         "runes": []
@@ -1995,6 +2418,18 @@
         "items": [],
         "runes": []
       },
+      "series_Urgot_3": {
+        "id": "series_Urgot_3",
+        "topic": "SPELLS",
+        "title": "Respeite a experiência de um abate cedo",
+        "body": "Se Urgot conseguir um abate antes de chegar à rota, pode subir de nível na primeira wave. Mantenha espaço para reagir ao E com Flash, mesmo que a segunda leva ainda esteja longe.",
+        "ref": {
+          "source": "fmj3YsVvtQo",
+          "seconds": 88
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Vayne_0": {
         "id": "series_Vayne_0",
         "topic": "LANE",
@@ -2027,6 +2462,18 @@
         "ref": {
           "source": "uYsH-fKQuKI",
           "seconds": 119
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Vayne_3": {
+        "id": "series_Vayne_3",
+        "topic": "ITEMS",
+        "title": "Reavalie as botas contra dois atiradores",
+        "body": "Se a selva ou o bot também depender de ataques básicos, as Galvanizadas ganham valor. Com Quebrapassos pronto, uma opção para a lateral é Limiar da Noite. Chegue com o escudo intacto para bloquear o Condenar.",
+        "ref": {
+          "source": "uYsH-fKQuKI",
+          "seconds": 164
         },
         "items": [],
         "runes": []
@@ -2067,6 +2514,18 @@
         "items": [],
         "runes": []
       },
+      "series_Volibear_3": {
+        "id": "series_Volibear_3",
+        "topic": "SKILLS",
+        "title": "Force a corrida antes de mirar o Q",
+        "body": "O avanço do Q de Volibear pode levá-lo para dentro do seu giro. Espere ele se comprometer antes de abrir distância para a lâmina. Se ele ainda tiver o R, evite apostar a luta toda em um único puxão.",
+        "ref": {
+          "source": "LxfYqwanJ_E",
+          "seconds": 837
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Yone_0": {
         "id": "series_Yone_0",
         "topic": "LANE",
@@ -2099,6 +2558,18 @@
         "ref": {
           "source": "w0PfmOEmkdM",
           "seconds": 62
+        },
+        "items": [],
+        "runes": []
+      },
+      "series_Yone_3": {
+        "id": "series_Yone_3",
+        "topic": "SPELLS",
+        "title": "Olhe a Exaustão no nível 1",
+        "body": "Yone com Exaustão pode virar uma troca que parecia ganha. Se ele guardar o feitiço para o seu pico de dano, preserve espaço para sair e voltar depois do efeito.",
+        "ref": {
+          "source": "w0PfmOEmkdM",
+          "seconds": 55
         },
         "items": [],
         "runes": []
@@ -2139,6 +2610,18 @@
         "items": [],
         "runes": []
       },
+      "series_Zaahen_3": {
+        "id": "series_Zaahen_3",
+        "topic": "SKILLS",
+        "title": "Leia a resposta ao puxão",
+        "body": "A ult de Zaahen pode anular a tentativa de puxão. Se ele ainda tiver o R, guarde o E até que ele se comprometa e continue espaçando os ataques durante a troca.",
+        "ref": {
+          "source": "s3zZCS7V5v8",
+          "seconds": 589
+        },
+        "items": [],
+        "runes": []
+      },
       "series_Zac_0": {
         "id": "series_Zac_0",
         "topic": "LANE",
@@ -2174,6 +2657,18 @@
         },
         "items": [],
         "runes": []
+      },
+      "series_Zac_3": {
+        "id": "series_Zac_3",
+        "topic": "MACRO",
+        "title": "Faça Zac responder à lateral",
+        "body": "A pressão na torre pode tirar Zac da iniciação no rio. Se ele sumir, saia do ângulo entre a parede e a torre. O salto pela névoa pode virar um R que leva você para baixo dela.",
+        "ref": {
+          "source": "HM8VY-f-qaQ",
+          "seconds": 962
+        },
+        "items": [],
+        "runes": []
       }
     },
     "champions": [
@@ -2200,7 +2695,9 @@
       {
         "id": "Akshan",
         "name": "Akshan",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Alistar",
@@ -2224,6 +2721,7 @@
         "id": "Anivia",
         "name": "Anivia",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2239,7 +2737,8 @@
         "id": "Aphelios",
         "name": "Aphelios",
         "traits": [
-          "AUTO_AD"
+          "AUTO_AD",
+          "REDUCIBLE_CC"
         ]
       },
       {
@@ -2261,6 +2760,7 @@
         "id": "Aurora",
         "name": "Aurora",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2274,12 +2774,16 @@
       {
         "id": "Bard",
         "name": "Bardo",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Belveth",
         "name": "Bel'Veth",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Blitzcrank",
@@ -2290,47 +2794,60 @@
         "id": "Brand",
         "name": "Brand",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "Braum",
         "name": "Braum",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Briar",
         "name": "Briar",
-        "traits": []
-      },
-      {
-        "id": "Caitlyn",
-        "name": "Caitlyn",
         "traits": [
           "AUTO_AD"
         ]
       },
       {
+        "id": "Caitlyn",
+        "name": "Caitlyn",
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
+      },
+      {
         "id": "Camille",
         "name": "Camille",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Cassiopeia",
         "name": "Cassiopeia",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "Chogath",
         "name": "Cho'Gath",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Corki",
         "name": "Corki",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Darius",
@@ -2367,6 +2884,7 @@
         "id": "Elise",
         "name": "Elise",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2374,25 +2892,31 @@
         "id": "Evelynn",
         "name": "Evelynn",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "Ezreal",
         "name": "Ezreal",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Fiddlesticks",
         "name": "Fiddlesticks",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "Fiora",
         "name": "Fiora",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Fizz",
@@ -2403,6 +2927,7 @@
         "id": "Galio",
         "name": "Galio",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2419,19 +2944,25 @@
       {
         "id": "Gnar",
         "name": "Gnar",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Gragas",
         "name": "Gragas",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "Graves",
         "name": "Graves",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Gwen",
@@ -2449,6 +2980,7 @@
         "id": "Heimerdinger",
         "name": "Heimerdinger",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2456,6 +2988,7 @@
         "id": "Hwei",
         "name": "Hwei",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2467,12 +3000,17 @@
       {
         "id": "Irelia",
         "name": "Irelia",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Ivern",
         "name": "Ivern",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Janna",
@@ -2488,24 +3026,31 @@
         "id": "Jax",
         "name": "Jax",
         "traits": [
-          "AUTO_AD"
+          "AUTO_AD",
+          "REDUCIBLE_CC"
         ]
       },
       {
         "id": "Jayce",
         "name": "Jayce",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Jhin",
         "name": "Jhin",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Jinx",
         "name": "Jinx",
         "traits": [
-          "AUTO_AD"
+          "AUTO_AD",
+          "REDUCIBLE_CC"
         ]
       },
       {
@@ -2516,7 +3061,9 @@
       {
         "id": "Kaisa",
         "name": "Kai'Sa",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Kalista",
@@ -2528,7 +3075,9 @@
       {
         "id": "Karma",
         "name": "Karma",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Karthus",
@@ -2554,7 +3103,9 @@
       {
         "id": "Kayle",
         "name": "Kayle",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Kayn",
@@ -2565,6 +3116,7 @@
         "id": "Kennen",
         "name": "Kennen",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2615,6 +3167,7 @@
         "id": "Lillia",
         "name": "Lillia",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2634,12 +3187,16 @@
       {
         "id": "Lucian",
         "name": "Lucian",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Lulu",
         "name": "Lulu",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Lux",
@@ -2664,7 +3221,9 @@
       {
         "id": "Maokai",
         "name": "Maokai",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "MasterYi",
@@ -2688,7 +3247,9 @@
       {
         "id": "MissFortune",
         "name": "Miss Fortune",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Mordekaiser",
@@ -2713,12 +3274,16 @@
       {
         "id": "Nami",
         "name": "Nami",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Nasus",
         "name": "Nasus",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Nautilus",
@@ -2743,12 +3308,17 @@
       {
         "id": "Nilah",
         "name": "Nilah",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Nocturne",
         "name": "Nocturne",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Nunu",
@@ -2758,7 +3328,9 @@
       {
         "id": "Olaf",
         "name": "Olaf",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Orianna",
@@ -2787,7 +3359,9 @@
       {
         "id": "Pyke",
         "name": "Pyke",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Qiyana",
@@ -2797,7 +3371,9 @@
       {
         "id": "Quinn",
         "name": "Quinn",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Rakan",
@@ -2807,7 +3383,9 @@
       {
         "id": "Rammus",
         "name": "Rammus",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "RekSai",
@@ -2828,18 +3406,23 @@
         "id": "Renekton",
         "name": "Renekton",
         "traits": [
+          "AUTO_AD",
           "REDUCIBLE_CC"
         ]
       },
       {
         "id": "Rengar",
         "name": "Rengar",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Riven",
         "name": "Riven",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Rumble",
@@ -2852,6 +3435,7 @@
         "id": "Ryze",
         "name": "Ryze",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2865,22 +3449,31 @@
       {
         "id": "Sejuani",
         "name": "Sejuani",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Senna",
         "name": "Senna",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Seraphine",
         "name": "Seraphine",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Sett",
         "name": "Sett",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Shaco",
@@ -2890,7 +3483,9 @@
       {
         "id": "Shen",
         "name": "Shen",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Shyvana",
@@ -2922,12 +3517,16 @@
       {
         "id": "Smolder",
         "name": "Smolder",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Sona",
         "name": "Sona",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Soraka",
@@ -2938,6 +3537,7 @@
         "id": "Swain",
         "name": "Swain",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2952,13 +3552,16 @@
         "id": "Syndra",
         "name": "Syndra",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "TahmKench",
         "name": "Tahm Kench",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Taliyah",
@@ -2975,12 +3578,15 @@
       {
         "id": "Taric",
         "name": "Taric",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Teemo",
         "name": "Teemo",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -2999,7 +3605,9 @@
       {
         "id": "Trundle",
         "name": "Trundle",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Tryndamere",
@@ -3025,18 +3633,23 @@
       {
         "id": "Udyr",
         "name": "Udyr",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Urgot",
         "name": "Urgot",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Varus",
         "name": "Varus",
         "traits": [
-          "AUTO_AD"
+          "AUTO_AD",
+          "REDUCIBLE_CC"
         ]
       },
       {
@@ -3065,6 +3678,7 @@
         "id": "Vex",
         "name": "Vex",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -3076,7 +3690,10 @@
       {
         "id": "Viego",
         "name": "Viego",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Viktor",
@@ -3095,12 +3712,17 @@
       {
         "id": "Volibear",
         "name": "Volibear",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Warwick",
         "name": "Warwick",
-        "traits": []
+        "traits": [
+          "AUTO_AD",
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "MonkeyKing",
@@ -3111,30 +3733,38 @@
         "id": "Xayah",
         "name": "Xayah",
         "traits": [
-          "AUTO_AD"
+          "AUTO_AD",
+          "REDUCIBLE_CC"
         ]
       },
       {
         "id": "Xerath",
         "name": "Xerath",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
       {
         "id": "XinZhao",
         "name": "Xin Zhao",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Yasuo",
         "name": "Yasuo",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Yone",
         "name": "Yone",
-        "traits": []
+        "traits": [
+          "AUTO_AD"
+        ]
       },
       {
         "id": "Yorick",
@@ -3185,12 +3815,15 @@
       {
         "id": "Zilean",
         "name": "Zilean",
-        "traits": []
+        "traits": [
+          "REDUCIBLE_CC"
+        ]
       },
       {
         "id": "Zoe",
         "name": "Zoe",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       },
@@ -3198,6 +3831,7 @@
         "id": "Zyra",
         "name": "Zyra",
         "traits": [
+          "REDUCIBLE_CC",
           "MAGIC"
         ]
       }
@@ -3402,6 +4036,359 @@
         "date": null,
         "patch": null,
         "type": "captions"
+      }
+    },
+    "ranged": {
+      "Ahri": {
+        "difficulty": "DIFICIL",
+        "chase": "Entre pela diagonal do Q de volta. Se Ahri ainda tiver cargas do R, use a aceleração para sair do alcance do próximo encanto e preserve Flash."
+      },
+      "Akshan": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Corte o arco do gancho com o corpo. Quando ele cair, use a velocidade para ficar entre Akshan e a parede do próximo balanço.",
+        "wave": "Deixe a primeira wave vir. Afaste-se da tropa que estenderia o bumerangue. Segure o retorno no seu lado longe de paredes que facilitem o gancho."
+      },
+      "Anivia": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Se Anivia dividir a rota com a parede, corra para a saída mais curta da tempestade. Volte quando o Q passar e preserve E para interromper a ult."
+      },
+      "Annie": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere Annie gastar o atordoamento na wave. Na troca, use a velocidade para sair da área do Tibbers antes que ela recarregue a passiva."
+      },
+      "Aphelios": {
+        "difficulty": "DIFICIL",
+        "chase": "Contra a arma roxa, espere a imobilização acabar. Contra a branca com várias lâminas, use a aceleração para recuar e evite o duelo colado."
+      },
+      "Ashe": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Aproxime-se atrás dos minions para bloquear o W. Ao ganhar velocidade, corra em diagonal para desviar da flecha e conserve o puxão."
+      },
+      "AurelionSol": {
+        "difficulty": "DIFICIL",
+        "chase": "Corte a rota de voo em vez de seguir pelo rastro. Guarde o E para interromper a saída se ele começar a voar de perto."
+      },
+      "Aurora": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Saia pela lateral na volta do Q. Se ela sumir com o W, corra para o lado da torre dela e espere que reapareça antes de puxar.",
+        "wave": "Jogue ao lado dos minions para não receber o Q junto com a wave. Espere a volta dos projéteis para disputar o canhão e deixe espaço para correr quando ela gastar o salto."
+      },
+      "Azir": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Mude de lado assim que ele reposicionar os soldados. Use a velocidade para sair da linha de ataque e segure o puxão para o deslize."
+      },
+      "Bard": {
+        "difficulty": "DIFICIL",
+        "chase": "Corra pelo lado aberto da rota. Se Bardo chegar ao portal, desista da perseguição sem visão do outro lado."
+      },
+      "Brand": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois de desviar do Q, feche a saída dele. Se estiver em chamas, mantenha distância dos aliados até a ult parar de saltar."
+      },
+      "Caitlyn": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Depois da rede, aproxime-se em curva pelo lado livre das armadilhas. Use a velocidade para fechar essa curva e guarde o Flash se ela chegar à torre."
+      },
+      "Cassiopeia": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Saia do veneno pelo caminho mais curto. Vire de costas para a ult antes de retomar a perseguição. Enquanto estiver no Miasma, esqueça o Flash."
+      },
+      "Corki": {
+        "difficulty": "DIFICIL",
+        "chase": "Force a Valquíria com uma troca curta. Se o voo atravessar a wave, use a aceleração para abandonar o fogo e congelar do seu lado."
+      },
+      "Draven": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Corte o caminho até o próximo machado. Se ele gastar o E para afastar você, volte pelo lado e obrigue-o a largar a arma."
+      },
+      "Elise": {
+        "difficulty": "DIFICIL",
+        "chase": "Quando Elise subir, mantenha a saída da luta ao alcance. Retome quando ela descer e deixe uma tropa entre vocês para bloquear o casulo."
+      },
+      "Ezreal": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Aproxime-se atrás da wave. Se Ezreal saltar antes do contato, use a corrida para fechar o novo ângulo por terra. Evite puxar durante a animação do salto."
+      },
+      "Fiddlesticks": {
+        "difficulty": "DIFICIL",
+        "chase": "Aproveite a aceleração para sair da área da ult. Se ele começar a drenar no meio da wave, interrompa com E e volte pela lateral."
+      },
+      "Gnar": {
+        "chase": "Acompanhe a aterrissagem pelo chão. Se o salto levar Gnar para perto da transformação, gaste a aceleração para sair de perto da parede.",
+        "wave": "Nos níveis iniciais, tente negar o último golpe sem acertar toda a wave. Se a barra de fúria estiver alta, segure a tropa no centro da rota e evite lutar junto à parede."
+      },
+      "Graves": {
+        "difficulty": "DIFICIL",
+        "chase": "Fique atrás dos minions até o segundo disparo. Na recarga, contorne a fumaça pelo lado livre da parede e feche o caminho do próximo avanço."
+      },
+      "Heimerdinger": {
+        "chase": "A granada errou? Faça a troca na borda das torretas e use a aceleração para sair do fogo cruzado antes dos lasers.",
+        "wave": "Nas primeiras waves, use a borda do Q para atingir minions e a torre mais próxima. Se o triângulo de torretas estiver inteiro, deixe a wave chegar à sua torre e preserve vida."
+      },
+      "Hwei": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois que ele gastar o medo ou a prisão, aproxime-se pela borda do campo de dano. Se a ult grudar, leve a explosão para longe dos aliados."
+      },
+      "Ivern": {
+        "difficulty": "SKILL",
+        "chase": "Passe ao lado da Margarida para evitar o terceiro ataque. Quando o escudo explodir, retome a perseguição sem dar a linha do Q."
+      },
+      "Janna": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Faça a primeira aproximação sem Ghost. Se ela gastar o tornado, use a velocidade para passar pelo lado e reserve E para cortar a canalização da ult."
+      },
+      "Jayce": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Deixe Jayce gastar o empurrão do martelo. Se ele já usou o portão, corra pela diagonal e puxe antes que consiga voltar a espaçar com o canhão.",
+        "wave": "Até o nível 3, não fique colado aos minions que Jayce usa para acertar o Q em área. Guarde vida para o retorno da wave e ameace avançar quando ele mudar para o martelo."
+      },
+      "Jhin": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois do quarto tiro, corra para o lado da torre dele. Se uma armadilha marcar você, saia da linha do W antes de seguir."
+      },
+      "Jinx": {
+        "difficulty": "DIFICIL",
+        "chase": "Contorne as granadas enquanto elas armam. Mantenha espaço para desviar do W e feche a distância assim que a animação começar."
+      },
+      "Kaisa": {
+        "difficulty": "DIFICIL",
+        "chase": "Fique perto da tropa até ela gastar os mísseis. Quando Kai’Sa sumir no E, corra para a saída dela e espere reaparecer para puxar."
+      },
+      "Kalista": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Preveja o salto pelo alvo que ela ataca. Saia da linha dos minions com lanças e use a velocidade para andar à frente dos saltos."
+      },
+      "Karma": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Se Karma estiver com pouca vida e prender você, use a velocidade para quebrar o vínculo antes da segunda cura. Volte quando o escudo acabar.",
+        "wave": "Saia da área atrás do minion que ela pretende acertar de Q. Se empurrar, mantenha a wave no seu lado para poder quebrar o vínculo andando até a torre."
+      },
+      "Karthus": {
+        "difficulty": "DIFICIL",
+        "chase": "Alterne o lado entre os ataques. Guarde a aceleração para atravessar a parede e, depois do abate, saia da área da passiva."
+      },
+      "Kayle": {
+        "chase": "Use a aceleração para compensar o Q da Kayle. Se alcançar andando, reserve E para a janela de execução antes que ela use o R.",
+        "wave": "Nível 1, respeite a troca longa se ela já acelerou nos minions. Com vantagem, empurre devagar até a terceira wave, faça a volta à base e segure o retorno do seu lado antes que ela ganhe alcance.",
+        "start": "W → E → Q",
+        "priority": "Comece de W se conseguir controlar o arbusto. Se Kayle já tiver acumulado velocidade na wave, abra de Q e troque de longe. Maximize Q → E → W."
+      },
+      "Kennen": {
+        "chase": "Depois do W, corra junto se ele já gastou o E. Com duas marcas em você, use a velocidade para sair antes do atordoamento.",
+        "wave": "Fique atrás de uma tropa saudável para bloquear o Q. Se o ataque fortalecido estiver pronto, espere Kennen gastá-lo no farm. Deixe a wave vir e mantenha a moita livre de visão."
+      },
+      "Kindred": {
+        "difficulty": "DIFICIL",
+        "chase": "Posicione-se entre Kindred e a parede do salto. Se a ult abrir, tente puxar o alvo para fora da zona antes de executar."
+      },
+      "KogMaw": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere o brilho do W acabar. Feche o ângulo por fora do rastro de lentidão e deixe distância para sair depois do abate."
+      },
+      "Leblanc": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Passe perto do ponto de retorno do W e ameace o puxão. Se acertar a corrente, use a velocidade para quebrar o vínculo."
+      },
+      "Lissandra": {
+        "difficulty": "DIFICIL",
+        "chase": "Siga a garra pelo lado se ela ainda puder recuar por ali. Após o enraizamento, guarde E para quando Lissandra reaparecer."
+      },
+      "Lucian": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Saia do alinhamento do Q com seus minions. Depois do avanço, feche a saída dele pela diagonal para escapar da linha da ult."
+      },
+      "Lulu": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere a transfiguração antes de gastar Ghost. Se ela usar a ult em si mesma, recupere a distância por fora da zona de lentidão."
+      },
+      "Lux": {
+        "difficulty": "DIFICIL",
+        "chase": "Após desviar do Q, saia do círculo do E pelo lado mais próximo dela. Use a velocidade para ficar fora da linha da ult."
+      },
+      "Malzahar": {
+        "difficulty": "DIFICIL",
+        "chase": "Derrube o escudo antes de puxar. Se ele ainda puder suprimir e a selva estiver sumida, use a aceleração para voltar à sua wave."
+      },
+      "Mel": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere o campo de proteção acabar. Contorne o centro do E e use a aceleração para alcançar Mel antes que a prisão volte."
+      },
+      "Milio": {
+        "difficulty": "DIFICIL",
+        "chase": "Saia da linha do chute. Quando ele usar o escudo para correr, acompanhe pela diagonal e guarde E para o fim da aceleração dele."
+      },
+      "MissFortune": {
+        "difficulty": "DIFICIL",
+        "chase": "Deixe a área do E pelo lado da torre dela. Se ela virar para canalizar a ult, saia do cone e interrompa com o puxão."
+      },
+      "Morgana": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere o escudo negro expirar antes do E. Se Morgana ligar a ult, use a velocidade para romper a corrente e volte depois."
+      },
+      "Nami": {
+        "difficulty": "DIFICIL",
+        "chase": "Provoque a bolha andando na direção de Nami. Mude de lado quando ela lançar e siga pela borda da onda."
+      },
+      "Neeko": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois da raiz, passe pelo lado sem minions. Quando ela abrir a ult, recue até a borda e só volte após a explosão."
+      },
+      "Nidalee": {
+        "difficulty": "DIFICIL",
+        "chase": "Se a lança errar, encurte por fora das moitas. Espere o salto em forma de felino e guarde E para impedir que ela volte à distância."
+      },
+      "Orianna": {
+        "difficulty": "DIFICIL",
+        "chase": "Quando a esfera parar, atravesse pelo lado oposto. Se ela puxar a bola para si, afaste-se da ult antes de retomar."
+      },
+      "Quinn": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Aproxime-se andando e espere o salto para trás. Tente puxar Quinn na volta e use a velocidade para acompanhar a saída dela.",
+        "wave": "Evite conceder a marca logo no nível 1. Deixe a wave voltar e segure a próxima perto da torre. Depois do 6, se ela sair da visão, sinalize a descida e empurre apenas se der tempo de bater na torre."
+      },
+      "Renata": {
+        "difficulty": "DIFICIL",
+        "chase": "Saia da trajetória da ult pela lateral. Se o W salvar o alvo, use a velocidade para evitar que ele consiga o abate de que precisa."
+      },
+      "Ryze": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere o enraizamento e corra por fora das tropas marcadas. Se ele canalizar o portal, interrompa com E."
+      },
+      "Samira": {
+        "difficulty": "SKILL",
+        "chase": "Mantenha distância da tropa que serviria de fuga. Se ela iniciar a ult, use a velocidade para entrar no alcance do E e interromper."
+      },
+      "Senna": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Quando uma tropa receber a raiz, saia do raio antes que morra. Atravesse a névoa pelo lado da fuga e guarde E para o contato."
+      },
+      "Seraphine": {
+        "difficulty": "DIFICIL",
+        "chase": "Desvie para fora da linha dos aliados. Depois da raiz ou do encanto, use a velocidade para se aproximar antes do próximo eco."
+      },
+      "Sivir": {
+        "difficulty": "DIFICIL",
+        "chase": "Force o escudo com a ameaça do Q. Ande de lado para evitar a volta do bumerangue e só puxe quando o escudo acabar."
+      },
+      "Smolder": {
+        "difficulty": "DIFICIL",
+        "chase": "Quando ele levantar voo, acompanhe pelo lado da rota. Se passar pela parede, guarde Flash e corte o farm da próxima wave.",
+        "wave": "Fique fora da explosão do Q nos minions. Se Smolder gastar o voo, corte o acesso à próxima wave pelo lado da parede e preserve a distância da torre dele."
+      },
+      "Sona": {
+        "difficulty": "SKILL",
+        "chase": "Depois do acorde de lentidão, use a corrida para fechar o ângulo. Mude de direção ao entrar no alcance da ult."
+      },
+      "Soraka": {
+        "difficulty": "DIFICIL",
+        "chase": "Saia do silêncio antes da raiz. Desvie do Q para negar a cura e corra em direção à rota de fuga dela."
+      },
+      "Swain": {
+        "difficulty": "DIFICIL",
+        "chase": "Se ele ligar a ult, use a aceleração para cortar o dreno. Espere a forma acabar e só retome após desviar da volta do E."
+      },
+      "Syndra": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Force o empurrão antes de se comprometer. Passe entre as esferas e corte a retirada enquanto o E estiver em recarga."
+      },
+      "Taliyah": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Contorne o campo de pedras e mude de direção para evitar o empurrão. Depois, mantenha o alvo do lado aberto da rota."
+      },
+      "Teemo": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Saia da cegueira pela lateral da wave. Quando a visão voltar, ligue o W e corra pelo caminho já limpo de cogumelos.",
+        "wave": "Use a moita para negar ataques entre os últimos golpes. Deixe a wave vir até sua torre e evite espalhar o Q. Depois do 6, limpe o corredor pelo qual pretende correr antes de chamar a selva."
+      },
+      "Thresh": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois do E dele, procure uma saída entre as paredes da Caixa. Se a lanterna cair, espere reforços e recue para a wave."
+      },
+      "Tristana": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Afaste-se antes da última carga da bomba se ela ainda puder reiniciar o salto. Caso salte para perto, espere a queda e puxe na tentativa de fuga."
+      },
+      "TwistedFate": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere a carta dourada sair em uma tropa. Aproxime-se pela diagonal e mantenha E para cortar a canalização do teleporte."
+      },
+      "Twitch": {
+        "difficulty": "DIFICIL",
+        "chase": "Saia do veneno lateralmente. Se ele sumir, corra pelo caminho da torre dele e pare na última posição com visão da selva."
+      },
+      "Urgot": {
+        "chase": "Quando o E errar, use a velocidade para se manter ao lado de uma perna que já disparou. Evite circular pelo lado carregado.",
+        "wave": "No nível 1, afaste-se da linha do E e deixe os disparos das pernas empurrarem. Trave a wave perto da sua torre, com espaço lateral para desviar do arremesso."
+      },
+      "Varus": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Concentre o dano de ataque, W e lâmina do Q depois que Varus gastar o E. Use a aceleração para cruzar a mira da flecha e fechar a saída. Se a runa não ativar, recue pela moita.",
+        "wave": "Nível 1, comece de Q e pegue a primeira tropa na borda, fora da linha da flecha. No 2, pegue E se Varus avançar. No 3, com W, segure três a quatro tropas extras perto da sua torre. Se ele acumular duas waves, reduza a leva antes de tentar puxar.",
+        "spell": "Dê um passo para dentro e saia de lado para provocar o E. Com a rota longa, ligue Ghost depois que sair do chão contaminado. Guarde Flash para desviar do R e chegar pelo lado.",
+        "gank": "Com a selva aliada chegando, espere Varus cruzar o meio da rota e feche a saída por ângulos diferentes. Se a selva inimiga sumir, recue antes de tomar a corrente. Sem visão, não persiga até a torre.",
+        "start": "Q → E → W",
+        "priority": "Se Varus jogar recuado, pegue W no nível 2 para farmar na torre e E no 3. Depois maximize Q → E → W."
+      },
+      "Vayne": {
+        "chase": "Encoste longe da parede. Se o Condenar sair antes da cambalhota, use a velocidade para seguir a diagonal dela e puxe depois do rolamento.",
+        "wave": "Nos níveis 1 e 2, fique na borda da experiência e evite o terceiro disparo para pegar um minion. No 3, mantenha a wave do seu lado e uma saída para o centro da rota, longe da parede."
+      },
+      "Veigar": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Se estiver preso dentro da gaiola, use o espaço central para desviar do meteoro. Cruze a borda só depois que ela desaparecer."
+      },
+      "Velkoz": {
+        "difficulty": "DIFICIL",
+        "chase": "Depois de desviar do arremesso, corra pela diagonal para escapar da divisão do Q. Guarde E para interromper a ult."
+      },
+      "Vex": {
+        "difficulty": "DIFICIL",
+        "chase": "Avance depois que ela gastar o medo na wave. Se a ult marcar você, guarde a aceleração para se afastar do escudo após o salto."
+      },
+      "Viktor": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Saia do campo gravitacional pela borda mais curta. Quando ele usar a aceleração do Q, corte caminho por fora do laser."
+      },
+      "Vladimir": {
+        "difficulty": "DIFICIL",
+        "chase": "Force a poça antes de usar Ghost. Se ele sair com Q fortalecido, use a velocidade para negar a cura e retome após a barra vermelha.",
+        "wave": "Conteste os minions enquanto o Q estiver fraco. Se a barra encher, negue o campeão como alvo e conserve a wave perto da sua torre para ter distância depois da poça."
+      },
+      "Xayah": {
+        "difficulty": "DIFICIL",
+        "chase": "Atravesse para o lado sem penas. Se ela usar a ult, mude de lado outra vez e espere o retorno das penas para perseguir."
+      },
+      "Xerath": {
+        "difficulty": "DIFICIL",
+        "chase": "Quando a esfera de atordoamento errar, use a corrida para encurtar durante a carga do Q. Evite o centro do W na aproximação."
+      },
+      "Yunara": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere o ataque fortalecido acabar longe dos minions. Quando ela gastar a mobilidade da ult, corte a fuga pelo lado da torre."
+      },
+      "Yuumi": {
+        "difficulty": "SKILL",
+        "chase": "Se estiver sozinha, bloqueie o caminho até o aliado mais próximo. Se ela se prender, troque o foco para quem a carrega."
+      },
+      "Zeri": {
+        "difficulty": "MUITO_DIFICIL",
+        "chase": "Encoste pelo lado da parede para cortar a fuga. Se Zeri já deslizou para o outro lado, use a aceleração para voltar à wave sem gastar Flash."
+      },
+      "Ziggs": {
+        "difficulty": "DIFICIL",
+        "chase": "Ameace a entrada até ele gastar a carga explosiva. Depois, contorne o campo minado e corte a saída antes que a bomba volte."
+      },
+      "Zilean": {
+        "difficulty": "DIFICIL",
+        "chase": "Saia do alcance da segunda bomba. Se ele usar a ult, mantenha contato sem executar até que o efeito acabe."
+      },
+      "Zoe": {
+        "difficulty": "DIFICIL",
+        "chase": "Use a velocidade para ocupar o ponto de retorno do portal. Se a bolha acertar, procure cobertura atrás de uma tropa antes de dormir."
+      },
+      "Zyra": {
+        "difficulty": "DIFICIL",
+        "chase": "Espere a raiz passar e ataque pelo lado sem sementes. Se ela usar a ult nas plantas, saia da área antes do arremesso."
       }
     }
   },

@@ -10,13 +10,7 @@ import java.util.stream.Stream;
 /** Tactical profiles, not champion stats. Hybrid champions count when they can play at range in a 5v5. */
 final class GamePlanner {
     private static Set<String> ids(String names) { return Set.of(names.split(" ")); }
-    private static final Set<String> RANGED = ids(
-        "Ahri Akshan Anivia Annie Aphelios Ashe AurelionSol Aurora Azir Bard Brand Caitlyn Cassiopeia Corki " +
-        "Draven Elise Ezreal Fiddlesticks Gnar Graves Heimerdinger Hwei Ivern Janna Jayce Jhin Jinx Kaisa Kalista " +
-        "Karma Karthus Kayle Kennen Kindred KogMaw Leblanc Lissandra Lucian Lulu Lux Malzahar Mel Milio MissFortune " +
-        "Morgana Nami Neeko Nidalee Orianna Quinn Renata Ryze Samira Senna Seraphine Sivir Smolder Sona Soraka " +
-        "Swain Syndra Taliyah Teemo Thresh Tristana TwistedFate Twitch Urgot Varus Vayne Veigar Velkoz Vex Viktor " +
-        "Vladimir Xayah Xerath Yunara Yuumi Zeri Ziggs Zilean Zoe Zyra");
+    private static final Set<String> IGNITE = ids("Warwick Trundle Briar Illaoi");
     private static final Set<String> ENGAGE = ids(
         "Alistar Amumu Annie Ashe Blitzcrank Briar Diana Fiddlesticks Galio Gragas Hecarim JarvanIV Kled Leona " +
         "Lissandra Malphite Maokai MonkeyKing Nautilus Neeko Nocturne Nunu Ornn Pantheon Poppy Rakan Rammus Rell " +
@@ -57,7 +51,7 @@ final class GamePlanner {
     GamePlanner(Catalog catalog, Map<String,Champion> champions) {
         this.catalog = catalog;
         this.champions = champions;
-        Stream.of(RANGED, ENGAGE, CATCH, DIVE, FRONT, PROTECT, SIDE, POKE, PEEL.keySet()).forEach(group -> {
+        Stream.of(IGNITE, ENGAGE, CATCH, DIVE, FRONT, PROTECT, SIDE, POKE, PEEL.keySet()).forEach(group -> {
             if (!champions.keySet().containsAll(group)) throw new IllegalStateException("Unknown champion in draft profiles");
         });
     }
@@ -76,7 +70,7 @@ final class GamePlanner {
         var top = e.getFirst();
         var guide = catalog.matchups().get(top);
         var enemy = e.stream().filter(id -> !id.isEmpty()).toList();
-        var ranged = enemy.stream().filter(RANGED::contains).map(this::name).toList();
+        var ranged = enemy.stream().filter(catalog.ranged()::containsKey).map(this::name).toList();
         var divers = enemy.stream().filter(DIVE::contains).toList();
         var poke = enemy.stream().filter(POKE::contains).toList();
         var shields = List.of(e.get(4), e.get(2), e.get(3), e.get(1), top).stream()
@@ -94,9 +88,12 @@ final class GamePlanner {
         boolean noStarter = starter.isEmpty() && catcher.isEmpty();
         boolean teamFilled = a.stream().noneMatch(String::isEmpty);
         boolean needAccess = longRange || (ranged.size() >= 2 && (!shields.isEmpty() || (teamFilled && noStarter)));
-        var laneSpell = guide == null ? "Ghost" : guide.spell();
+        var rangedGuide = catalog.ranged().get(top);
+        var laneSpell = guide != null ? guide.spell() : IGNITE.contains(top) ? "Ignite" : "Ghost";
         var spell = needAccess ? "Ghost" : laneSpell;
         String reason = guide == null ? "Use a velocidade para acertar a lâmina do Q e manter o E disponível para a fuga." : guide.spellReason();
+        if (guide == null && IGNITE.contains(top)) reason = "Use Ignite antes da cura decisiva no corpo a corpo.";
+        if (rangedGuide != null && rangedGuide.spell() != null) reason = rangedGuide.spell();
         if (needAccess) {
             var obstacle = ranged.size() >= 3 ? ranged.size()+" inimigos podem jogar à distância"
                     : poke.size() >= 2 ? join(poke)+" conseguem desgastar seu time de longe"
@@ -108,12 +105,14 @@ final class GamePlanner {
         }
         String lane = guide == null ? "Deixe a wave voltar quando estiver sem visão. Guarde o E para estender a troca ou cortar a fuga."
                 : catalog.notes().get(guide.verdictNote()).body();
+        if (rangedGuide != null) lane = rangedGuide.chase();
         if (!spell.equals(laneSpell)) lane += " Sem Ignite, espere mais dano da passiva antes de executar.";
         String danger = !shields.isEmpty()
             ? "Antes de gastar Flash, confira se "+shields.getFirst()+" ainda está disponível. Se estiver, ameace a entrada e recue."
             : !poke.isEmpty() ? "Evite esperar no rio sob o poke de "+join(poke)+". Mude o ângulo pela selva."
             : !divers.isEmpty() ? "Se "+name(divers.getFirst())+" sumir do mapa, proteja a entrada lateral até localizar a ameaça."
             : "Sem visão do outro lado da parede, guarde o Flash. Um alvo isolado pode ter cobertura.";
+        if (enemy.contains("Kindred")) danger += " Guarde R até o alvo sair da ult de Kindred ou a área expirar.";
         String objective = SIDE.contains(top)
             ? "Empurre a lateral de "+name(top)+" antes de agrupar. Se a wave já passou do rio, combine quem volta para defender a torre."
             : "Empurre a wave mais próxima e chegue ao rio antes do objetivo. Limpe uma moita com a Lente e espere com um aliado.";
@@ -141,7 +140,7 @@ final class GamePlanner {
                 ". Tire a visão do acesso. Depois do abate, faça o objetivo em vantagem em vez de perseguir o próximo alvo.";
         } else if (enemy.size() <= 1 && !teamFilled) {
             strategy = top.isEmpty() ? "Escolha o topo inimigo" : "Ganhe espaço contra "+name(top);
-            why = guide == null ? "Adicione os adversários para avaliar alcance, proteção e ameaças." : guide.verdict()+".";
+            why = rangedGuide != null ? rangedGuide.chase() : guide == null ? "Adicione os adversários para avaliar alcance, proteção e ameaças." : guide.verdict()+".";
             opening = setup;
             fight = "Busque cinco marcas em um alvo acessível. Guarde o R para a execução e passe a passiva ao próximo alvo com um ataque ou a lâmina do Q.";
         } else if (!front.isEmpty() || divers.size() >= 2) {
@@ -166,4 +165,3 @@ final class GamePlanner {
         return new Plan(strategy, why, laneSpell, spell, reason, ranged, lane, opening, fight, objective, danger);
     }
 }
-

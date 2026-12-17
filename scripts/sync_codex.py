@@ -42,7 +42,7 @@ def add_series(catalog, names):
             ids.append(nid)
             catalog["notes"][nid] = dict(id=nid, topic=note["topic"], title=note["title"], body=note["body"],
                 ref=dict(source=video["id"], seconds=note["seconds"]), items=[], runes=[])
-        if len(ids) < 3 or entry["spell"] not in ("Ghost", "Ignite"):
+        if len(ids) < 4 or entry["spell"] not in ("Ghost", "Ignite"):
             raise ValueError("Incomplete guide for " + key)
         prior = catalog["matchups"].get(key, {}).get("notes", [])
         catalog["matchups"][key] = dict(champion=key, difficulty=entry["difficulty"], verdict=entry["verdict"],
@@ -107,6 +107,13 @@ def build():
             if (ref["source"], ref["seconds"], note["body"]) not in reviewed:
                 raise ValueError("Text or timestamp not in reviewed observations: " + nid)
     add_series(catalog, names)
+    ranged = read(DATA / "ranged.json")
+    for key, tip in ranged.items():
+        if key not in names or key == "Darius" or not tip.get("chase", "").strip():
+            raise ValueError("Invalid ranged guide for " + key)
+        if key not in catalog["matchups"] and not tip.get("difficulty"):
+            raise ValueError("Missing difficulty for " + key)
+    catalog["ranged"] = ranged
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     TARGET.write_text(json.dumps(editorial, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(len(champions), "champions,", len(catalog["sources"]), "videos,",len(catalog["notes"]), "approved notes")

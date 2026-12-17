@@ -57,6 +57,16 @@ public class DraftService {
                 .map(DraftRule::note).distinct().toList();
         var itemIds = matches.stream().flatMap(k -> catalog.notes().get(k).items().stream()).toList();
         var runes = matches.stream().flatMap(k -> catalog.notes().get(k).runes().stream()).distinct().toList();
+        // A página do patch é editorial e não altera as observações da série.
+        if (catalog.ranged().containsKey(draft.enemies().getFirst())) {
+            boolean control = traits.contains(Trait.REDUCIBLE_CC);
+            runes = List.of("surge", "nimbus", "celerity", "storm", "wind", "growth",
+                    "speed", "adaptive", control ? "tenacity" : "life");
+            if (traits.contains(Trait.AUTO_AD)) {
+                var defense = control ? List.of("steelcaps", "sterak") : List.of("steelcaps");
+                itemIds = Stream.concat(defense.stream(), itemIds.stream()).toList();
+            }
+        }
         return new Analysis(used.size() == 10, used.size(), lane, matches,
                 macro.select(draft, traits, seed.macroRules()), itemPolicy.choose(itemIds, traits, catalog.items()), runes, cores, planner.plan(draft));
     }

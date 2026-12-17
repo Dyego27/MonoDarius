@@ -6,7 +6,16 @@ export const levels = {
   MUITO_DIFICIL: 'Muito difícil',
 }
 export type Difficulty = keyof typeof levels
-export type Champion = { id: string; name: string }
+export type Champion = { id: string; name: string; traits: ('AUTO_AD' | 'REDUCIBLE_CC' | 'MAGIC')[] }
+export type RangedGuide = {
+  difficulty?: Difficulty
+  chase: string
+  wave?: string
+  spell?: string
+  gank?: string
+  start?: string
+  priority?: string
+}
 export type Source = {
   id: string
   name: string
@@ -37,6 +46,7 @@ export type Matchup = {
 export type Catalog = {
   champions: Champion[]
   matchups: Record<string, Matchup>
+  ranged: Partial<Record<string, RangedGuide>>
   sources: Record<string, Source>
   notes: Record<string, Note>
   items: Record<string, { id: string; name: string; icon: number | null }>

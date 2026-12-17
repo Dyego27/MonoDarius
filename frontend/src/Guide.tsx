@@ -14,12 +14,15 @@ import {
   ArrowLeftRight,
   BookOpen,
   Crosshair,
+  Wind,
+  ShieldAlert,
 } from 'lucide-react'
-import { BuildPage, StackPlan, Views } from './BuildPage'
+import { BuildPage, Views } from './BuildPage'
 import { analyze, lanes, spellText } from './planner'
 import { initDraft, type Champion, type Matchup, levels, searchChampions, cdn } from './domain'
 import { Portrait, Tactic, SpellPair, useCodex } from './shared'
 
+const topRanged = ['Varus','Vayne','Quinn','Teemo','Jayce','Gnar','Kennen','Kayle','Akshan','Heimerdinger','Smolder','Urgot']
 export function Sidebar({
   current,
   choose,
@@ -37,7 +40,7 @@ export function Sidebar({
   setOnlyFav: (value: boolean) => void
   expanded: boolean
 }) {
-  const { champions, matchups } = useCodex()
+  const { champions, matchups, ranged } = useCodex()
   const search = useRef<HTMLInputElement>(null)
   const [q, setQ] = useState('')
   const [filter, setFilter] = useState('')
@@ -59,15 +62,17 @@ export function Sidebar({
       c.id !== 'Darius' &&
       (!onlyFav || favorites.includes(c.id)) &&
       (!filter ||
-        (filter === 'reviewed'
-          ? !!matchups[c.id]
-          : filter === 'editorial'
-            ? !matchups[c.id]
-            : matchups[c.id]?.difficulty === filter)),
+        (filter === 'ranged' && !!ranged[c.id]) ||
+        (filter === 'reviewed' && !!matchups[c.id]) ||
+        (filter === 'editorial' && !matchups[c.id]) ||
+        (matchups[c.id]?.difficulty ?? ranged[c.id]?.difficulty) === filter),
   )
-  const featured = visible.filter(c => matchups[c.id])
+  const quick = filter === 'reviewed' || filter === 'editorial' ? [] :
+    topRanged.flatMap(id => visible.filter(c=>c.id===id))
+  const others = visible.filter(c=>!quick.includes(c))
+  const featured = others.filter(c => matchups[c.id])
     .sort((a,b) => Number(b.id === current) - Number(a.id === current))
-  const rest = visible.filter((c) => !matchups[c.id])
+  const rest = others.filter((c) => !matchups[c.id])
   const list = (label: string, cs: Champion[]) =>
     cs.length > 0 && (
       <div className="champ-group">
@@ -109,7 +114,7 @@ export function Sidebar({
             value={q}
             onChange={(e) => setQ(e.target.value)}
             onKeyDown={(e) => {
-              const first = q ? visible[0] : featured[0] || rest[0]
+              const first = q ? visible[0] : quick[0] || featured[0] || rest[0]
               if (e.key === 'Enter' && first) {
                 choose(first.id)
                 setQ('')
@@ -139,6 +144,7 @@ export function Sidebar({
             onChange={(e) => setFilter(e.target.value)}
           >
             <option value="">Todos os adversários</option>
+            <option value="ranged">Ranged · todos</option>
             <option value="reviewed">Guias da série</option>
             {Object.entries(levels).map(([k, v]) => (
               <option key={k} value={k}>
@@ -157,8 +163,11 @@ export function Sidebar({
       </div>
       <div className="champions" key={q + filter + onlyFav + current}>
         {q ? list('Resultados', visible) : <>
-          {list('Guias da série', featured)}
-          {list('Guias complementares', rest)}
+          {list('Ranged no topo', quick)}
+          {filter === 'ranged' ? list('Outros ranged', others) : <>
+            {list('Guias da série', featured)}
+            {list('Guias complementares', rest)}
+          </>}
         </>}
         {visible.length === 0 && (
           <div className="no-results">
@@ -200,7 +209,8 @@ function Hero({
 }) {
   const [mecha, setMecha] = useState(() => { try { return localStorage.getItem('skin') === 'mecha' } catch { return false } })
   const [error, setError] = useState(false)
-  const level = guide?.difficulty
+  const { ranged } = useCodex()
+  const level = guide?.difficulty ?? ranged[champ.id]?.difficulty
   const art =
     guide && ['Vayne', 'Gangplank', 'DrMundo', 'Olaf'].includes(champ.id)
       ? '/art/'
@@ -255,6 +265,7 @@ function Hero({
         <Swords size={18} />
         <b>{level ? levels[level] : 'Análise de habilidades'}</b>
         <span className="verdict-line">{guide?.verdict || lanes[champ.id].title}</span>
+        {!guide && level && <small className="editorial-mark">Complementar</small>}
       </div>
     </section>
   )
@@ -273,11 +284,11 @@ export function Guide({
   const data = useCodex()
   const { matchups, notes } = data
   const context = analyze(initDraft(champ.id),data)
-  const {lane} = context
-  const poke = ['shot','mage','poke'].includes(lane.style)
-  const wave = poke ? 'Use a moita para cortar a visão e deixe a primeira wave vir. Ceda o último golpe que custaria muita vida, mas mantenha a experiência. Se a wave bater na sua torre, junte duas ondas antes de devolver.' :
+  const {lane,rangedGuide} = context
+  const poke = !!rangedGuide || ['shot','mage','poke'].includes(lane.style)
+  const wave = rangedGuide?.wave ?? (poke ? 'Use a moita para cortar a visão e deixe a primeira wave vir. Ceda o último golpe que custaria muita vida, mas mantenha a experiência. Se a wave bater na sua torre, junte duas ondas antes de devolver.' :
     lane.style==='tank' ? 'Ocupe o espaço entre o adversário e a tropa. Dê os últimos golpes sem acertar a wave inteira com Q. Se tiver que empurrar, leve a onda até a torre para ela voltar.' :
-    'Se tiver mais tropas, ameace um ataque e reinicie com W. Se perder a corrida pelo nível 2, recue. Segure a wave perto da sua torre para poder perseguir sem entrar na torre inimiga.'
+    'Se tiver mais tropas, ameace um ataque e reinicie com W. Se perder a corrida pelo nível 2, recue. Segure a wave perto da sua torre para poder perseguir sem entrar na torre inimiga.')
 
   const guide = matchups[champ.id]
   const entries = guide?.notes.filter(id => id.startsWith('series_')) ?? []
@@ -287,7 +298,7 @@ export function Guide({
       <button className="mobile-choose" onClick={openSearch}>
         <Search size={17} /> Trocar adversário <ChevronDown size={16} />
       </button>
-      <Hero champ={champ} guide={guide} saved={saved} save={save} />
+      <Hero key={champ.id} champ={champ} guide={guide} saved={saved} save={save} />
       <section className="lane-plan">
         <div className="section-head">
           <Views open={build} change={setBuild}/>
@@ -297,7 +308,7 @@ export function Guide({
           <div className="lane-grid">
             <article className="tactic LANE">
               <span className="tactic-icon"><Swords size={20}/></span>
-              <div><span className="micro">Janela de troca</span><h3>{guide?lane.title:'Quando avançar'}</h3><p>{lane.trade}</p></div>
+              <div><span className="micro">Janela de troca</span><h3>{guide ? lane.title : 'Quando avançar'}</h3><p>{lane.trade}</p></div>
             </article>
             <article className="tactic SPELLS">
               <span className="tactic-icon"><Zap size={20}/></span>
@@ -305,22 +316,41 @@ export function Guide({
                 <h3><SpellPair spell={context.plan.laneSpell}/></h3><p>{spellText(champ.id,data)}</p>
               </div>
             </article>
+            {rangedGuide && <article className="tactic RUNES">
+              <span className="tactic-icon"><Wind size={20}/></span>
+              <div><span className="micro">Mobilidade · Feitiçaria</span>
+                <h3>Avanço da Tempestade</h3>
+                <p>{rangedGuide.chase}</p>
+                <button className="rune-link" onClick={()=>{
+                  setBuild(true)
+                  requestAnimationFrame(()=>document.querySelector('.rune-page')?.scrollIntoView({block:'start'}))
+                }}>Runas e Ímpeto Gradual <ArrowRight size={14}/></button>
+              </div>
+            </article>}
+            {entries.map(id => <Tactic key={id} id={id}/>)}
             <article className="tactic WAVE">
               <span className="tactic-icon"><Layers size={20}/></span>
-              <div><span className="micro">Primeiras waves</span><h3>{poke?'Preserve vida e experiência':'Controle o tamanho da wave'}</h3><p>{wave}</p></div>
+              <div><span className="micro">Níveis 1–3 · wave</span><h3>{poke?'Preserve vida e experiência':'Controle o tamanho da wave'}</h3><p>{wave}</p></div>
             </article>
             <article className="tactic SKILLS">
               <span className="tactic-icon"><Crosshair size={20}/></span>
               <div><span className="micro">Do nível 6 em diante</span><h3>Como fechar o duelo</h3><p>{lane.ult}</p></div>
             </article>
-            {entries.map(id => <Tactic key={id} id={id}/>)}
             <article className="tactic SKILLS">
               <span className="tactic-icon"><BookOpen size={20}/></span>
-              <div><span className="micro">Habilidades</span><h3>Priorize Q → E → W</h3><p>{poke?'Comece de Q para farmar da borda. Se precisar punir uma aproximação no nível 2, aprenda E.':'Comece de W se puder vencer a troca corpo a corpo. Se precisar espaçar, escolha Q e garanta as três habilidades até o nível 3.'} Coloque pontos no R sempre que possível.</p></div>
+              <div>
+                <span className="micro">{rangedGuide?.start ? 'Níveis 1 → 2 → 3' : 'Habilidades'}</span>
+                <h3>{rangedGuide?.start ?? 'Priorize Q → E → W'}</h3>
+                <p>{rangedGuide?.priority ?? (poke ? 'Abra de Q para farmar da borda. Pegue E no nível 2 se o alvo estender demais e W no 3.' :
+                  'Comece de W se puder vencer a troca corpo a corpo. Se precisar espaçar, escolha Q e garanta as três habilidades até o nível 3.')} Coloque pontos no R sempre que possível.</p>
+              </div>
             </article>
+            {rangedGuide?.gank && <article className="tactic MACRO">
+              <span className="tactic-icon"><ShieldAlert size={20}/></span>
+              <div><span className="micro">Ganks</span><h3>Divida os ângulos de entrada</h3><p>{rangedGuide.gank}</p></div>
+            </article>}
           </div>
-          <StackPlan/>
-          {!guide && <p className="build-credit">Guia complementar baseado nas habilidades. Em rotas raras, use como hipótese de jogo. Não há classificação de dificuldade da série para este confronto.</p>}
+          {!guide && <p className="build-credit">Guia complementar · {rangedGuide ? 'Dificuldade e plano de rota estimados com base nas habilidades.' : 'Em rotas raras, adapte o plano às escolhas do adversário.'}</p>}
           {extras.length > 0 && <details className="extras">
             <summary><BookOpen size={16}/>Outras situações de jogo <ChevronDown size={16}/></summary>
             <div className="lane-grid">{extras.map(id => notes[id] && <Tactic key={id} id={id}/>)}</div>

@@ -1,0 +1,353 @@
+{
+  "Ahri": {
+    "difficulty": "DIFICIL",
+    "chase": "Entre pela diagonal do Q de volta. Se Ahri ainda tiver cargas do R, use a aceleração para sair do alcance do próximo encanto e preserve Flash."
+  },
+  "Akshan": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Corte o arco do gancho com o corpo. Quando ele cair, use a velocidade para ficar entre Akshan e a parede do próximo balanço.",
+    "wave": "Deixe a primeira wave vir. Afaste-se da tropa que estenderia o bumerangue. Segure o retorno no seu lado longe de paredes que facilitem o gancho."
+  },
+  "Anivia": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Se Anivia dividir a rota com a parede, corra para a saída mais curta da tempestade. Volte quando o Q passar e preserve E para interromper a ult."
+  },
+  "Annie": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere Annie gastar o atordoamento na wave. Na troca, use a velocidade para sair da área do Tibbers antes que ela recarregue a passiva."
+  },
+  "Aphelios": {
+    "difficulty": "DIFICIL",
+    "chase": "Contra a arma roxa, espere a imobilização acabar. Contra a branca com várias lâminas, use a aceleração para recuar e evite o duelo colado."
+  },
+  "Ashe": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Aproxime-se atrás dos minions para bloquear o W. Ao ganhar velocidade, corra em diagonal para desviar da flecha e conserve o puxão."
+  },
+  "AurelionSol": {
+    "difficulty": "DIFICIL",
+    "chase": "Corte a rota de voo em vez de seguir pelo rastro. Guarde o E para interromper a saída se ele começar a voar de perto."
+  },
+  "Aurora": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Saia pela lateral na volta do Q. Se ela sumir com o W, corra para o lado da torre dela e espere que reapareça antes de puxar.",
+    "wave": "Jogue ao lado dos minions para não receber o Q junto com a wave. Espere a volta dos projéteis para disputar o canhão e deixe espaço para correr quando ela gastar o salto."
+  },
+  "Azir": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Mude de lado assim que ele reposicionar os soldados. Use a velocidade para sair da linha de ataque e segure o puxão para o deslize."
+  },
+  "Bard": {
+    "difficulty": "DIFICIL",
+    "chase": "Corra pelo lado aberto da rota. Se Bardo chegar ao portal, desista da perseguição sem visão do outro lado."
+  },
+  "Brand": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois de desviar do Q, feche a saída dele. Se estiver em chamas, mantenha distância dos aliados até a ult parar de saltar."
+  },
+  "Caitlyn": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Depois da rede, aproxime-se em curva pelo lado livre das armadilhas. Use a velocidade para fechar essa curva e guarde o Flash se ela chegar à torre."
+  },
+  "Cassiopeia": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Saia do veneno pelo caminho mais curto. Vire de costas para a ult antes de retomar a perseguição. Enquanto estiver no Miasma, esqueça o Flash."
+  },
+  "Corki": {
+    "difficulty": "DIFICIL",
+    "chase": "Force a Valquíria com uma troca curta. Se o voo atravessar a wave, use a aceleração para abandonar o fogo e congelar do seu lado."
+  },
+  "Draven": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Corte o caminho até o próximo machado. Se ele gastar o E para afastar você, volte pelo lado e obrigue-o a largar a arma."
+  },
+  "Elise": {
+    "difficulty": "DIFICIL",
+    "chase": "Quando Elise subir, mantenha a saída da luta ao alcance. Retome quando ela descer e deixe uma tropa entre vocês para bloquear o casulo."
+  },
+  "Ezreal": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Aproxime-se atrás da wave. Se Ezreal saltar antes do contato, use a corrida para fechar o novo ângulo por terra. Evite puxar durante a animação do salto."
+  },
+  "Fiddlesticks": {
+    "difficulty": "DIFICIL",
+    "chase": "Aproveite a aceleração para sair da área da ult. Se ele começar a drenar no meio da wave, interrompa com E e volte pela lateral."
+  },
+  "Gnar": {
+    "chase": "Acompanhe a aterrissagem pelo chão. Se o salto levar Gnar para perto da transformação, gaste a aceleração para sair de perto da parede.",
+    "wave": "Nos níveis iniciais, tente negar o último golpe sem acertar toda a wave. Se a barra de fúria estiver alta, segure a tropa no centro da rota e evite lutar junto à parede."
+  },
+  "Graves": {
+    "difficulty": "DIFICIL",
+    "chase": "Fique atrás dos minions até o segundo disparo. Na recarga, contorne a fumaça pelo lado livre da parede e feche o caminho do próximo avanço."
+  },
+  "Heimerdinger": {
+    "chase": "A granada errou? Faça a troca na borda das torretas e use a aceleração para sair do fogo cruzado antes dos lasers.",
+    "wave": "Nas primeiras waves, use a borda do Q para atingir minions e a torre mais próxima. Se o triângulo de torretas estiver inteiro, deixe a wave chegar à sua torre e preserve vida."
+  },
+  "Hwei": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois que ele gastar o medo ou a prisão, aproxime-se pela borda do campo de dano. Se a ult grudar, leve a explosão para longe dos aliados."
+  },
+  "Ivern": {
+    "difficulty": "SKILL",
+    "chase": "Passe ao lado da Margarida para evitar o terceiro ataque. Quando o escudo explodir, retome a perseguição sem dar a linha do Q."
+  },
+  "Janna": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Faça a primeira aproximação sem Ghost. Se ela gastar o tornado, use a velocidade para passar pelo lado e reserve E para cortar a canalização da ult."
+  },
+  "Jayce": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Deixe Jayce gastar o empurrão do martelo. Se ele já usou o portão, corra pela diagonal e puxe antes que consiga voltar a espaçar com o canhão.",
+    "wave": "Até o nível 3, não fique colado aos minions que Jayce usa para acertar o Q em área. Guarde vida para o retorno da wave e ameace avançar quando ele mudar para o martelo."
+  },
+  "Jhin": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois do quarto tiro, corra para o lado da torre dele. Se uma armadilha marcar você, saia da linha do W antes de seguir."
+  },
+  "Jinx": {
+    "difficulty": "DIFICIL",
+    "chase": "Contorne as granadas enquanto elas armam. Mantenha espaço para desviar do W e feche a distância assim que a animação começar."
+  },
+  "Kaisa": {
+    "difficulty": "DIFICIL",
+    "chase": "Fique perto da tropa até ela gastar os mísseis. Quando Kai’Sa sumir no E, corra para a saída dela e espere reaparecer para puxar."
+  },
+  "Kalista": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Preveja o salto pelo alvo que ela ataca. Saia da linha dos minions com lanças e use a velocidade para andar à frente dos saltos."
+  },
+  "Karma": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Se Karma estiver com pouca vida e prender você, use a velocidade para quebrar o vínculo antes da segunda cura. Volte quando o escudo acabar.",
+    "wave": "Saia da área atrás do minion que ela pretende acertar de Q. Se empurrar, mantenha a wave no seu lado para poder quebrar o vínculo andando até a torre."
+  },
+  "Karthus": {
+    "difficulty": "DIFICIL",
+    "chase": "Alterne o lado entre os ataques. Guarde a aceleração para atravessar a parede e, depois do abate, saia da área da passiva."
+  },
+  "Kayle": {
+    "chase": "Use a aceleração para compensar o Q da Kayle. Se alcançar andando, reserve E para a janela de execução antes que ela use o R.",
+    "wave": "Nível 1, respeite a troca longa se ela já acelerou nos minions. Com vantagem, empurre devagar até a terceira wave, faça a volta à base e segure o retorno do seu lado antes que ela ganhe alcance.",
+    "start": "W → E → Q",
+    "priority": "Comece de W se conseguir controlar o arbusto. Se Kayle já tiver acumulado velocidade na wave, abra de Q e troque de longe. Maximize Q → E → W."
+  },
+  "Kennen": {
+    "chase": "Depois do W, corra junto se ele já gastou o E. Com duas marcas em você, use a velocidade para sair antes do atordoamento.",
+    "wave": "Fique atrás de uma tropa saudável para bloquear o Q. Se o ataque fortalecido estiver pronto, espere Kennen gastá-lo no farm. Deixe a wave vir e mantenha a moita livre de visão."
+  },
+  "Kindred": {
+    "difficulty": "DIFICIL",
+    "chase": "Posicione-se entre Kindred e a parede do salto. Se a ult abrir, tente puxar o alvo para fora da zona antes de executar."
+  },
+  "KogMaw": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere o brilho do W acabar. Feche o ângulo por fora do rastro de lentidão e deixe distância para sair depois do abate."
+  },
+  "Leblanc": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Passe perto do ponto de retorno do W e ameace o puxão. Se acertar a corrente, use a velocidade para quebrar o vínculo."
+  },
+  "Lissandra": {
+    "difficulty": "DIFICIL",
+    "chase": "Siga a garra pelo lado se ela ainda puder recuar por ali. Após o enraizamento, guarde E para quando Lissandra reaparecer."
+  },
+  "Lucian": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Saia do alinhamento do Q com seus minions. Depois do avanço, feche a saída dele pela diagonal para escapar da linha da ult."
+  },
+  "Lulu": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere a transfiguração antes de gastar Ghost. Se ela usar a ult em si mesma, recupere a distância por fora da zona de lentidão."
+  },
+  "Lux": {
+    "difficulty": "DIFICIL",
+    "chase": "Após desviar do Q, saia do círculo do E pelo lado mais próximo dela. Use a velocidade para ficar fora da linha da ult."
+  },
+  "Malzahar": {
+    "difficulty": "DIFICIL",
+    "chase": "Derrube o escudo antes de puxar. Se ele ainda puder suprimir e a selva estiver sumida, use a aceleração para voltar à sua wave."
+  },
+  "Mel": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere o campo de proteção acabar. Contorne o centro do E e use a aceleração para alcançar Mel antes que a prisão volte."
+  },
+  "Milio": {
+    "difficulty": "DIFICIL",
+    "chase": "Saia da linha do chute. Quando ele usar o escudo para correr, acompanhe pela diagonal e guarde E para o fim da aceleração dele."
+  },
+  "MissFortune": {
+    "difficulty": "DIFICIL",
+    "chase": "Deixe a área do E pelo lado da torre dela. Se ela virar para canalizar a ult, saia do cone e interrompa com o puxão."
+  },
+  "Morgana": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere o escudo negro expirar antes do E. Se Morgana ligar a ult, use a velocidade para romper a corrente e volte depois."
+  },
+  "Nami": {
+    "difficulty": "DIFICIL",
+    "chase": "Provoque a bolha andando na direção de Nami. Mude de lado quando ela lançar e siga pela borda da onda."
+  },
+  "Neeko": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois da raiz, passe pelo lado sem minions. Quando ela abrir a ult, recue até a borda e só volte após a explosão."
+  },
+  "Nidalee": {
+    "difficulty": "DIFICIL",
+    "chase": "Se a lança errar, encurte por fora das moitas. Espere o salto em forma de felino e guarde E para impedir que ela volte à distância."
+  },
+  "Orianna": {
+    "difficulty": "DIFICIL",
+    "chase": "Quando a esfera parar, atravesse pelo lado oposto. Se ela puxar a bola para si, afaste-se da ult antes de retomar."
+  },
+  "Quinn": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Aproxime-se andando e espere o salto para trás. Tente puxar Quinn na volta e use a velocidade para acompanhar a saída dela.",
+    "wave": "Evite conceder a marca logo no nível 1. Deixe a wave voltar e segure a próxima perto da torre. Depois do 6, se ela sair da visão, sinalize a descida e empurre apenas se der tempo de bater na torre."
+  },
+  "Renata": {
+    "difficulty": "DIFICIL",
+    "chase": "Saia da trajetória da ult pela lateral. Se o W salvar o alvo, use a velocidade para evitar que ele consiga o abate de que precisa."
+  },
+  "Ryze": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere o enraizamento e corra por fora das tropas marcadas. Se ele canalizar o portal, interrompa com E."
+  },
+  "Samira": {
+    "difficulty": "SKILL",
+    "chase": "Mantenha distância da tropa que serviria de fuga. Se ela iniciar a ult, use a velocidade para entrar no alcance do E e interromper."
+  },
+  "Senna": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Quando uma tropa receber a raiz, saia do raio antes que morra. Atravesse a névoa pelo lado da fuga e guarde E para o contato."
+  },
+  "Seraphine": {
+    "difficulty": "DIFICIL",
+    "chase": "Desvie para fora da linha dos aliados. Depois da raiz ou do encanto, use a velocidade para se aproximar antes do próximo eco."
+  },
+  "Sivir": {
+    "difficulty": "DIFICIL",
+    "chase": "Force o escudo com a ameaça do Q. Ande de lado para evitar a volta do bumerangue e só puxe quando o escudo acabar."
+  },
+  "Smolder": {
+    "difficulty": "DIFICIL",
+    "chase": "Quando ele levantar voo, acompanhe pelo lado da rota. Se passar pela parede, guarde Flash e corte o farm da próxima wave.",
+    "wave": "Fique fora da explosão do Q nos minions. Se Smolder gastar o voo, corte o acesso à próxima wave pelo lado da parede e preserve a distância da torre dele."
+  },
+  "Sona": {
+    "difficulty": "SKILL",
+    "chase": "Depois do acorde de lentidão, use a corrida para fechar o ângulo. Mude de direção ao entrar no alcance da ult."
+  },
+  "Soraka": {
+    "difficulty": "DIFICIL",
+    "chase": "Saia do silêncio antes da raiz. Desvie do Q para negar a cura e corra em direção à rota de fuga dela."
+  },
+  "Swain": {
+    "difficulty": "DIFICIL",
+    "chase": "Se ele ligar a ult, use a aceleração para cortar o dreno. Espere a forma acabar e só retome após desviar da volta do E."
+  },
+  "Syndra": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Force o empurrão antes de se comprometer. Passe entre as esferas e corte a retirada enquanto o E estiver em recarga."
+  },
+  "Taliyah": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Contorne o campo de pedras e mude de direção para evitar o empurrão. Depois, mantenha o alvo do lado aberto da rota."
+  },
+  "Teemo": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Saia da cegueira pela lateral da wave. Quando a visão voltar, ligue o W e corra pelo caminho já limpo de cogumelos.",
+    "wave": "Use a moita para negar ataques entre os últimos golpes. Deixe a wave vir até sua torre e evite espalhar o Q. Depois do 6, limpe o corredor pelo qual pretende correr antes de chamar a selva."
+  },
+  "Thresh": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois do E dele, procure uma saída entre as paredes da Caixa. Se a lanterna cair, espere reforços e recue para a wave."
+  },
+  "Tristana": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Afaste-se antes da última carga da bomba se ela ainda puder reiniciar o salto. Caso salte para perto, espere a queda e puxe na tentativa de fuga."
+  },
+  "TwistedFate": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere a carta dourada sair em uma tropa. Aproxime-se pela diagonal e mantenha E para cortar a canalização do teleporte."
+  },
+  "Twitch": {
+    "difficulty": "DIFICIL",
+    "chase": "Saia do veneno lateralmente. Se ele sumir, corra pelo caminho da torre dele e pare na última posição com visão da selva."
+  },
+  "Urgot": {
+    "chase": "Quando o E errar, use a velocidade para se manter ao lado de uma perna que já disparou. Evite circular pelo lado carregado.",
+    "wave": "No nível 1, afaste-se da linha do E e deixe os disparos das pernas empurrarem. Trave a wave perto da sua torre, com espaço lateral para desviar do arremesso."
+  },
+  "Varus": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Concentre o dano de ataque, W e lâmina do Q depois que Varus gastar o E. Use a aceleração para cruzar a mira da flecha e fechar a saída. Se a runa não ativar, recue pela moita.",
+    "wave": "Nível 1, comece de Q e pegue a primeira tropa na borda, fora da linha da flecha. No 2, pegue E se Varus avançar. No 3, com W, segure três a quatro tropas extras perto da sua torre. Se ele acumular duas waves, reduza a leva antes de tentar puxar.",
+    "spell": "Dê um passo para dentro e saia de lado para provocar o E. Com a rota longa, ligue Ghost depois que sair do chão contaminado. Guarde Flash para desviar do R e chegar pelo lado.",
+    "gank": "Com a selva aliada chegando, espere Varus cruzar o meio da rota e feche a saída por ângulos diferentes. Se a selva inimiga sumir, recue antes de tomar a corrente. Sem visão, não persiga até a torre.",
+    "start": "Q → E → W",
+    "priority": "Se Varus jogar recuado, pegue W no nível 2 para farmar na torre e E no 3. Depois maximize Q → E → W."
+  },
+  "Vayne": {
+    "chase": "Encoste longe da parede. Se o Condenar sair antes da cambalhota, use a velocidade para seguir a diagonal dela e puxe depois do rolamento.",
+    "wave": "Nos níveis 1 e 2, fique na borda da experiência e evite o terceiro disparo para pegar um minion. No 3, mantenha a wave do seu lado e uma saída para o centro da rota, longe da parede."
+  },
+  "Veigar": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Se estiver preso dentro da gaiola, use o espaço central para desviar do meteoro. Cruze a borda só depois que ela desaparecer."
+  },
+  "Velkoz": {
+    "difficulty": "DIFICIL",
+    "chase": "Depois de desviar do arremesso, corra pela diagonal para escapar da divisão do Q. Guarde E para interromper a ult."
+  },
+  "Vex": {
+    "difficulty": "DIFICIL",
+    "chase": "Avance depois que ela gastar o medo na wave. Se a ult marcar você, guarde a aceleração para se afastar do escudo após o salto."
+  },
+  "Viktor": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Saia do campo gravitacional pela borda mais curta. Quando ele usar a aceleração do Q, corte caminho por fora do laser."
+  },
+  "Vladimir": {
+    "difficulty": "DIFICIL",
+    "chase": "Force a poça antes de usar Ghost. Se ele sair com Q fortalecido, use a velocidade para negar a cura e retome após a barra vermelha.",
+    "wave": "Conteste os minions enquanto o Q estiver fraco. Se a barra encher, negue o campeão como alvo e conserve a wave perto da sua torre para ter distância depois da poça."
+  },
+  "Xayah": {
+    "difficulty": "DIFICIL",
+    "chase": "Atravesse para o lado sem penas. Se ela usar a ult, mude de lado outra vez e espere o retorno das penas para perseguir."
+  },
+  "Xerath": {
+    "difficulty": "DIFICIL",
+    "chase": "Quando a esfera de atordoamento errar, use a corrida para encurtar durante a carga do Q. Evite o centro do W na aproximação."
+  },
+  "Yunara": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere o ataque fortalecido acabar longe dos minions. Quando ela gastar a mobilidade da ult, corte a fuga pelo lado da torre."
+  },
+  "Yuumi": {
+    "difficulty": "SKILL",
+    "chase": "Se estiver sozinha, bloqueie o caminho até o aliado mais próximo. Se ela se prender, troque o foco para quem a carrega."
+  },
+  "Zeri": {
+    "difficulty": "MUITO_DIFICIL",
+    "chase": "Encoste pelo lado da parede para cortar a fuga. Se Zeri já deslizou para o outro lado, use a aceleração para voltar à wave sem gastar Flash."
+  },
+  "Ziggs": {
+    "difficulty": "DIFICIL",
+    "chase": "Ameace a entrada até ele gastar a carga explosiva. Depois, contorne o campo minado e corte a saída antes que a bomba volte."
+  },
+  "Zilean": {
+    "difficulty": "DIFICIL",
+    "chase": "Saia do alcance da segunda bomba. Se ele usar a ult, mantenha contato sem executar até que o efeito acabe."
+  },
+  "Zoe": {
+    "difficulty": "DIFICIL",
+    "chase": "Use a velocidade para ocupar o ponto de retorno do portal. Se a bolha acertar, procure cobertura atrás de uma tropa antes de dormir."
+  },
+  "Zyra": {
+    "difficulty": "DIFICIL",
+    "chase": "Espere a raiz passar e ataque pelo lado sem sementes. Se ela usar a ult nas plantas, saia da área antes do arremesso."
+  }
+}

@@ -4,24 +4,31 @@
 .views button[aria-pressed=true] { color:#fff; background:#392028; box-shadow:inset 0 0 0 1px #79313e }
 .views button[aria-pressed=true] svg {color:#ff6174}
 .views button:last-child:not([aria-pressed=true]) svg {color:#ffce82}
-.build-page,.build-card,.stack-guide,.build-caption,.slots-overview,.build-grid { min-width:0; }
+.build-page,.build-card,.build-caption,.slots-overview,.build-grid { min-width:0; }
 .build-page { display:grid; gap:14px; }
-.build-card,.stack-guide,.build-caption,.slots-overview { padding:21px; background:var(--surface); border:1px solid var(--line); border-radius:15px; }
+.build-card,.build-caption,.slots-overview { padding:21px; background:var(--surface); border:1px solid var(--line); border-radius:15px; }
 .build-grid { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:start; gap:14px; }
 .build-caption,.slots-overview { display:flex; align-items:center; justify-content:space-between; gap:18px; }
 .build-caption { background:linear-gradient(110deg,#311820 0,#18171f 65%); border-color:#492733; }
 .build-caption h2,.draft .build-caption h2 {font:700 clamp(25px,3vw,32px)/1.1 var(--heading); text-transform:uppercase; margin:6px 0 7px;}
 .build-caption .micro { color:#ff7d90; }
 .build-caption .spell-pair { flex-shrink:0; }
-.build-caption p,.stack-guide p,.build-page p,.build-credit,.report .build-credit { line-height:1.6; color:#bcc1cf; font-size:13.5px; max-width:80ch; }
+.build-caption p,.build-page p,.build-credit,.report .build-credit { line-height:1.6; color:#bcc1cf; font-size:13.5px; max-width:80ch; }
 .build-credit,.report .build-credit { color:#a3a9b9; font-size:12px; max-width:none; }
 .lane-plan>.build-credit {margin-top:16px}
-.build-card h3,.stack-guide h3 { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; letter-spacing:-.35px;}
-.build-card h3 svg,.stack-guide h3 svg {color:var(--red);}
+.build-card h3 { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; letter-spacing:-.35px;}
+.build-card h3 svg {color:var(--red);}
 .build-card h4.micro {font-size:11px; letter-spacing:1.25px; margin-bottom:12px; color:#ff8994}
 .rune-path,.purchases {border-top:1px solid #2c2e38; padding-top:17px; margin-top:17px;}
 .rune-path h4.micro {color:#ecc078}
-.rune-path:nth-of-type(2) h4.micro {color:#8dc8fe}
+.rune-path[data-tree="Feitiçaria"] h4.micro {color:#8dc8fe}
+.rune-path[data-tree="Determinação"] h4.micro {color:#94d7a5}
+.rune-page {scroll-margin-top:119px}
+.rune-mode {display:flex; flex-wrap:wrap; gap:4px; margin-top:16px; background:#0b0d13; border-radius:10px; padding:4px}
+.rune-mode button {flex:auto; border-radius:7px; padding:8px 6px; font-size:12px; font-weight:650; color:#bbc3d1}
+.rune-mode button[aria-pressed=true] {color:#daecff;background:#1b3553;box-shadow:inset 0 0 0 1px #30557e}
+.build-card .rune-info {margin-top:10px; font-size:12.5px}
+.rune-path[data-tree="Feitiçaria"]:first-of-type li:first-child img {box-shadow:0 0 0 1px #8dc8fe}
 .rune-path ul,.purchases ol {display:grid;gap:11px}
 .rune-path li,.shards div {display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
 .rune-path li img,.rune-path .missing-icon {width:32px;height:32px;border-radius:100%;background:#0b0c12;box-shadow:0 0 0 1px #414553}
@@ -42,17 +49,9 @@ p.swap { padding:12px; background:#1e202a; border-radius:10px; font-size:13px; m
 .shop-icon b {position:absolute; left:-5px; bottom:-4px; background:#13151b; border:1px solid #676976; width:17px; line-height:15px; border-radius:5px; text-align:center;font-size:10px}
 .slots-overview ol {display:flex;gap:7px}
 .slots-overview li:nth-child(3) {margin-right:7px}
-.stack-guide { margin-top:14px; }
-.build-page .stack-guide { margin:0; }
-.stack-guide p { margin-top:9px; max-width:100ch }
-.combo,.combo span { display:flex;align-items:center;gap:7px; flex-wrap:wrap; }
-.combo { margin:15px 0; font-size:13px; font-weight:650; }
-.combo span,.combo strong { background:#232631; border-radius:7px; padding:6px 10px; }
-.combo b { color:#ff8190; font-size:11px; }
-.combo strong {background:#a82339; padding-inline:13px;}
 @media(max-width:1040px) {
   .build-grid {grid-template-columns:1fr 1.2fr}
-  .build-card,.stack-guide,.build-caption,.slots-overview {padding:16px}
+  .build-card,.build-caption,.slots-overview {padding:16px}
   .views button {font-size:13px; padding:9px 12px;}
   .build-caption,.slots-overview {align-items:flex-start; flex-direction:column; gap:13px;}
 }
@@ -63,7 +62,7 @@ p.swap { padding:12px; background:#1e202a; border-radius:10px; font-size:13px; m
   .rune-path li {font-size:13px;gap:8px;}
   .rune-path li img,.rune-path .missing-icon {flex-shrink:0}
   .lane-plan .section-head,.draft-head {flex-wrap:wrap;gap:10px;}
-  .build-page p,.stack-guide p {font-size:13px}
+  .build-page p {font-size:13px}
 }
 @media(max-width:540px) {
   .views {width:100%;order:2}
@@ -72,12 +71,10 @@ p.swap { padding:12px; background:#1e202a; border-radius:10px; font-size:13px; m
   .lane-plan .section-head .primary {order:3; background:transparent;color:#ff7888;border:none;padding:3px 1px;box-shadow:none}
   .draft-head .counter-pill {margin-left:auto;}
   .rune-path ul {grid-template-columns:1fr}
-  .combo {gap:5px;font-size:12px}
-  .combo span,.combo strong {padding:5px 7px;gap:4px;}
   .slots-overview ol {width:100%;justify-content:space-between;gap:3px;}
   .slots-overview img,.slots-overview .missing-icon {width:min(10vw,42px);height:min(10vw,42px);}
   .purchases li {gap:12px}
-  .build-card h3,.stack-guide h3 {font-size:16px}
+  .build-card h3 {font-size:16px}
   .build-card h3 svg {flex-shrink:0}
 }
 @media(max-width:355px){.views button svg{display:none}}

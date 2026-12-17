@@ -19,6 +19,10 @@ const narrow = () => window.matchMedia('(max-width: 800px)').matches
 function App({ data }: { data: Catalog }) {
   const [tab, setTab] = useState(route)
   const [beforeDemo, setBeforeDemo] = useState<Draft>()
+  const requestedLane = () => {
+    const id = /^#matchups\/([A-Za-z0-9]+)$/.exec(location.hash)?.[1]
+    return id && id!=='Darius' && data.champions.some(c=>c.id===id) ? id : undefined
+  }
   const [draft, setDraft] = useState(() => {
     try {
       const parsed = JSON.parse(sessionStorage.getItem('monoDraft') || 'null') as Draft | null
@@ -26,10 +30,10 @@ function App({ data }: { data: Catalog }) {
       if (Array.isArray(parsed?.allies) && Array.isArray(parsed.enemies) &&
           parsed.allies.length === 4 && parsed.enemies.length === 5 && parsed.enemies[0]) {
         const picked = ['Darius', ...parsed.allies, ...parsed.enemies].filter(id => id !== '')
-        if (picked.every(id => ids.has(id)) && new Set(picked).size === picked.length) return parsed
+        if (picked.every(id => ids.has(id)) && new Set(picked).size === picked.length) return withOpponent(parsed, requestedLane() ?? parsed.enemies[0])
       }
     } catch { /* Storage may be unavailable. */ }
-    return initDraft()
+    return initDraft(requestedLane())
   })
   useEffect(() => {
     try { sessionStorage.setItem('monoDraft', JSON.stringify(beforeDemo ?? draft)) } catch { /* Private browsing */ }
@@ -47,16 +51,16 @@ function App({ data }: { data: Catalog }) {
   const id = draft.enemies[0]
   const champ = data.champions.find((c) => c.id === id)!
   const saved = favorites.includes(id)
-  function navigate(next: Tab) {
-    location.hash = next
+  function navigate(next: Tab, lane = id) {
+    location.hash = next==='matchups' ? 'matchups/'+lane : next
     setTab(next)
     setExpanded(false)
     window.scrollTo(0, 0)
   }
   function choose(next: string) {
     setBeforeDemo(undefined)
-    setDraft(withOpponent(draft, next))
-    navigate('matchups')
+    setDraft(withOpponent(beforeDemo ?? draft, next))
+    navigate('matchups',next)
   }
   function toggleFavorite() {
     const values = saved ? favorites.filter((f) => f !== id) : [...favorites, id]
@@ -65,6 +69,8 @@ function App({ data }: { data: Catalog }) {
   }
   useEffect(() => {
     function hash() {
+      const lane = requestedLane()
+      if (lane) setDraft(old=>old.enemies[0]===lane ? old : withOpponent(old,lane))
       setTab(route())
       if (route() !== 'matchups') setExpanded(false)
       window.scrollTo(0, 0)
@@ -90,7 +96,7 @@ function App({ data }: { data: Catalog }) {
       <header className="top">
         <div className="shell">
           <a
-            href="#matchups"
+            href={'#matchups/'+id}
             className="brand"
             onClick={() => {
               setOnlyFav(false)
@@ -106,7 +112,7 @@ function App({ data }: { data: Catalog }) {
             {tabs.map(([key, label, Icon]) => (
               <a
                 key={key}
-                href={'#' + key}
+                href={key==='matchups' ? '#matchups/'+id : '#draft'}
                 aria-current={tab === key ? 'page' : undefined}
                 onClick={() => navigate(key)}
               >

@@ -18,7 +18,7 @@ import {
   PlayCircle,
 } from 'lucide-react'
 import { type Draft, searchChampions, initDraft } from './domain'
-import { BuildPage, StackPlan, Views } from './BuildPage'
+import { BuildPage, Views } from './BuildPage'
 import { analyze } from './planner'
 import { Portrait, SpellPair, useCodex } from './shared'
 
@@ -121,6 +121,14 @@ export function DraftPage({
   const [slot, setSlot] = useState<Slot>()
   const [build,setBuild] = useState(false)
   const analysis = analyze(value,data)
+  const report = useRef<HTMLElement>(null)
+  function showPlan() {
+    setBuild(false)
+    requestAnimationFrame(() => {
+      report.current?.focus({preventScroll:true})
+      report.current?.scrollIntoView({block:'start'})
+    })
+  }
   const name = (id: string) => champions.find((c) => c.id === id)?.name
   function select(id: string) {
     if (!slot) return
@@ -128,6 +136,7 @@ export function DraftPage({
     next[slot.index] = id
     setValue({ ...value, [slot.side]: next })
     setSlot(undefined)
+    if (analysis.picked===9 && id && !value[slot.side][slot.index]) showPlan()
   }
   const team = (side: keyof Draft) => {
     const ally = side === 'allies'
@@ -191,6 +200,8 @@ export function DraftPage({
           <button className="mini demo" onClick={() => {
             setBeforeDemo(beforeDemo ? undefined : value)
             setValue(beforeDemo ?? demo)
+            if (!beforeDemo && window.matchMedia('(max-width: 800px)').matches) showPlan()
+            else setBuild(false)
           }}>
             {beforeDemo ? <RotateCcw size={15}/> : <PlayCircle size={16}/>}
             {beforeDemo ? 'Voltar ao meu draft' : 'Exemplo com 4 ranged'}
@@ -198,6 +209,7 @@ export function DraftPage({
           <button className="mini" onClick={() => {
             setBeforeDemo(undefined)
             setValue(initDraft(top))
+            setBuild(false)
           }}>
             <RotateCcw size={14}/> Limpar outros picks
           </button>
@@ -206,19 +218,23 @@ export function DraftPage({
       <section className="lineup section-box" aria-label="Escalações">
         {team('allies')}
         {team('enemies')}
+        <div className="plan-jump">
+          <span>{analysis.picked}/10 escolhas</span>
+          <button onClick={showPlan}>Ver como ganhar <ChevronDown size={15}/></button>
+        </div>
       </section>
       {slot && <Picker slot={slot} value={value} select={select} close={() => setSlot(undefined)} />}
-        <section aria-live="polite" className="report">
+        <section ref={report} tabIndex={-1} aria-label="Plano do draft" aria-live="polite" className="report">
           <div className="section-head draft-head">
             <Views global open={build} change={setBuild}/>
-            <span className={'counter-pill ' + (analysis.complete ? 'complete' : '')}>
-              {analysis.complete ? <><Check size={14}/> Draft completo</> : 'Parcial · '+analysis.picked+'/10'}
+            <span className={'counter-pill ' + analysis.tone}>
+              {analysis.complete ? <><Check size={14}/> {analysis.verdict}</> : 'Parcial · '+analysis.picked+'/10'}
             </span>
           </div>
           {build ? <BuildPage context={analysis} global/> : <>
           <div className="decision">
             <div>
-              <span className="micro">Condição de vitória</span>
+              <span className="micro">Condição de vitória · {analysis.priority}</span>
               <h3>{plan.strategy}</h3>
               <p>{plan.reason}</p>
               {plan.ranged.length > 0 && <div className="ranges">
@@ -240,16 +256,16 @@ export function DraftPage({
             </article>)}
           </div>
           <div className="danger"><ShieldAlert size={18}/><p>{plan.danger}</p></div>
-          <StackPlan context={analysis}/>
           <details className="extras">
             <summary><Swords size={17}/>Rota contra {name(top)}<ChevronDown size={16}/></summary>
             <div className="detail-content">
               <p>{plan.lane}</p>
               {top==='Vayne' && value.allies.includes('Viktor') && value.enemies.includes('Ahri') && <p>Se os dois aceitarem a troca, deixe Viktor lidar com Vayne na lateral e marque Ahri. Faça a troca depois de limpar a wave.</p>}
-              {top==='Gangplank' && value.enemies.includes('Rengar') && value.allies.includes('Senna') && <p>Se Rengar estiver procurando um flanco, cubra Senna até ele entrar. Evite avançar sozinho para além dos barris.</p>}
+              {top==='Gangplank' && value.allies.includes('Rengar') && value.allies.includes('Senna') && <p>Se Rengar procurar o flanco, cubra Senna até ele entrar. Se ele demorar, segure a frente sem passar dos barris.</p>}
               <button className="mini" onClick={back}>Ver confronto <ArrowRight size={14}/></button>
             </div>
           </details>
+          <button className="back draft-edit" onClick={()=>window.scrollTo(0,0)}><ArrowLeft size={15}/>Editar picks</button>
           <p className="footnote">Leitura tática dos picks selecionados. Campeões que alternam formas contam pelo alcance que podem usar no 5v5.</p>
           </>}
         </section>

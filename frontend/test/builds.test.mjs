@@ -60,3 +60,62 @@ test('Inventários de 2.064 drafts completos, sem duplicatas ou botas extras',()
     check(teamBuild(ctx))
   }
 })
+
+test('Os 84 ranged mantêm Feitiçaria com mobilidade na rota e no 5v5',()=>{
+  const ranged=Object.keys(catalog.ranged)
+  assert.equal(ranged.length,84)
+  assert.equal(new Set(Object.values(catalog.ranged).map(x=>x.chase)).size,ranged.length)
+  for (const id of ranged) {
+    const allies=['Vi','Viktor','Jinx','Nautilus','Maokai'].filter(c=>c!==id).slice(0,4)
+    const enemies=[id,...['Zac','Zed','Nilah','Braum','Ornn'].filter(c=>c!==id).slice(0,4)]
+    const solo=plan(initDraft(id))
+    const full=plan({allies,enemies})
+    assert.ok(catalog.matchups[id]?.difficulty ?? catalog.ranged[id].difficulty)
+    assert.equal(solo.plan.spell,'Ghost')
+    for (const build of [laneBuild(solo),teamBuild(solo),teamBuild(full)]) {
+      const r=build.runes
+      assert.equal(r.tree,'Feitiçaria',id)
+      assert.deepEqual(r.primary,['Avanço da Tempestade','Manto de Nimbus','Celeridade','Tempestade Crescente'])
+      assert.equal(r.secondary,'Determinação')
+      assert.match(r.classic,/Ímpeto Gradual/)
+      assert.ok(r.reason.includes(catalog.ranged[id].chase))
+      assert.doesNotMatch(JSON.stringify(r),/Agilidade nos Pés/)
+    }
+  }
+  assert.doesNotMatch(JSON.stringify(catalog.notes),/Agilidade nos Pés/)
+  assert.equal(laneBuild(plan(initDraft('Jax'))).runes.primary[0],'Conquistador')
+})
+
+test('Varus tem níveis, wave, rota de gank e janela contra a corrente',()=>{
+  const match=plan(initDraft('Varus'))
+  assert.equal(match.rangedGuide.difficulty,'MUITO_DIFICIL')
+  assert.equal(match.rangedGuide.start,'Q → E → W')
+  assert.match(match.rangedGuide.wave,/Nível 1/)
+  assert.match(match.rangedGuide.gank,/selva/)
+  assert.match(match.plan.spellReason,/Flash.*R/)
+  assert.match(match.lane.ult,/corrente/)
+  assert.ok(ids(laneBuild(match).core).includes(3047))
+})
+
+test('Mesmo um atacante físico mantém Galvanizadas, Sterak e o fragmento contra controle',()=>{
+  for (const enemies of [demo.enemies,['Gragas','Zac','Ahri','Varus','Lulu']]) {
+    const c=plan({...demo,enemies})
+    const b=teamBuild(c)
+    assert.ok(ids(b.core).includes(3047))
+    assert.ok(ids([...b.core,...b.later]).includes(3053))
+    assert.match(b.runes.shards[2],/Tenacidade/)
+    assert.ok(!ids([...b.core,...b.optional,...b.later]).includes(3111))
+  }
+  const ap=teamBuild(plan({...demo,enemies:['Gragas','Elise','Ahri','Ziggs','Lux']}))
+  assert.ok(ids(ap.core).includes(3111))
+})
+
+test('O plano muda conforme a iniciação aliada e alerta sobre a ult de Kindred',()=>{
+  const c=plan(demo)
+  assert.match(c.plan.danger,/Janna.*Kindred/)
+  assert.equal(c.priority,'Mobilidade')
+  const other=plan({...demo, allies:['Graves','Zed','Ezreal','Sona']})
+  assert.equal(other.verdict,'Draft difícil')
+  assert.match(other.plan.opening,/Sem iniciação.*Graves/)
+  assert.notEqual(other.plan.opening,c.plan.opening)
+})

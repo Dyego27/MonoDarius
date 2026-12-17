@@ -44,7 +44,7 @@ class PlannerTests {
     @Test void worksForEveryOpponentEvenWithoutGuide() {
         var c = repo.data().catalog();
         assertEquals(36,c.matchups().size());
-        assertEquals(108,c.notes().keySet().stream().filter(n -> n.startsWith("series_")).count());
+        assertEquals(144,c.notes().keySet().stream().filter(n -> n.startsWith("series_")).count());
         for (var champ : c.champions()) {
             if (champ.id().equals("Darius")) continue;
             var p = plan(List.of(champ.id(),"","","",""),empty);
@@ -54,6 +54,22 @@ class PlannerTests {
         assertEquals(4,plan(List.of("Jayce","Elise","Kayle","Vayne","Rakan"),empty).ranged().size());
     }
 
+    @Test void rangedLaneKeepsMobilityWithAndWithoutTheRestOfTheDraft() {
+        var c = repo.data().catalog();
+        assertEquals(84, c.ranged().size());
+        for (var top : c.ranged().keySet()) {
+            var result = service.analyze(new Draft(List.of(top,"","","",""), empty));
+            assertEquals("surge", result.runes().getFirst());
+            assertEquals("Ghost", result.plan().spell());
+            assertTrue(c.runes().keySet().containsAll(result.runes()));
+        }
+        var varus = service.analyze(new Draft(List.of("Varus","Gragas","Ahri","Caitlyn","Janna"), allies));
+        assertTrue(varus.plan().lane().contains("Varus"));
+        assertTrue(varus.runes().contains("tenacity"));
+        assertEquals(List.of("steelcaps", "sterak"), varus.equipment());
+        assertTrue(varus.plan().strategy().contains("pickoff"));
+    }
+
     @Test void unsupportedTopStillGetsAPickoffPlan() {
         var p = plan(List.of("Teemo","Graves","Lux","Jhin","Thresh"),allies);
         assertTrue(p.strategy().contains("pickoff"));
@@ -61,4 +77,3 @@ class PlannerTests {
         assertTrue(p.opening().contains("Vi"));
     }
 }
-

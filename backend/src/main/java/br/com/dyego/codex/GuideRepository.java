@@ -37,6 +37,10 @@ public class GuideRepository {
                                               : note.ref().seconds() >= 0, key);
             check(catalog.items().keySet().containsAll(note.items()) && catalog.runes().keySet().containsAll(note.runes()), key);
         });
+        catalog.ranged().forEach((id, guide) -> {
+            check(champions.contains(id) && !"Darius".equals(id) && !guide.chase().isBlank(), id);
+            check(guide.difficulty() != null || catalog.matchups().containsKey(id), id);
+        });
         catalog.matchups().forEach((id, m) -> {
             check(champions.contains(id) && id.equals(m.champion()) && !id.equals("Darius"), id);
             check(Set.of("Ghost", "Ignite").contains(m.spell()) && !m.spellReason().isBlank(), id);

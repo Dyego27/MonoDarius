@@ -29,9 +29,11 @@ public final class Domain {
     }
     public record DraftRule(Condition when, String note, int priority, String group) {}
     public record MacroRule(Condition when, String note) {}
+    public record RangedGuide(Difficulty difficulty, String chase, String wave, String spell, String gank,
+                              String start, String priority) {}
     public record Catalog(List<Champion> champions, Map<String, Matchup> matchups,
                           Map<String, Source> sources, Map<String, Note> notes,
-                          Map<String, Item> items, Map<String, Rune> runes) {}
+                          Map<String, Item> items, Map<String, Rune> runes, Map<String, RangedGuide> ranged) {}
     public record Seed(Catalog catalog, List<DraftRule> draftRules, List<MacroRule> macroRules) {}
 
     // Darius is fixed. Empty string denotes an unfilled role during champion select.
